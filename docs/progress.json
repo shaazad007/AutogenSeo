@@ -3,10 +3,10 @@
   "total_done": 0,
   "today_done": 0,
   "today_date": "2026-11-30",
-  "last_product_id": "gid://shopify/Product/8715204034788",
-  "last_product_title": "Sapphire U3FELX25V614 Festive Collection 2025",
-  "last_run_started_at": "2026-11-30T02:38:15.329Z",
-  "last_run_finished_at": "2026-11-30T02:45:34.122Z",
+  "last_product_id": "gid://shopify/Product/8645578719460",
+  "last_product_title": "Nishat Linen 2 Piece - Printed With Laces Suit - 42501272 Digital Printed Lawn Eid Edition 2025",
+  "last_run_started_at": "2026-11-30T12:33:26.478Z",
+  "last_run_finished_at": "2026-11-30T17:08:14.540Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_46342090437",
-    "workflow_run_id": 46342090437,
+    "logical_job_id": "ghjob_46419752925",
+    "workflow_run_id": 46419752925,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 4,
+    "processed_products": 435,
     "total_products": 100000,
-    "completed_products": 4,
-    "failed_products": 0,
+    "completed_products": 431,
+    "failed_products": 4,
     "skipped_products": 0,
-    "updated_at": "2026-11-30T02:45:34.122Z"
+    "updated_at": "2026-11-30T17:08:14.540Z"
   },
   "design_profile_retries": []
 }
