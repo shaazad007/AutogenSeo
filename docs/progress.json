@@ -3,10 +3,10 @@
   "total_done": 0,
   "today_done": 0,
   "today_date": "2026-12-01",
-  "last_product_id": "gid://shopify/Product/8645622366436",
-  "last_product_title": "Nishat Linen 3 Piece - Dyed Embroidered Suit - 42501105 Embroidered Eid Lawn Collection 0",
-  "last_run_started_at": "2026-12-01T09:52:44.029Z",
-  "last_run_finished_at": "2026-12-01T14:30:51.226Z",
+  "last_product_id": "gid://shopify/Product/8645621350628",
+  "last_product_title": "Nishat Linen 3 Piece - Gold Printed Embroidered Suit - 42501418 Embroidered Eid Lawn Collection 0",
+  "last_run_started_at": "2026-12-01T20:04:22.737Z",
+  "last_run_finished_at": "2026-12-01T20:21:30.449Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_46620894328",
-    "workflow_run_id": 46620894328,
+    "logical_job_id": "ghjob_46733487767",
+    "workflow_run_id": 46733487767,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 433,
+    "processed_products": 21,
     "total_products": 100000,
-    "completed_products": 428,
-    "failed_products": 5,
+    "completed_products": 18,
+    "failed_products": 3,
     "skipped_products": 0,
-    "updated_at": "2026-12-01T14:30:51.226Z"
+    "updated_at": "2026-12-01T20:21:30.449Z"
   },
   "design_profile_retries": []
 }
