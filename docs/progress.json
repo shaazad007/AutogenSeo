@@ -3,10 +3,10 @@
   "total_done": 0,
   "today_done": 0,
   "today_date": "2026-12-03",
-  "last_product_id": "gid://shopify/Product/8614375620836",
-  "last_product_title": "Sapphire Embroidered Crosshatch Shirt 3PTES25V218S Eid 1 RTW 2025",
-  "last_run_started_at": "2026-12-03T01:13:41.001Z",
-  "last_run_finished_at": "2026-12-03T01:36:31.519Z",
+  "last_product_id": "gid://shopify/Product/8573442326756",
+  "last_product_title": "Sapphire U2DE-DY25V0-3 Intermix Daily 2025",
+  "last_run_started_at": "2026-12-03T11:02:40.900Z",
+  "last_run_finished_at": "2026-12-03T16:03:45.405Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_47009760204",
-    "workflow_run_id": 47009760204,
+    "logical_job_id": "ghjob_47092017431",
+    "workflow_run_id": 47092017431,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 24,
+    "processed_products": 392,
     "total_products": 100000,
-    "completed_products": 24,
-    "failed_products": 0,
+    "completed_products": 388,
+    "failed_products": 4,
     "skipped_products": 0,
-    "updated_at": "2026-12-03T01:36:31.519Z"
+    "updated_at": "2026-12-03T16:03:45.405Z"
   },
   "design_profile_retries": []
 }

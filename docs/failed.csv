@@ -980,3 +980,7 @@ gid://shopify/Product/8614361792740,Sapphire 3 Piece - Embellished Silk Suit T3P
 gid://shopify/Product/8614365692132,Sapphire Embroidered Zari Lawn Shirt 3PRSG25V310S Eid 1 RTW 2025,sapphire-embroidered-zari-lawn-shirt-3prsg25v310s-eid-1-rtw-2025,"Could not parse Gemini JSON output: Unexpected token '<', ...""r"",
       <output>
 "" is not valid JSON",2026-12-02T16:06:29.621Z
+gid://shopify/Product/8592831086820,Khaadi 25-01E15-02TA-VG Two of a Kind 2025,khaadi-25-01e15-02ta-vg-two-of-a-kind-2025,Could not parse Gemini JSON output: Expected double-quoted property name in JSON at position 1179,2026-12-03T12:17:48.506Z
+gid://shopify/Product/8592831381732,Khaadi 25-01E11-03BBXT-VG Two of a Kind 2025,khaadi-25-01e11-03bbxt-vg-two-of-a-kind-2025,"Could not parse Gemini JSON output: Expected ',' or ']' after array element in JSON at position 1380",2026-12-03T12:23:39.669Z
+gid://shopify/Product/8592832528612,Khaadi SLN03B-VG Spring Summer Lawn 2025,khaadi-sln03b-vg-spring-summer-lawn-2025,Could not parse Gemini JSON output: Expected double-quoted property name in JSON at position 1278,2026-12-03T12:43:35.716Z
+gid://shopify/Product/8573441704164,Sapphire U3P-DY25V0-4 Intermix Daily 2025,sapphire-u3p-dy25v0-4-intermix-daily-2025,"Could not parse Cloudflare Workers AI JSON output (finish_reason=length, output_chars=5206): Unterminated string in JSON at position 5206",2026-12-03T15:34:03.959Z
