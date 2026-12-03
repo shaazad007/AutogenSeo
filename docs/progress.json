@@ -3,10 +3,10 @@
   "total_done": 0,
   "today_done": 0,
   "today_date": "2026-12-03",
-  "last_product_id": "gid://shopify/Product/8573442326756",
-  "last_product_title": "Sapphire U2DE-DY25V0-3 Intermix Daily 2025",
-  "last_run_started_at": "2026-12-03T11:02:40.900Z",
-  "last_run_finished_at": "2026-12-03T16:03:45.405Z",
+  "last_product_id": "gid://shopify/Product/8573443113188",
+  "last_product_title": "Sapphire U3PE-DY25V0-9 Intermix Daily 2025",
+  "last_run_started_at": "2026-12-03T16:59:30.694Z",
+  "last_run_finished_at": "2026-12-03T17:21:41.449Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_47092017431",
-    "workflow_run_id": 47092017431,
+    "logical_job_id": "ghjob_47157109813",
+    "workflow_run_id": 47157109813,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 392,
+    "processed_products": 14,
     "total_products": 100000,
-    "completed_products": 388,
-    "failed_products": 4,
+    "completed_products": 14,
+    "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-03T16:03:45.405Z"
+    "updated_at": "2026-12-03T17:21:41.449Z"
   },
   "design_profile_retries": []
 }
