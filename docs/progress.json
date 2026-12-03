@@ -2,11 +2,11 @@
   "total_products": 10000,
   "total_done": 0,
   "today_done": 0,
-  "today_date": "2026-12-02",
-  "last_product_id": "gid://shopify/Product/8614361792740",
-  "last_product_title": "Sapphire 3 Piece - Embellished Silk Suit T3PSLS25V315 Eid 1 RTW 2025",
-  "last_run_started_at": "2026-12-02T17:16:32.650Z",
-  "last_run_finished_at": "2026-12-02T17:23:35.833Z",
+  "today_date": "2026-12-03",
+  "last_product_id": "gid://shopify/Product/8614375620836",
+  "last_product_title": "Sapphire Embroidered Crosshatch Shirt 3PTES25V218S Eid 1 RTW 2025",
+  "last_run_started_at": "2026-12-03T01:13:41.001Z",
+  "last_run_finished_at": "2026-12-03T01:36:31.519Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_46928257694",
-    "workflow_run_id": 46928257694,
+    "logical_job_id": "ghjob_47009760204",
+    "workflow_run_id": 47009760204,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 5,
+    "processed_products": 24,
     "total_products": 100000,
-    "completed_products": 5,
+    "completed_products": 24,
     "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-02T17:23:35.833Z"
+    "updated_at": "2026-12-03T01:36:31.519Z"
   },
   "design_profile_retries": []
 }
