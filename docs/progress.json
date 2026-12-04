@@ -3,10 +3,10 @@
   "total_done": 0,
   "today_done": 0,
   "today_date": "2026-12-04",
-  "last_product_id": "gid://shopify/Product/8573444030692",
-  "last_product_title": "Sapphire U3P-DY25V0-4-B Intermix Daily 2025",
-  "last_run_started_at": "2026-12-04T03:41:04.120Z",
-  "last_run_finished_at": "2026-12-04T03:50:04.185Z",
+  "last_product_id": "gid://shopify/Product/8527791423716",
+  "last_product_title": "Sapphire U3PESG24V825 Signature Fall Winter 2024",
+  "last_run_started_at": "2026-12-04T10:37:07.606Z",
+  "last_run_finished_at": "2026-12-04T14:09:10.350Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_47260981958",
-    "workflow_run_id": 47260981958,
+    "logical_job_id": "ghjob_47317593232",
+    "workflow_run_id": 47317593232,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 5,
+    "processed_products": 273,
     "total_products": 100000,
-    "completed_products": 5,
-    "failed_products": 0,
+    "completed_products": 263,
+    "failed_products": 10,
     "skipped_products": 0,
-    "updated_at": "2026-12-04T03:50:04.185Z"
+    "updated_at": "2026-12-04T14:09:10.350Z"
   },
   "design_profile_retries": []
 }
