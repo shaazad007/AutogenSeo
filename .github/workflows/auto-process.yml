@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "preview, live, profile-backfill, collections, enqueue, or queue-worker"
+        description: "preview, live, profile-backfill, collections, enqueue, queue-worker, or bloix-generation"
         required: true
         default: "preview"
         type: choice
@@ -16,6 +16,7 @@ on:
           - collections
           - enqueue
           - queue-worker
+          - bloix-generation
       limit:
         description: "How many products to process in this run"
         required: true
@@ -28,6 +29,10 @@ on:
         description: "App-generated ID that remains stable across a workflow rerun"
         required: false
         default: ""
+      bloix_contract_version:
+        description: "Bloix generation callback and payload contract version"
+        required: false
+        default: "1"
       collection_handles:
         description: "JSON array of selected collection handles, kept in selection order"
         required: false
@@ -61,19 +66,18 @@ on:
     - cron: "0 15 * * *"  # ~8pm PKT/IST
     - cron: "10 21 * * *" # ~2:10am PKT/IST
 
-permissions:
-  contents: write
-  actions: write
-
-concurrency:
-  group: shopify-cloth-ai-run
-  cancel-in-progress: false
-  queue: max
-
 jobs:
   run:
+    if: github.event_name != 'workflow_dispatch' || inputs.mode != 'bloix-generation'
     runs-on: ubuntu-latest
     timeout-minutes: 350 # stay safely under GitHub's hard 360-minute (6h) job limit
+    permissions:
+      contents: write
+      actions: write
+    concurrency:
+      group: shopify-cloth-ai-run
+      cancel-in-progress: false
+      queue: max
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -95,7 +99,7 @@ jobs:
         run: npm install --omit=dev
 
       - name: Run processor (manual dispatch)
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' && inputs.mode != 'bloix-generation'
         timeout-minutes: 335
         env:
           SHOPIFY_STORE: ${{ secrets.SHOPIFY_STORE }}
@@ -168,3 +172,52 @@ jobs:
           done
           echo "::error::Could not push queue state after three safe rebase attempts."
           exit 1
+
+  bloix-generation:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'bloix-generation'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write
+    concurrency:
+      group: bloix-generation-${{ inputs.logical_job_id }}
+      cancel-in-progress: false
+    steps:
+      - name: Validate Bloix dispatch inputs
+        env:
+          BLOIX_JOB_ID: ${{ inputs.logical_job_id }}
+          BLOIX_CONTRACT_VERSION: ${{ inputs.bloix_contract_version }}
+          BLOIX_LIMIT: ${{ inputs.limit }}
+        run: |
+          if [[ ! "$BLOIX_JOB_ID" =~ ^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89aAbB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$ ]]; then
+            echo "::error::Bloix logical_job_id must be a UUID."
+            exit 1
+          fi
+          if [[ "$BLOIX_CONTRACT_VERSION" != "1" || "$BLOIX_LIMIT" != "1" ]]; then
+            echo "::error::Unsupported Bloix generation contract inputs."
+            exit 1
+          fi
+
+      - name: Checkout workflow source
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.workflow_sha }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate and return Bloix SEO draft
+        env:
+          BLOIX_JOB_ID: ${{ inputs.logical_job_id }}
+          BLOIX_CONTRACT_VERSION: ${{ inputs.bloix_contract_version }}
+          BLOIX_API_BASE_URL: ${{ vars.BLOIX_API_BASE_URL }}
+          BLOIX_OIDC_AUDIENCE: bloix-api
+          BLOIX_GITHUB_CALLBACK_HMAC_SECRET: ${{ secrets.BLOIX_GITHUB_CALLBACK_HMAC_SECRET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node scripts/bloix-generation.js

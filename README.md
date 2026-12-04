@@ -93,6 +93,18 @@ Router Gemini → Groq → Cloudflare order mein chalta hai. Dono Cloudflare sec
 5. Santusht hone ke baad, `mode: live`, `limit: 10` se ek chota asli test chalayein aur Shopify Admin mein jakar 1-2 products khud dekh lein.
 6. Sab theek lage to nightly automatic run (`0 21 * * *` UTC, yani roz raat) apne-aap chalti rahegi — kuch karne ki zaroorat nahi.
 
+### E) Bloix generation mode (server integration)
+
+The `bloix-generation` mode is a separate, read-only GitHub Actions job. It does not run the Shopify processor or write Shopify progress/queue files. The server dispatches it with contract version `1` and a Bloix job UUID; the job obtains a GitHub OIDC token, reads the product payload from Bloix, reuses the existing combined Vision + SEO generator, and posts a timestamped HMAC callback.
+
+Configure these repository Actions values only when the Bloix server's T010/T019 prerequisites are ready:
+
+- **Variable `BLOIX_API_BASE_URL`** — public HTTPS origin of the Bloix API, without a path suffix.
+- **Secret `BLOIX_GITHUB_CALLBACK_HMAC_SECRET`** — a random secret of at least 32 bytes. It must match the value resolved by the Bloix server secret manager; never put it in workflow inputs or source.
+- **Existing provider secrets** — `GEMINI_API_KEY` (primary), with optional `GROQ_API_KEY`, `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` fallbacks.
+
+Do not enable Bloix dispatch until the server has the matching API URL and callback secret reference. The workflow job uses only `contents: read` and `id-token: write`; Shopify processing retains its separate write permissions and serialized concurrency group.
+
 ---
 
 ## Rozana Progress kahan dekhein
