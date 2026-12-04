@@ -3,10 +3,10 @@
   "total_done": 0,
   "today_done": 0,
   "today_date": "2026-12-04",
-  "last_product_id": "gid://shopify/Product/8527791423716",
-  "last_product_title": "Sapphire U3PESG24V825 Signature Fall Winter 2024",
-  "last_run_started_at": "2026-12-04T10:37:07.606Z",
-  "last_run_finished_at": "2026-12-04T14:09:10.350Z",
+  "last_product_id": "gid://shopify/Product/8527792505060",
+  "last_product_title": "Sapphire 3PEDY24DFV84 Signature Fall Winter 2024",
+  "last_run_started_at": "2026-12-04T17:46:49.179Z",
+  "last_run_finished_at": "2026-12-04T18:25:13.274Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_47317593232",
-    "workflow_run_id": 47317593232,
+    "logical_job_id": "ghjob_47390635796",
+    "workflow_run_id": 47390635796,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 273,
+    "processed_products": 27,
     "total_products": 100000,
-    "completed_products": 263,
-    "failed_products": 10,
+    "completed_products": 23,
+    "failed_products": 4,
     "skipped_products": 0,
-    "updated_at": "2026-12-04T14:09:10.350Z"
+    "updated_at": "2026-12-04T18:25:13.274Z"
   },
   "design_profile_retries": []
 }
