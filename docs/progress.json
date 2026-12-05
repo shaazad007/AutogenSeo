@@ -3,10 +3,10 @@
   "total_done": 0,
   "today_done": 0,
   "today_date": "2026-12-05",
-  "last_product_id": "gid://shopify/Product/8527793488100",
-  "last_product_title": "Sapphire 3PESG24V71LS Signature Fall Winter 2024",
-  "last_run_started_at": "2026-12-05T02:51:33.794Z",
-  "last_run_finished_at": "2026-12-05T03:01:53.026Z",
+  "last_product_id": "gid://shopify/Product/8504032133348",
+  "last_product_title": "Essen 02desrn22v17 Sapphire Online Lawn Vol 1 2022",
+  "last_run_started_at": "2026-12-05T11:17:43.978Z",
+  "last_run_finished_at": "2026-12-05T16:29:24.665Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_47469958782",
-    "workflow_run_id": 47469958782,
+    "logical_job_id": "ghjob_47513707995",
+    "workflow_run_id": 47513707995,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 5,
+    "processed_products": 472,
     "total_products": 100000,
-    "completed_products": 5,
-    "failed_products": 0,
+    "completed_products": 459,
+    "failed_products": 13,
     "skipped_products": 0,
-    "updated_at": "2026-12-05T03:01:53.026Z"
+    "updated_at": "2026-12-05T16:29:24.665Z"
   },
   "design_profile_retries": []
 }
