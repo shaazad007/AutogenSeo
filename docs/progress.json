@@ -3,10 +3,10 @@
   "total_done": 0,
   "today_done": 0,
   "today_date": "2026-12-06",
-  "last_product_id": "gid://shopify/Product/8483574087908",
-  "last_product_title": "Nishat Linen 3 Piece - Embroidered Suit - KFS24-85 Luxury Collection 2024",
-  "last_run_started_at": "2026-12-06T17:42:47.875Z",
-  "last_run_finished_at": "2026-12-06T17:59:04.856Z",
+  "last_product_id": "gid://shopify/Product/8483573367012",
+  "last_product_title": "Nishat Linen 2 Piece - Embroidered Suit - KPS24-24 Luxury Collection 2024",
+  "last_run_started_at": "2026-12-06T22:14:06.523Z",
+  "last_run_finished_at": "2026-12-06T22:24:23.892Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_47680760746",
-    "workflow_run_id": 47680760746,
+    "logical_job_id": "ghjob_47708806051",
+    "workflow_run_id": 47708806051,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 19,
+    "processed_products": 9,
     "total_products": 100000,
-    "completed_products": 19,
+    "completed_products": 9,
     "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-06T17:59:04.856Z"
+    "updated_at": "2026-12-06T22:24:23.892Z"
   },
   "design_profile_retries": []
 }
