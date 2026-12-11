@@ -2,11 +2,11 @@
   "total_products": 10000,
   "total_done": 0,
   "today_done": 0,
-  "today_date": "2026-12-10",
-  "last_product_id": "gid://shopify/Product/8351904334052",
-  "last_product_title": "Nishat Linen 3 Piece - Printed Embroidered Suit - 42401559 Eid Ul Adha Collection 2024",
-  "last_run_started_at": "2026-12-10T17:25:02.748Z",
-  "last_run_finished_at": "2026-12-10T17:32:45.919Z",
+  "today_date": "2026-12-11",
+  "last_product_id": "gid://shopify/Product/8351887556836",
+  "last_product_title": "Nishat Linen 3 Piece - Printed Suit - 42401666 Eid Ul Adha Collection 2024",
+  "last_run_started_at": "2026-12-11T02:24:09.685Z",
+  "last_run_finished_at": "2026-12-11T02:32:57.838Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_48603806293",
-    "workflow_run_id": 48603806293,
+    "logical_job_id": "ghjob_48697798684",
+    "workflow_run_id": 48697798684,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 4,
+    "processed_products": 5,
     "total_products": 100000,
-    "completed_products": 4,
+    "completed_products": 5,
     "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-10T17:32:45.919Z"
+    "updated_at": "2026-12-11T02:32:57.838Z"
   },
   "design_profile_retries": []
 }
