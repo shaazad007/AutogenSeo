@@ -1,0 +1,266 @@
+PRODUCT: Charizma Embroidered Raw-Silk Cma-5-168 Collection
+URL HANDLE (unchanged): charizma-embroidered-raw-silk-cma-5-168-collection
+TITLE: unchanged — this system never edits the product title
+--------------------------------------------------
+META DESCRIPTION (131 chars):
+Charizma Embroidered Raw-Silk Cma-5-168 Collection features antique-gold embellishments. View product details and available options
+
+TAGS:
+charizma, raw silk, emerald green, sharara, embroidered shirt, festive wear, wedding guest, formal wear
+
+IMAGE ALT TEXT:
+Charizma deep emerald green raw-silk open-front shirt and sharara with antique-gold embellishments.
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Charizma",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "emerald green",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "secondary": {
+      "value": "antique-gold",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "Raw-Silk",
+      "source": "title",
+      "confidence": 1
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": "antique-gold embellishments",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "embellishments": {
+      "value": "antique-gold embellishments",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": "classic craftsmanship",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": "neckline, borders, sleeves, and hem",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": "straight-cut, open-front",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "silhouette": {
+      "value": "contemporary silhouettes",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": "embellished borders",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "embroidery": {
+      "value": "antique-gold embellishments",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": "straight",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": "embroidered border",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "embroidery": {
+      "value": "delicate embroidery at the hem",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": "sharara",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "colour": {
+      "value": "emerald green",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    "embellishment": {
+      "value": "fine scattered embellishments and richly embroidered border",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "design_style": {
+    "value": "traditional",
+    "source": "old_description",
+    "confidence": 0.9
+  },
+  "occasion": [
+    {
+      "value": "Festive Wear",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    {
+      "value": "Formal Wear",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    {
+      "value": "Wedding Guest",
+      "source": "old_description",
+      "confidence": 0.9
+    }
+  ],
+  "matching_keywords": [
+    "charizma raw silk",
+    "emerald green sharara",
+    "embroidered raw silk suit",
+    "festive wear green outfit"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.95,
+    "image_fingerprint": "bd5f06b818d632201a25fa0bb06ea8170e28cfe24f168d748965c92e197b6142",
+    "source_fingerprint": "472e6be4a08fb3871f1de59e28e65c39831790b2047a3d7f64e43c1b86404850"
+  }
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": "Raw-Silk",
+  "occasion": [
+    "Festive Wear",
+    "Formal Wear",
+    "Wedding Guest"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": 3,
+  "shirt_fabric": "Raw-Silk",
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Shirt & Sharara Set",
+  "collection_name": "Winter Raw-Silk",
+  "collection_year": 2026
+}
+
+DESCRIPTION HTML:
+<p>Rendered in a deep emerald green shade, this ensemble from Charizma highlights traditional craftsmanship through structured tailoring and intricate detailing.</p>
+<h2>Design &amp; Embroidery</h2><p>The straight-cut, open-front shirt features detailed antique-gold embellishments along the neckline, borders, and sleeves, complemented by delicate embroidery at the hem. It is paired with a flowing sharara finished with fine scattered embellishments and an embroidered border.</p>
+<h2>Product Details</h2><ul><li>Deep emerald green raw-silk fabric</li><li>Straight-cut, open-front shirt design</li><li>Antique-gold embellishments on neckline, borders, and sleeves</li><li>Flowing sharara with scattered embellishments and embroidered border</li><li>Shirt: Straight-cut, open-front design in raw silk with antique-gold embellishments and hem embroidery</li><li>Sharara: Flowing lower with scattered embellishments and an embroidered border</li></ul>

@@ -1,0 +1,247 @@
+PRODUCT: Jazmin Digital Printed Premium Viscose
+URL HANDLE (unchanged): jazmin-digital-printed-premium-viscose-digital-printed-premium-viscose
+TITLE: unchanged — this system never edits the product title
+--------------------------------------------------
+META DESCRIPTION (123 chars):
+Jazmin Digital Printed Premium Viscose features digital printed premium viscose. View product details and available options
+
+TAGS:
+jazmin, viscose, printed shirt, twill shawl, three piece, womens wear, digital print
+
+IMAGE ALT TEXT:
+Jazmin digital printed premium viscose three-piece outfit with matching twill shawl
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Jazmin",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "red",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "secondary": {
+      "value": "brown",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "contrast": {
+      "value": "gold",
+      "source": "image",
+      "confidence": 0.8
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "Viscose",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "dupatta": {
+      "value": "Twill",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "trouser": {
+      "value": "Viscose",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": "collared",
+      "source": "image",
+      "confidence": 0.7
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": "tassels",
+      "source": "image",
+      "confidence": 0.8
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "silhouette": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": "long",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": "straight",
+      "source": "image",
+      "confidence": 0.7
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": "gold",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "print": {
+      "value": "digital printed",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": "Twill",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "traditional",
+    "source": "image",
+    "confidence": 0.8
+  },
+  "occasion": [],
+  "matching_keywords": [
+    "digital printed viscose",
+    "twill shawl",
+    "three piece suit",
+    "printed shirt"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.873,
+    "image_fingerprint": "05d04c2756cd2b30b1594fdd090ec4637eabdcce1c1ca865546241a31305ae22",
+    "source_fingerprint": "f802e4c9d9ba385e3984606a920c7553a6ddf89003c8a48f99c74cf265554898"
+  }
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": "Viscose",
+  "occasion": [],
+  "season": [
+    "Winter",
+    "Autumn"
+  ],
+  "stitching_type": null,
+  "piece_count": 3,
+  "shirt_fabric": "Viscose",
+  "dupatta_fabric": "Twill",
+  "trouser_fabric": "Viscose",
+  "outfit_type": "Shirt & Trouser Set",
+  "collection_name": "Winter Viscose",
+  "collection_year": 2026
+}
+
+DESCRIPTION HTML:
+<p>A coordinated three-piece look featuring a digital printed premium viscose shirt and bottom, finished with a matching digital printed twill shawl.</p>
+<h2>Silhouette &amp; Details</h2><p>This ensemble presents a cohesive aesthetic through intricate digital printing across all three pieces, pairing a patterned viscose shirt and bottom with a complementary twill shawl.</p><ul><li>Three-piece coordinated set</li><li>Digital printed premium viscose shirt and bottom</li><li>Digital printed twill shawl with tassel details</li></ul>
+<h2>Dupatta &amp; Trouser</h2><p>Crafted from premium viscose for the shirt and bottom, paired with a matching twill shawl.</p><ul><li>Shirt: Digital printed premium viscose</li><li>Bottom: Digital printed premium viscose</li><li>Shawl: Matching digital printed twill</li></ul>

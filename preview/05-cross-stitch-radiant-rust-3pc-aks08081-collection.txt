@@ -1,0 +1,248 @@
+PRODUCT: Cross Stitch Radiant Rust-3pc Aks08081 Collection
+URL HANDLE (unchanged): cross-stitch-radiant-rust-3pc-aks08081-collection
+TITLE: unchanged — this system never edits the product title
+--------------------------------------------------
+META DESCRIPTION (123 chars):
+Cross Stitch Radiant Rust-3pc Aks08081 Collection features printed marina shirt. View product details and available options
+
+TAGS:
+cross stitch, marina, unstitched, 3-piece, printed shirt, embroidered trouser, digital printed dupatta, aks08081
+
+IMAGE ALT TEXT:
+Cross Stitch unstitched 3-piece rust marina printed shirt with embroidered patti, trouser, and digital printed dupatta.
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Cross Stitch",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "Rust",
+      "source": "title",
+      "confidence": 0.9
+    },
+    "secondary": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "Marina",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "dupatta": {
+      "value": "Marina",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "trouser": {
+      "value": "Marina",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": "sleeves",
+      "source": "old_description",
+      "confidence": 0.9
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "silhouette": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": "embroidered patti",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": "digital printed",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": "Marina",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": "embroidered",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "design_style": {
+    "value": "traditional",
+    "source": "image",
+    "confidence": 0.7
+  },
+  "occasion": [],
+  "matching_keywords": [
+    "cross stitch",
+    "radiant rust",
+    "aks08081",
+    "marina suit",
+    "unstitched 3 piece"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.955,
+    "image_fingerprint": "650052c987a082d9a4b9ee2ed7cdee3a52657bcb9811fc391711a77d7e1833b4",
+    "source_fingerprint": "edbc8eb9e908c3f03c053c63b479b73448bee7e316c8a1c7861f8093cd3e6769"
+  }
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": "Marina",
+  "occasion": [],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": 3,
+  "shirt_fabric": "Marina",
+  "dupatta_fabric": "Marina",
+  "trouser_fabric": "Marina",
+  "outfit_type": "Shirt & Trouser Set",
+  "collection_name": "Winter Marina",
+  "collection_year": 2026
+}
+
+DESCRIPTION HTML:
+<p>The Cross Stitch Radiant Rust 3-piece unstitched ensemble from the Aks08081 collection pairs a printed marina shirt with coordinating embroidered details and a matching digital printed dupatta.</p>
+<h2>Design &amp; Embroidery</h2><p>This unstitched three-piece set features a printed marina shirt accompanied by 40&quot; of embroidered patti for the sleeves, a 2.5m embroidered marina trouser, and a 2.5m marina digital printed dupatta.</p>
+<h2>Product Details</h2><ul><li>Unstitched 3-piece ensemble</li><li>Marina digital-printed shirt (3m)</li><li>40 inches of embroidered sleeve patti</li><li>Marina embroidered trouser (2.5m)</li><li>Marina digital printed dupatta (2.5m)</li><li>Shirt: Printed Marina (3m)</li><li>Sleeve Patti: Embroidered (40&quot;)</li><li>Trouser: Marina Embroidered (2.5m)</li><li>Dupatta: Marina Digital Printed (2.5m)</li></ul>
+<h2>Styling Notes</h2><p>Tailor this unstitched set to your preferred measurements and fit.</p>

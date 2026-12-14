@@ -1,0 +1,268 @@
+PRODUCT: Charizma Embroidered Raw-Silk Cma-5-169 Collection
+URL HANDLE (unchanged): charizma-embroidered-raw-silk-cma-5-169-collection
+TITLE: unchanged — this system never edits the product title
+--------------------------------------------------
+META DESCRIPTION (131 chars):
+Charizma Embroidered Raw-Silk Cma-5-169 Collection features antique-gold embellishments. View product details and available options
+
+TAGS:
+charizma, raw silk, red dress, sharara set, embroidered suit, festive wear, formal wear, open front shirt
+
+IMAGE ALT TEXT:
+Charizma deep red raw silk open-front shirt paired with an embroidered sharara lower.
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Charizma",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "deep red",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    "secondary": {
+      "value": "antique-gold",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "Raw Silk",
+      "source": "title",
+      "confidence": 0.9
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": "round",
+      "source": "image",
+      "confidence": 0.7
+    },
+    "embroidery": {
+      "value": "antique-gold embellishments",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    "embellishments": {
+      "value": "tassels",
+      "source": "image",
+      "confidence": 0.7
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": "traditional",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": "intricate",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    "placement": {
+      "value": "neckline, borders, sleeves, and hem",
+      "source": "old_description",
+      "confidence": 0.9
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": "straight-cut",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    "silhouette": {
+      "value": "open-front",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": "long",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": "embroidered",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    "embroidery": {
+      "value": "antique-gold",
+      "source": "old_description",
+      "confidence": 0.8
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": "straight",
+      "source": "image",
+      "confidence": 0.7
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": "embroidered",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    "embroidery": {
+      "value": "hem embroidery",
+      "source": "old_description",
+      "confidence": 0.8
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": "sharara",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    "colour": {
+      "value": "deep red",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    "embellishment": {
+      "value": "scattered embellishments and embroidered border",
+      "source": "old_description",
+      "confidence": 0.9
+    }
+  },
+  "design_style": {
+    "value": "traditional",
+    "source": "old_description",
+    "confidence": 0.8
+  },
+  "occasion": [
+    {
+      "value": "Festive Wear",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    {
+      "value": "Formal Wear",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    {
+      "value": "Wedding Guest",
+      "source": "old_description",
+      "confidence": 0.7
+    }
+  ],
+  "matching_keywords": [
+    "charizma",
+    "raw silk",
+    "red sharara",
+    "embroidered suit",
+    "festive wear"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.828,
+    "image_fingerprint": "96b8d789d1cf9ea72b2b6dba89322caa9f06812e94abe735a66cd5df81d1519d",
+    "source_fingerprint": "49ce399748a1d6b4200e4652e3bfc07d1c3561812497716a6678c9dc0b2de2ad"
+  }
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": null,
+  "occasion": [
+    "Festive Wear",
+    "Formal Wear",
+    "Wedding Guest"
+  ],
+  "season": [
+    "Winter",
+    "Autumn"
+  ],
+  "stitching_type": null,
+  "piece_count": 3,
+  "shirt_fabric": null,
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Shirt & Sharara Set",
+  "collection_name": null,
+  "collection_year": 2026
+}
+
+DESCRIPTION HTML:
+<p>Rendered in a deep red tone, this Charizma ensemble pairs classic craftsmanship with a contemporary silhouette.</p>
+<h2>Silhouette &amp; Details</h2><p>The configuration features an open-front, straight-cut shirt combined with a flowing sharara lower.</p><ul><li>Deep red raw silk construction</li><li>Antique-gold embellishments along the neckline, borders, and sleeves</li><li>Open-front straight-cut shirt design with delicate hem embroidery</li><li>Sharara lower featuring scattered fine embellishments and a rich border</li></ul>
+<h2>Dupatta &amp; Trouser</h2><p>Crafted from raw silk, the set incorporates intricately detailed components designed for formal settings.</p><ul><li>Shirt: Straight-cut, open-front raw silk shirt with antique-gold embellishments</li><li>Sharara: Flowing lower with scattered embellishments and an embroidered border</li></ul>

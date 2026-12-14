@@ -1,13 +1,13 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 0,
+  "today_done": 5,
   "today_date": "2026-12-14",
-  "last_product_id": "gid://shopify/Product/8015185019108",
-  "last_product_title": "Nishat Linen 42301698 Barg Pre Fall Summer Collection",
-  "last_run_started_at": "2026-12-14T09:28:17.252Z",
-  "last_run_finished_at": "2026-12-14T13:40:21.918Z",
-  "status": "paused_provider_limits",
+  "last_product_id": "gid://shopify/Product/15578709557476",
+  "last_product_title": "Cross Stitch Radiant Rust-3pc Aks08081 Collection",
+  "last_run_started_at": "2026-12-14T16:33:02.843Z",
+  "last_run_finished_at": "2026-12-14T16:36:22.554Z",
+  "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
   "collections": {
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_49254464675",
-    "workflow_run_id": 49254464675,
+    "logical_job_id": "ghjob_49336123117",
+    "workflow_run_id": 49336123117,
     "github_run_attempt": 1,
-    "product_status": "partially_completed",
-    "processed_products": 310,
-    "total_products": 100000,
-    "completed_products": 303,
-    "failed_products": 7,
+    "product_status": "completed",
+    "processed_products": 5,
+    "total_products": 5,
+    "completed_products": 5,
+    "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-14T13:40:21.918Z"
+    "updated_at": "2026-12-14T16:36:22.554Z"
   },
   "design_profile_retries": []
 }
