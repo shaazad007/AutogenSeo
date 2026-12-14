@@ -3,6 +3,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const { ShopifyClient } = require("../lib/shopify");
+const { PRODUCT_METAFIELD_DEFINITIONS } = require("../lib/productMetafields");
 
 const productId = "gid://shopify/Product/42";
 const designProfile = {
@@ -79,6 +80,72 @@ test("creates compatible product JSON definition, writes profile, verifies readb
   assert.equal(calls.filter((call) => call.query.includes("CreateDesignProfileDefinition")).length, 1);
   assert.equal(calls.filter((call) => call.query.includes("SetDesignProfile")).length, 1);
   assert.deepEqual(JSON.parse(stored).metadata.image_fingerprint, "a".repeat(64));
+});
+
+test("writes typed product metafields after verifying Shopify definitions", async () => {
+  let savedInputs;
+  const client = mockClient(async (query, variables = {}) => {
+    if (query.includes("ProductMetafieldDefinitions")) {
+      return {
+        metafieldDefinitions: {
+          nodes: PRODUCT_METAFIELD_DEFINITIONS.map((item) => ({
+            namespace: "custom",
+            key: item.key,
+            ownerType: "PRODUCT",
+            type: { name: item.type },
+          })),
+        },
+      };
+    }
+    if (query.includes("SetProductMetafields")) {
+      savedInputs = variables.metafields;
+      return {
+        metafieldsSet: {
+          metafields: savedInputs.map(({ namespace, key, type, value }) => ({ namespace, key, type, value })),
+          userErrors: [],
+        },
+      };
+    }
+    throw new Error("Unexpected GraphQL query");
+  });
+
+  const result = await client.writeProductMetafields(productId, {
+    fabric: "Lawn",
+    occasion: ["Mehndi", "Wedding Guest"],
+    season: ["Summer"],
+    stitching_type: "Unstitched",
+    piece_count: 3,
+    shirt_fabric: "Lawn",
+    dupatta_fabric: "Chiffon",
+    trouser_fabric: "Cotton",
+    outfit_type: "Shalwar Kameez",
+    collection_name: "Summer Lawn",
+    collection_year: 2026,
+  });
+
+  assert.deepEqual(result, { written: 11, verified: true });
+  assert.equal(savedInputs.find((item) => item.key === "occasion").type, "list.single_line_text_field");
+  assert.equal(savedInputs.find((item) => item.key === "occasion").value, '["Mehndi","Wedding Guest"]');
+  assert.equal(savedInputs.find((item) => item.key === "piece_count").type, "number_integer");
+  assert.equal(savedInputs.find((item) => item.key === "piece_count").value, "3");
+  assert.equal(savedInputs.find((item) => item.key === "collection_year").value, "2026");
+});
+
+test("refuses to write product metafields when a configured definition is missing", async () => {
+  let mutationCalled = false;
+  const client = mockClient(async (query) => {
+    if (query.includes("ProductMetafieldDefinitions")) {
+      return { metafieldDefinitions: { nodes: [] } };
+    }
+    mutationCalled = true;
+    throw new Error("unexpected mutation");
+  });
+
+  await assert.rejects(
+    client.writeProductMetafields(productId, { collection_year: 2026 }),
+    /missing: custom\.fabric/,
+  );
+  assert.equal(mutationCalled, false);
 });
 
 test("profile backfill fetch selects only ai-done products missing custom.custom_ai_design", async () => {

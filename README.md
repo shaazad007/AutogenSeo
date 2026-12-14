@@ -22,6 +22,26 @@ Normal live, queue-worker, and scheduled runs write `custom.custom_ai_design` on
 
 Collection brand names are accepted only from `brand_collection_handles` in `config.json`; this is an explicit allow-list of Shopify collection handles. Unlisted sale/category collections are ignored and Shopify vendor is used as fallback. Leave the list empty to use vendor for brand facts.
 
+### Product detail metafields
+
+Live processing also writes these existing product definitions in the `custom` namespace. Their Shopify definitions must exist with the listed types; the worker checks the definitions before writing and reports missing or incompatible definitions instead of silently changing them.
+
+| Metafield | Shopify type | Value rules |
+|---|---|---|
+| `custom.fabric` | Single line text | Main fabric, verified from title/original description |
+| `custom.occasion` | List of single line text | Supported event/wear labels; never Indoor/Outdoor or guessed from a staged background |
+| `custom.season` | List of single line text | Dominant verified fabric is primary; processing month in Pakistan is secondary |
+| `custom.stitching_type` | Single line text | Explicit title/description wording only |
+| `custom.piece_count` | Integer | Explicit count or clearly named components in title/description; never image-counted |
+| `custom.shirt_fabric` | Single line text | Verified description/title |
+| `custom.dupatta_fabric` | Single line text | Verified description/title |
+| `custom.trouser_fabric` | Single line text | Verified description/title |
+| `custom.outfit_type` | Single line text | Garment type from image plus supported component details |
+| `custom.collection_name` | Single line text | Product-derived label such as `Summer Lawn`; not Shopify collection membership |
+| `custom.collection_year` | Integer | Year in product title, otherwise current Pakistan year |
+
+Preview mode includes the normalized values in each preview file and does not write them to Shopify. Live mode writes the values during the same AI product pass; no second image-analysis request is made. Unverified single-value fields are left untouched rather than populated with guesses.
+
 ### Product content specification
 
 The AI Vision, Design Profile, editorial description, factual SEO metadata, semantic HTML, and preview requirements are documented in the [AI Vision + SEO Product Content Master Spec](docs/AUTOGENSEO_AI_VISION_SEO_PRODUCT_CONTENT_MASTER_SPEC.md).

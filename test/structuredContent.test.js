@@ -58,6 +58,25 @@ test("prompt requests structured content, one stable voice, and supplier rewriti
   assert.match(prompt, /Do not automatically add the store brand/);
 });
 
+test("prompt requests grounded Shopify product metafields in the same vision call", () => {
+  const prompt = buildCombinedPromptText({
+    promptConfig: config,
+    product: {
+      id: "1",
+      title: "Lawn Shirt and Dupatta",
+      originalDescriptionHtml: "Lawn shirt with chiffon dupatta.",
+    },
+    designer: null,
+    modelMatch: null,
+  });
+  assert.match(prompt, /"product_metafields"/);
+  assert.match(prompt, /Never identify fabric from an image/);
+  assert.match(prompt, /Do not use Indoor or Outdoor/);
+  assert.match(prompt, /shirt \+ dupatta = 2/);
+  assert.match(prompt, /current Pakistan processing month/);
+  assert.match(prompt, /"collection_year": \d{4}/);
+});
+
 test("meta description is factual and never falls back to the store brand", () => {
   const first = buildMetaDescription({ title: "Embroidered Lawn Suit", detail: "gold floral embroidery", fallbackBrand: "Sara Clothes" });
   const second = buildMetaDescription({ title: "Embroidered Lawn Suit", detail: "gold floral embroidery", fallbackBrand: "Sara Clothes" });
