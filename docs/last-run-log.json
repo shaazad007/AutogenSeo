@@ -1,24 +1,12 @@
 {
-  "mode": "preview",
-  "finished_at": "2026-12-14T16:36:22.555Z",
-  "processed": 5,
-  "failed": 0,
+  "mode": "live",
+  "finished_at": "2026-12-14T16:54:06.978Z",
+  "processed": 0,
+  "failed": 1,
   "stopReason": null,
   "lines": [
-    "[16:33:04] Analyzing + writing (Gemini) for: Jazmin Digital Printed Premium Viscose",
-    "[16:33:09] Preview written for: Jazmin Digital Printed Premium Viscose",
-    "[16:33:09] Waiting 30s for rate-limit guard...",
-    "[16:33:39] Analyzing + writing (Gemini) for: Jazmin Digital Printed Premium Viscose",
-    "[16:33:52] Preview written for: Jazmin Digital Printed Premium Viscose",
-    "[16:33:52] Waiting 30s for rate-limit guard...",
-    "[16:34:22] Analyzing + writing (Gemini) for: Charizma Embroidered Raw-Silk Cma-5-168 Collection",
-    "[16:34:28] Preview written for: Charizma Embroidered Raw-Silk Cma-5-168 Collection",
-    "[16:34:28] Waiting 30s for rate-limit guard...",
-    "[16:34:58] Analyzing + writing (Gemini) for: Charizma Embroidered Raw-Silk Cma-5-169 Collection",
-    "[16:35:04] Preview written for: Charizma Embroidered Raw-Silk Cma-5-169 Collection",
-    "[16:35:04] Waiting 30s for rate-limit guard...",
-    "[16:35:34] Analyzing + writing (Gemini) for: Cross Stitch Radiant Rust-3pc Aks08081 Collection",
-    "[16:35:52] Preview written for: Cross Stitch Radiant Rust-3pc Aks08081 Collection",
-    "[16:35:52] Waiting 30s for rate-limit guard..."
+    "[16:53:33] Analyzing + writing (Gemini) for: Jazmin Digital Printed Premium Viscose",
+    "[16:53:36] FAILED: 'Jazmin Digital Printed Premium Viscose' — Shopify product metafield definitions are not ready (incompatible: custom.piece_count (expected number_integer, found single_line_text_field)).",
+    "[16:53:36] Waiting 30s for rate-limit guard..."
   ]
 }
