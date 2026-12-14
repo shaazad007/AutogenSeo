@@ -163,6 +163,28 @@ Design Profile categories include:
 
 Unknown facts must remain unknown rather than being invented.
 
+### 5.1 Additional Shopify product metafields
+
+The same multimodal response also supplies the existing product metafields
+`custom.fabric`, `custom.occasion`, `custom.season`,
+`custom.stitching_type`, `custom.piece_count`, `custom.shirt_fabric`,
+`custom.dupatta_fabric`, `custom.trouser_fabric`, `custom.outfit_type`,
+`custom.collection_name`, and `custom.collection_year`.
+
+Fabric, stitching type, and piece count must be grounded in the product title
+or original description; fabric and piece count must never be inferred from
+images. Season uses the dominant verified fabric as its main signal and the
+current Pakistan processing month only as secondary context. Occasion labels
+must describe supported event/wear suitability, not the photo location:
+`Indoor` and `Outdoor` are not occasion values, and a staged background alone
+must not determine an event. `collection_name` is a product-derived label
+(for example, `Summer Lawn`), not Shopify collection membership. The year in
+the title takes precedence; otherwise use the current Pakistan year.
+
+The Shopify metafield definitions and exact types are listed in the project
+README. Preview mode displays normalized values without writing them; live
+processing writes them in the same AI pass.
+
 ---
 
 ## 6. Brand Resolution

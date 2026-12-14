@@ -13,6 +13,19 @@ const response = {
   key_visual_detail: "gold embroidery",
   tags: ["green organza", "gold embroidery"],
   image_alt_text: "Green organza suit with gold embroidery",
+  product_metafields: {
+    fabric: "Organza",
+    occasion: ["Party Wear", "Outdoor"],
+    season: ["Winter"],
+    stitching_type: "",
+    piece_count: null,
+    shirt_fabric: "Organza",
+    dupatta_fabric: "",
+    trouser_fabric: "",
+    outfit_type: "Shalwar Kameez",
+    collection_name: "",
+    collection_year: 2026,
+  },
   design_profile: {
     brand: { value: "Sara Clothes", source: "shopify_vendor", confidence: 1 },
     colours: { primary: { value: "green", source: "image", confidence: 0.9 } },
@@ -94,7 +107,8 @@ function installMockFetch(t) {
 }
 
 function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = false, aiDone = false } = {}) {
-  const counters = { backups: 0, updates: 0, altUpdates: 0, profileWrites: 0 };
+  const counters = { backups: 0, updates: 0, altUpdates: 0, profileWrites: 0, productMetafieldWrites: 0 };
+  const productMetafieldValues = [];
   const products = [{
     id: "gid://shopify/Product/42",
     title: "Green Organza Suit",
@@ -106,6 +120,7 @@ function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = fals
   }];
   return {
     counters,
+    productMetafieldValues,
     products,
     async countTotalProducts() { return 1; },
     async countUnprocessedProducts() { return 1; },
@@ -124,6 +139,11 @@ function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = fals
     async backupOriginalDescription() { counters.backups += 1; },
     async updateProduct() { counters.updates += 1; },
     async updateMediaAltText() { counters.altUpdates += 1; },
+    async writeProductMetafields(_productId, values) {
+      counters.productMetafieldWrites += 1;
+      productMetafieldValues.push(values);
+      return { written: 11, verified: true };
+    },
     async writeDesignProfile() {
       counters.profileWrites += 1;
       if (counters.profileWrites <= failProfileWrites) throw new Error("temporary profile write failure");
@@ -156,7 +176,9 @@ test("Preview includes the Design Profile and performs no Shopify writes", async
   assert.match(preview, /AI DESIGN PROFILE:/);
   assert.match(preview, /"schema_version": 1/);
   assert.equal(generationRequests(), 1);
-  assert.deepEqual(shopify.counters, { backups: 0, updates: 0, altUpdates: 0, profileWrites: 0 });
+  assert.deepEqual(shopify.counters, {
+    backups: 0, updates: 0, altUpdates: 0, profileWrites: 0, productMetafieldWrites: 0,
+  });
 });
 
 test("backup description read failure falls back per product and continues", async (t) => {
@@ -211,6 +233,9 @@ test("live profile feature flag OFF keeps SEO processing and skips profile gener
   assert.equal(generationRequests(), 1);
   assert.equal(shopify.counters.updates, 1);
   assert.equal(shopify.counters.profileWrites, 0);
+  assert.equal(shopify.counters.productMetafieldWrites, 1);
+  assert.deepEqual(shopify.productMetafieldValues[0].occasion, ["Party Wear"]);
+  assert.equal(shopify.productMetafieldValues[0].fabric, "Organza");
 });
 
 test("live profile feature flag ON generates and writes profile in the same AI request", async (t) => {
@@ -271,7 +296,9 @@ test("profile backfill refuses to run unless explicitly enabled", async (t) => {
     limit: 1,
     runLog: [],
   }), /requires AI_DESIGN_PROFILE_ENABLED=true/);
-  assert.deepEqual(shopify.counters, { backups: 0, updates: 0, altUpdates: 0, profileWrites: 0 });
+  assert.deepEqual(shopify.counters, {
+    backups: 0, updates: 0, altUpdates: 0, profileWrites: 0, productMetafieldWrites: 0,
+  });
 });
 
 test("profile write failure persists retry and recovers next run without another vision call", async (t) => {
