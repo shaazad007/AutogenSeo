@@ -185,6 +185,13 @@ The Shopify metafield definitions and exact types are listed in the project
 README. Preview mode displays normalized values without writing them; live
 processing writes them in the same AI pass.
 
+Before any live product content or SEO metafield update, refresh
+`custom.old_detail` (Shopify `rich_text_field`) with the current title,
+description, SEO title/description, handle, and tags. Replace it on every
+processing attempt so it always represents the latest state immediately
+before the attempted update. Preview may display the proposed snapshot but
+must not write it.
+
 ---
 
 ## 6. Brand Resolution

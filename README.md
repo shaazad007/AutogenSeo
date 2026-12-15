@@ -26,6 +26,8 @@ Collection brand names are accepted only from `brand_collection_handles` in `con
 
 Live processing also writes these existing product definitions in the `custom` namespace. Their Shopify definitions must exist with the listed types; the worker checks the definitions before writing and reports missing or incompatible definitions instead of silently changing them.
 
+Before a live product update, `custom.old_detail` is refreshed with a Shopify `rich_text_field` snapshot of the product's current title, description, SEO title/description, handle, and tags. Description HTML is rendered as readable text in the rich-text value. Each new processing attempt replaces this snapshot with the latest pre-update state; preview shows the snapshot but does not write it.
+
 | Metafield | Shopify type | Value rules |
 |---|---|---|
 | `custom.fabric` | Single line text | Main fabric, verified from title/original description |

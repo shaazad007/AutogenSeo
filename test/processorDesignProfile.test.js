@@ -107,7 +107,15 @@ function installMockFetch(t) {
 }
 
 function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = false, aiDone = false } = {}) {
-  const counters = { backups: 0, updates: 0, altUpdates: 0, profileWrites: 0, productMetafieldWrites: 0 };
+  const counters = {
+    backups: 0,
+    updates: 0,
+    altUpdates: 0,
+    profileWrites: 0,
+    productMetafieldWrites: 0,
+    oldDetailWrites: 0,
+  };
+  const events = [];
   const productMetafieldValues = [];
   const products = [{
     id: "gid://shopify/Product/42",
@@ -120,6 +128,7 @@ function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = fals
   }];
   return {
     counters,
+    events,
     productMetafieldValues,
     products,
     async countTotalProducts() { return 1; },
@@ -136,13 +145,19 @@ function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = fals
       if (failOriginalDescriptionRead) throw new Error("temporary Shopify read failure");
       return "";
     },
-    async backupOriginalDescription() { counters.backups += 1; },
-    async updateProduct() { counters.updates += 1; },
+    async backupOriginalDescription() { counters.backups += 1; events.push("description-backup"); },
+    async updateProduct() { counters.updates += 1; events.push("product-update"); },
     async updateMediaAltText() { counters.altUpdates += 1; },
     async writeProductMetafields(_productId, values) {
       counters.productMetafieldWrites += 1;
       productMetafieldValues.push(values);
+      events.push("product-metafields");
       return { written: 11, verified: true };
+    },
+    async writeOldDetail() {
+      counters.oldDetailWrites += 1;
+      events.push("old-detail-snapshot");
+      return { verified: true, replaced: false };
     },
     async writeDesignProfile() {
       counters.profileWrites += 1;
@@ -177,8 +192,12 @@ test("Preview includes the Design Profile and performs no Shopify writes", async
   assert.match(preview, /"schema_version": 1/);
   assert.equal(generationRequests(), 1);
   assert.deepEqual(shopify.counters, {
-    backups: 0, updates: 0, altUpdates: 0, profileWrites: 0, productMetafieldWrites: 0,
+    backups: 0, updates: 0, altUpdates: 0, profileWrites: 0,
+    productMetafieldWrites: 0, oldDetailWrites: 0,
   });
+  assert.match(preview, /PRE-UPDATE PRODUCT SNAPSHOT/);
+  assert.match(preview, /"value": "Description: "/);
+  assert.match(preview, /"value": "Organza fabric"/);
 });
 
 test("backup description read failure falls back per product and continues", async (t) => {
@@ -234,6 +253,8 @@ test("live profile feature flag OFF keeps SEO processing and skips profile gener
   assert.equal(shopify.counters.updates, 1);
   assert.equal(shopify.counters.profileWrites, 0);
   assert.equal(shopify.counters.productMetafieldWrites, 1);
+  assert.equal(shopify.counters.oldDetailWrites, 1);
+  assert.ok(shopify.events.indexOf("old-detail-snapshot") < shopify.events.indexOf("product-update"));
   assert.deepEqual(shopify.productMetafieldValues[0].occasion, ["Party Wear"]);
   assert.equal(shopify.productMetafieldValues[0].fabric, "Organza");
 });
@@ -297,7 +318,8 @@ test("profile backfill refuses to run unless explicitly enabled", async (t) => {
     runLog: [],
   }), /requires AI_DESIGN_PROFILE_ENABLED=true/);
   assert.deepEqual(shopify.counters, {
-    backups: 0, updates: 0, altUpdates: 0, profileWrites: 0, productMetafieldWrites: 0,
+    backups: 0, updates: 0, altUpdates: 0, profileWrites: 0,
+    productMetafieldWrites: 0, oldDetailWrites: 0,
   });
 });
 
