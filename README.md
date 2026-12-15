@@ -28,6 +28,10 @@ Live processing also writes these existing product definitions in the `custom` n
 
 Before a live product update, `custom.old_detail` is refreshed with a Shopify `rich_text_field` snapshot of the product's current title, description, SEO title/description, handle, and tags. Description HTML is rendered as readable text in the rich-text value. Each new processing attempt replaces this snapshot with the latest pre-update state; preview shows the snapshot but does not write it.
 
+English remains the main Shopify product description. The same AI pass also produces a factual Roman Urdu version and live processing writes it to the existing Product `custom.roman_urdu_description` (`rich_text_field`) metafield. The definition must exist with that exact owner and type; incompatible or missing definitions fail the product before its main description is updated. Preview shows both versions and performs no Shopify writes. Theme-side language toggle UI is not included in this repository.
+
+Descriptions aim for 300–400 English words, not counting the FAQ section, but remain shorter when the verified text and image cannot support more detail. Product-specific FAQs are rendered at the end as native `<details>/<summary>` accordions. Image observations can enrich visible design details; fabric, included components, lengths, breathability, fit, care, and other non-visible specifications must come from verified product text.
+
 | Metafield | Shopify type | Value rules |
 |---|---|---|
 | `custom.fabric` | Single line text | Main fabric, verified from title/original description |

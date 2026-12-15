@@ -180,8 +180,7 @@ Shopify vendor/brand followed by `Collection` (for example, `Khaadi
 Collection`), not a season/fabric label or Shopify collection membership.
 Occasion labels must describe supported event/wear suitability, not the photo location:
 `Indoor` and `Outdoor` are not occasion values, and a staged background alone
-must not determine an event. `collection_name` is a product-derived label
-(for example, `Summer Lawn`), not Shopify collection membership. The year in
+must not determine an event. The year in
 the title takes precedence; otherwise use the current Pakistan year.
 
 The Shopify metafield definitions and exact types are listed in the project
@@ -194,6 +193,13 @@ description, SEO title/description, handle, and tags. Replace it on every
 processing attempt so it always represents the latest state immediately
 before the attempted update. Preview may display the proposed snapshot but
 must not write it.
+
+The English description remains the primary product description. The Roman
+Urdu version is saved to the existing Product `custom.roman_urdu_description`
+metafield, which must be a `rich_text_field`. Live processing verifies this
+definition and the saved value before updating the primary description.
+Preview displays both versions without writing either. A storefront language
+toggle is outside this repository because the Shopify theme is not included.
 
 ---
 
@@ -359,6 +365,17 @@ Preferred long-term response shape:
     "feature_bullets": [],
     "component_bullets": []
   },
+  "roman_urdu_description_content": {
+    "intro": "",
+    "design_summary": "",
+    "fabric_components": "",
+    "visual_details": "",
+    "styling_note": "",
+    "feature_bullets": [],
+    "component_bullets": []
+  },
+  "faqs": [{"question": "", "answer": ""}],
+  "roman_urdu_faqs": [{"question": "", "answer": ""}],
   "design_profile": {},
   "key_visual_detail": "",
   "tags": [],
@@ -385,6 +402,8 @@ Therefore:
 - use `<ul><li>` for factual details,
 - never output orphan `<li>` elements,
 - use `<strong>` only for meaningful labels/facts.
+- render supported, product-specific FAQs at the end as `<details><summary>Question</summary><p>Answer</p></details>`; do not invent facts to fill FAQ slots.
+- render a separately translated Roman Urdu description from the same verified facts; English remains the primary product description.
 
 Example:
 
@@ -414,9 +433,9 @@ Do not create headings solely to place keywords.
 
 Typical paragraph target: approximately 40–80 words.
 
-Do not mechanically force a fixed word count.
+Aim for 300–400 English description words, excluding FAQs. Do not mechanically force a fixed word count.
 
-- Rich evidence → description may naturally reach roughly 150–300 words.
+- Use visually grounded observations to enrich sparse supplier copy, but do not claim hidden specifications from images.
 - Sparse evidence → remain shorter.
 - Never pad with generic SEO filler.
 
@@ -661,6 +680,8 @@ At minimum cover:
 - valid UL/LI structure,
 - deterministic layout selection,
 - only verified sections render.
+- FAQs are product-specific, fact-grounded, and rendered in a native disclosure accordion.
+- Roman Urdu description mirrors the verified English facts and is written only to its configured rich-text metafield.
 
 ### Safety / rollout
 - feature flag OFF preserves normal SEO processing,
