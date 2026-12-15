@@ -1,15 +1,15 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-15T20:39:53.688Z",
+  "finished_at": "2026-12-15T22:06:53.200Z",
   "processed": 1,
   "failed": 0,
   "stopReason": null,
   "lines": [
-    "[20:39:11] Analyzing + writing (Gemini) for: Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection",
-    "[20:39:20] Verified pre-update product snapshot for: Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection",
-    "[20:39:21] Verified 11 product metafields for: Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection",
-    "[20:39:22] Verified Roman Urdu description for: Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection",
-    "[20:39:23] Success! Updated Shopify product: 'Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection'",
-    "[20:39:23] Waiting 30s for rate-limit guard..."
+    "[22:06:02] Analyzing + writing (Gemini) for: Bonanza Satrangi Topface Micellar Cleansing Water Collection",
+    "[22:06:20] Verified pre-update product snapshot for: Bonanza Satrangi Topface Micellar Cleansing Water Collection",
+    "[22:06:21] Verified 3 product metafields for: Bonanza Satrangi Topface Micellar Cleansing Water Collection",
+    "[22:06:22] Verified Roman Urdu description for: Bonanza Satrangi Topface Micellar Cleansing Water Collection",
+    "[22:06:23] Success! Updated Shopify product: 'Bonanza Satrangi Topface Micellar Cleansing Water Collection'",
+    "[22:06:23] Waiting 30s for rate-limit guard..."
   ]
 }
