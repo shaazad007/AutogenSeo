@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 4,
+  "today_done": 5,
   "today_date": "2026-12-15",
-  "last_product_id": "gid://shopify/Product/15588866523364",
-  "last_product_title": "Bonanza Satrangi Black Wool Blended Scarf - (26z-721-78) Collection",
-  "last_run_started_at": "2026-12-15T14:29:26.288Z",
-  "last_run_finished_at": "2026-12-15T14:30:01.249Z",
+  "last_product_id": "gid://shopify/Product/15589061427428",
+  "last_product_title": "Qalamkar Qlv-02 Nayyara",
+  "last_run_started_at": "2026-12-15T14:52:06.185Z",
+  "last_run_finished_at": "2026-12-15T14:52:48.693Z",
   "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_49563406632",
-    "workflow_run_id": 49563406632,
+    "logical_job_id": "ghjob_49568255745",
+    "workflow_run_id": 49568255745,
     "github_run_attempt": 1,
-    "product_status": "failed",
+    "product_status": "completed",
     "processed_products": 1,
     "total_products": 1,
-    "completed_products": 0,
-    "failed_products": 1,
+    "completed_products": 1,
+    "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-15T14:30:01.249Z"
+    "updated_at": "2026-12-15T14:52:48.693Z"
   },
   "design_profile_retries": []
 }

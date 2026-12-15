@@ -1,12 +1,14 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-15T14:30:01.250Z",
-  "processed": 0,
-  "failed": 1,
+  "finished_at": "2026-12-15T14:52:48.694Z",
+  "processed": 1,
+  "failed": 0,
   "stopReason": null,
   "lines": [
-    "[14:29:27] Analyzing + writing (Gemini) for: Bonanza Satrangi C-Bean Round Neck Full Sleeves Sweater - (854-13) Collection",
-    "[14:29:31] FAILED: 'Bonanza Satrangi C-Bean Round Neck Full Sleeves Sweater - (854-13) Collection' — Shopify metafield custom.old_detail is missing or incompatible; expected a product rich_text_field definition.",
-    "[14:29:31] Waiting 30s for rate-limit guard..."
+    "[14:52:07] Analyzing + writing (Gemini) for: Qalamkar Qlv-02 Nayyara",
+    "[14:52:16] Verified pre-update product snapshot for: Qalamkar Qlv-02 Nayyara",
+    "[14:52:17] Verified 4 product metafields for: Qalamkar Qlv-02 Nayyara",
+    "[14:52:18] Success! Updated Shopify product: 'Qalamkar Qlv-02 Nayyara'",
+    "[14:52:18] Waiting 30s for rate-limit guard..."
   ]
 }
