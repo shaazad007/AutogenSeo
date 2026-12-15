@@ -121,6 +121,7 @@ function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = fals
     id: "gid://shopify/Product/42",
     title: "Green Organza Suit",
     handle: "green-organza-suit",
+    publishedAt: "2026-07-01T00:00:00Z",
     vendor: "Sara Clothes",
     tags: aiDone ? ["ai-done"] : [],
     descriptionHtml: "<p>Organza fabric</p>",
@@ -188,6 +189,7 @@ test("Preview includes the Design Profile and performs no Shopify writes", async
     "utf8",
   );
   assert.equal(result.processed, 1);
+  assert.match(preview, /SHOPIFY PUBLISH DATE: 2026-07-01T00:00:00Z/);
   assert.match(preview, /AI DESIGN PROFILE:/);
   assert.match(preview, /"schema_version": 1/);
   assert.equal(generationRequests(), 1);

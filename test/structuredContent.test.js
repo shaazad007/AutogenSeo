@@ -64,6 +64,8 @@ test("prompt requests grounded Shopify product metafields in the same vision cal
     product: {
       id: "1",
       title: "Lawn Shirt and Dupatta",
+      vendor: "Khaadi",
+      publishedAt: "2026-05-10T00:00:00Z",
       originalDescriptionHtml: "Lawn shirt with chiffon dupatta.",
     },
     designer: null,
@@ -73,7 +75,9 @@ test("prompt requests grounded Shopify product metafields in the same vision cal
   assert.match(prompt, /Never identify fabric from an image/);
   assert.match(prompt, /Do not use Indoor or Outdoor/);
   assert.match(prompt, /shirt \+ dupatta = 2/);
-  assert.match(prompt, /current Pakistan processing month/);
+  assert.match(prompt, /Shopify publish date: May 2026/);
+  assert.match(prompt, /current processing month .*only a weak tie-breaker/i);
+  assert.match(prompt, /exactly "\{Vendor\} Collection"/);
   assert.match(prompt, /"collection_year": \d{4}/);
 });
 

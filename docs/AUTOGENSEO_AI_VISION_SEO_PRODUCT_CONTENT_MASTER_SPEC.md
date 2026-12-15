@@ -173,9 +173,12 @@ The same multimodal response also supplies the existing product metafields
 
 Fabric, stitching type, and piece count must be grounded in the product title
 or original description; fabric and piece count must never be inferred from
-images. Season uses the dominant verified fabric as its main signal and the
-current Pakistan processing month only as secondary context. Occasion labels
-must describe supported event/wear suitability, not the photo location:
+images. Season combines visual suitability, the dominant verified fabric, and
+the Shopify product publish date's seasonal period. The current Pakistan
+processing month is only a weak tie-breaker. `collection_name` is the verified
+Shopify vendor/brand followed by `Collection` (for example, `Khaadi
+Collection`), not a season/fabric label or Shopify collection membership.
+Occasion labels must describe supported event/wear suitability, not the photo location:
 `Indoor` and `Outdoor` are not occasion values, and a staged background alone
 must not determine an event. `collection_name` is a product-derived label
 (for example, `Summer Lawn`), not Shopify collection membership. The year in
