@@ -120,7 +120,7 @@ test("writes typed product metafields after verifying Shopify definitions", asyn
     trouser_fabric: "Cotton",
     outfit_type: "Shalwar Kameez",
     collection_name: "Summer Lawn",
-    collection_year: 2026,
+    collection_year: "2026",
   });
 
   assert.deepEqual(result, { written: 11, verified: true });
@@ -128,6 +128,7 @@ test("writes typed product metafields after verifying Shopify definitions", asyn
   assert.equal(savedInputs.find((item) => item.key === "occasion").value, '["Mehndi","Wedding Guest"]');
   assert.equal(savedInputs.find((item) => item.key === "piece_count").type, "number_integer");
   assert.equal(savedInputs.find((item) => item.key === "piece_count").value, "3");
+  assert.equal(savedInputs.find((item) => item.key === "collection_year").type, "single_line_text_field");
   assert.equal(savedInputs.find((item) => item.key === "collection_year").value, "2026");
 });
 
@@ -142,7 +143,7 @@ test("refuses to write product metafields when a configured definition is missin
   });
 
   await assert.rejects(
-    client.writeProductMetafields(productId, { collection_year: 2026 }),
+    client.writeProductMetafields(productId, { collection_year: "2026" }),
     /missing: custom\.fabric/,
   );
   assert.equal(mutationCalled, false);

@@ -32,15 +32,15 @@ Before a live product update, `custom.old_detail` is refreshed with a Shopify `r
 |---|---|---|
 | `custom.fabric` | Single line text | Main fabric, verified from title/original description |
 | `custom.occasion` | List of single line text | Supported event/wear labels; never Indoor/Outdoor or guessed from a staged background |
-| `custom.season` | List of single line text | Dominant verified fabric is primary; processing month in Pakistan is secondary |
+| `custom.season` | List of single line text | AI visual suitability, dominant verified fabric, and Shopify publish season; processing month is a weak tie-breaker |
 | `custom.stitching_type` | Single line text | Explicit title/description wording only |
 | `custom.piece_count` | Integer | Explicit count or clearly named components in title/description; never image-counted |
 | `custom.shirt_fabric` | Single line text | Verified description/title |
 | `custom.dupatta_fabric` | Single line text | Verified description/title |
 | `custom.trouser_fabric` | Single line text | Verified description/title |
 | `custom.outfit_type` | Single line text | Garment type from image plus supported component details |
-| `custom.collection_name` | Single line text | Product-derived label such as `Summer Lawn`; not Shopify collection membership |
-| `custom.collection_year` | Integer | Year in product title, otherwise current Pakistan year |
+| `custom.collection_name` | Single line text | Shopify vendor/brand followed by `Collection`, e.g. `Khaadi Collection`; not Shopify collection membership |
+| `custom.collection_year` | Single line text | Plain four-digit year, e.g. `2026`; title year or current Pakistan year |
 
 Preview mode includes the normalized values in each preview file and does not write them to Shopify. Live mode writes the values during the same AI product pass; no second image-analysis request is made. Unverified single-value fields are left untouched rather than populated with guesses.
 
