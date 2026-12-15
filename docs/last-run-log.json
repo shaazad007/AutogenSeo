@@ -1,14 +1,13 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-15T18:07:29.267Z",
-  "processed": 1,
-  "failed": 0,
+  "finished_at": "2026-12-15T19:13:21.549Z",
+  "processed": 0,
+  "failed": 1,
   "stopReason": null,
   "lines": [
-    "[18:06:48] Analyzing + writing (Gemini) for: Adan Libas China Embroidered Emb-804 Collection",
-    "[18:06:57] Verified pre-update product snapshot for: Adan Libas China Embroidered Emb-804 Collection",
-    "[18:06:58] Verified 11 product metafields for: Adan Libas China Embroidered Emb-804 Collection",
-    "[18:06:59] Success! Updated Shopify product: 'Adan Libas China Embroidered Emb-804 Collection'",
-    "[18:06:59] Waiting 30s for rate-limit guard..."
+    "[19:12:36] Analyzing + writing (Gemini) for: Adan Libas China Embroidered Emb-804 Collection",
+    "[19:12:51] Verified pre-update product snapshot for: Adan Libas China Embroidered Emb-804 Collection",
+    "[19:12:51] FAILED: 'Adan Libas China Embroidered Emb-804 Collection' — Shopify product metafield definitions are not ready (incompatible: custom.collection_year (expected number_integer, found single_line_text_field)).",
+    "[19:12:51] Waiting 30s for rate-limit guard..."
   ]
 }
