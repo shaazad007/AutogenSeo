@@ -1,14 +1,14 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-15T17:35:45.824Z",
+  "finished_at": "2026-12-15T18:07:29.267Z",
   "processed": 1,
   "failed": 0,
   "stopReason": null,
   "lines": [
-    "[17:34:54] Analyzing + writing (Gemini) for: Adan Libas China Embroidered Emb-803 Collection",
-    "[17:35:13] Verified pre-update product snapshot for: Adan Libas China Embroidered Emb-803 Collection",
-    "[17:35:14] Verified 9 product metafields for: Adan Libas China Embroidered Emb-803 Collection",
-    "[17:35:15] Success! Updated Shopify product: 'Adan Libas China Embroidered Emb-803 Collection'",
-    "[17:35:15] Waiting 30s for rate-limit guard..."
+    "[18:06:48] Analyzing + writing (Gemini) for: Adan Libas China Embroidered Emb-804 Collection",
+    "[18:06:57] Verified pre-update product snapshot for: Adan Libas China Embroidered Emb-804 Collection",
+    "[18:06:58] Verified 11 product metafields for: Adan Libas China Embroidered Emb-804 Collection",
+    "[18:06:59] Success! Updated Shopify product: 'Adan Libas China Embroidered Emb-804 Collection'",
+    "[18:06:59] Waiting 30s for rate-limit guard..."
   ]
 }
