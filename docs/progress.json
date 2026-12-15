@@ -5,8 +5,8 @@
   "today_date": "2026-12-15",
   "last_product_id": "gid://shopify/Product/15588866523364",
   "last_product_title": "Bonanza Satrangi Black Wool Blended Scarf - (26z-721-78) Collection",
-  "last_run_started_at": "2026-12-15T13:37:05.440Z",
-  "last_run_finished_at": "2026-12-15T13:38:25.825Z",
+  "last_run_started_at": "2026-12-15T14:29:26.288Z",
+  "last_run_finished_at": "2026-12-15T14:30:01.249Z",
   "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_49552826351",
-    "workflow_run_id": 49552826351,
+    "logical_job_id": "ghjob_49563406632",
+    "workflow_run_id": 49563406632,
     "github_run_attempt": 1,
-    "product_status": "completed",
+    "product_status": "failed",
     "processed_products": 1,
     "total_products": 1,
-    "completed_products": 1,
-    "failed_products": 0,
+    "completed_products": 0,
+    "failed_products": 1,
     "skipped_products": 0,
-    "updated_at": "2026-12-15T13:38:25.825Z"
+    "updated_at": "2026-12-15T14:30:01.249Z"
   },
   "design_profile_retries": []
 }
