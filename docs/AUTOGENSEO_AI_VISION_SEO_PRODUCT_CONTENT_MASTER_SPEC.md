@@ -405,6 +405,8 @@ Therefore:
 - use `<strong>` only for meaningful labels/facts.
 - render supported, product-specific FAQs at the end as `<details><summary>Question</summary><p>Answer</p></details>`; do not invent facts to fill FAQ slots.
 - render separate English and Roman Urdu panels with self-contained, scoped CSS tabs; English is selected by default and the Roman Urdu copy must mirror the same verified facts.
+- render the English panel with a natural visual-theme heading, an English `Fabric & Specifications` table, practical tailoring/styling bullets, and grounded FAQs.
+- keep the Roman Urdu panel free of a duplicate specification table, but include full translated design, fabric/component, tailoring and FAQ detail.
 
 Example:
 
