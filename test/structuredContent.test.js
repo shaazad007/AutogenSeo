@@ -78,7 +78,7 @@ test("prompt requests grounded Shopify product metafields in the same vision cal
   assert.match(prompt, /Shopify publish date: May 2026/);
   assert.match(prompt, /current processing month .*only a weak tie-breaker/i);
   assert.match(prompt, /exactly "\{Vendor\} Collection"/);
-  assert.match(prompt, /"collection_year": \d{4}/);
+  assert.match(prompt, /"collection_year": "\d{4}"/);
 });
 
 test("meta description is factual and never falls back to the store brand", () => {

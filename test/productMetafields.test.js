@@ -40,7 +40,7 @@ test("normalizes verified fabrics, season, occasion, set count, and derived coll
   assert.equal(result.piece_count, 3);
   assert.equal(result.outfit_type, "Shalwar Kameez");
   assert.equal(result.collection_name, "Khaadi Collection");
-  assert.equal(result.collection_year, 2026);
+  assert.equal(result.collection_year, "2026");
 });
 
 test("does not infer fabric, stitching, or piece count from unsupported image-only values", () => {
@@ -72,7 +72,7 @@ test("uses title year or the current Pakistan year and recognizes unstitched wor
     product: { title: "Winter Khaddar Suit 2024", descriptionHtml: "Unstitched shirt and dupatta" },
     currentYear: 2026,
   });
-  assert.equal(titleYear.collection_year, 2024);
+  assert.equal(titleYear.collection_year, "2024");
   assert.equal(titleYear.stitching_type, "Unstitched");
   assert.equal(titleYear.piece_count, 2);
 
@@ -80,7 +80,7 @@ test("uses title year or the current Pakistan year and recognizes unstitched wor
     product: { title: "Embroidered Suit", descriptionHtml: "" },
     currentYear: 2026,
   });
-  assert.equal(currentYear.collection_year, 2026);
+  assert.equal(currentYear.collection_year, "2026");
 });
 
 test("ignores future product codes that look like years", () => {
@@ -88,7 +88,7 @@ test("ignores future product codes that look like years", () => {
     product: { title: "Jazmin Hand-Crafted Velvet Formal Vf-2066", descriptionHtml: "" },
     currentYear: 2026,
   });
-  assert.equal(result.collection_year, 2026);
+  assert.equal(result.collection_year, "2026");
 });
 
 test("uses product publish season as evidence while dominant verified fabric has priority", () => {

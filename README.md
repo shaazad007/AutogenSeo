@@ -40,7 +40,7 @@ Before a live product update, `custom.old_detail` is refreshed with a Shopify `r
 | `custom.trouser_fabric` | Single line text | Verified description/title |
 | `custom.outfit_type` | Single line text | Garment type from image plus supported component details |
 | `custom.collection_name` | Single line text | Shopify vendor/brand followed by `Collection`, e.g. `Khaadi Collection`; not Shopify collection membership |
-| `custom.collection_year` | Integer | Year in product title, otherwise current Pakistan year |
+| `custom.collection_year` | Single line text | Plain four-digit year, e.g. `2026`; title year or current Pakistan year |
 
 Preview mode includes the normalized values in each preview file and does not write them to Shopify. Live mode writes the values during the same AI product pass; no second image-analysis request is made. Unverified single-value fields are left untouched rather than populated with guesses.
 
