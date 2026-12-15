@@ -1,0 +1,337 @@
+PRODUCT: Bonanza Satrangi Black Wool Blended Scarf - (26z-721-78) Collection
+URL HANDLE (unchanged): bonanza-satrangi-black-wool-blended-scarf-26z-721-78-collection
+TITLE: unchanged — this system never edits the product title
+--------------------------------------------------
+META DESCRIPTION (133 chars):
+Bonanza Satrangi Black Wool Blended Scarf - (26z-721-78) Collection features fringed ends. View product details and available options
+
+TAGS:
+bonanza satrangi, black scarf, wool blended scarf, winter accessories, mens scarf, solid scarf, fringed scarf
+
+IMAGE ALT TEXT:
+Bonanza Satrangi black wool blended scarf with fringed ends
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Bonanza Satrangi",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "black",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "secondary": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "silhouette": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "modern",
+    "source": "image",
+    "confidence": 0.8
+  },
+  "occasion": [],
+  "matching_keywords": [
+    "black scarf",
+    "wool blended scarf",
+    "winter scarf",
+    "bonanza satrangi scarf"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.933,
+    "image_fingerprint": "945e1ddcb9280b523b183abefa69ab552720343b61bb9830c9e873c4d6a0ecc8",
+    "source_fingerprint": "ad2c7d4afd0793da60a4dbe865deeb1a209f313ddea4db3f426607e206cff2e9"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Bonanza Satrangi Black Wool Blended Scarf - (26z-721-78) Collection"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Details:Color: BlackFabric: Wool Blended"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "bonanza-satrangi-black-wool-blended-scarf-26z-721-78-collection"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": "Wool Blended",
+  "occasion": [],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": null,
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Scarf",
+  "collection_name": "Winter Wool Blended",
+  "collection_year": 2026
+}
+
+DESCRIPTION HTML:
+<p>The Bonanza Satrangi Black Wool Blended Scarf introduces an understated finishing element to cold-weather ensembles, rendered in a versatile black shade and crafted from a wool blended fabric.</p>
+<h2>Colour, Print &amp; Craft</h2><p>Rendered in solid black with fringed ends, this scarf presents a clean silhouette and minimalist design that coordinates easily with various garments.</p>
+<h2>Product Details</h2><p>Crafted from a wool blended fabric.</p><ul><li>Color: Black</li><li>Fabric: Wool Blended</li></ul>

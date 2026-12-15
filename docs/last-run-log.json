@@ -1,12 +1,12 @@
 {
   "mode": "preview",
-  "finished_at": "2026-12-15T13:17:46.164Z",
+  "finished_at": "2026-12-15T13:38:25.827Z",
   "processed": 1,
   "failed": 0,
   "stopReason": null,
   "lines": [
-    "[13:17:11] Analyzing + writing (Gemini) for: Jazmin Hand-Crafted Velvet Formal Vf-2066",
-    "[13:17:16] Preview written for: Jazmin Hand-Crafted Velvet Formal Vf-2066",
-    "[13:17:16] Waiting 30s for rate-limit guard..."
+    "[13:37:06] Analyzing + writing (Gemini) for: Bonanza Satrangi Black Wool Blended Scarf - (26z-721-78) Collection",
+    "[13:37:55] Preview written for: Bonanza Satrangi Black Wool Blended Scarf - (26z-721-78) Collection",
+    "[13:37:55] Waiting 30s for rate-limit guard..."
   ]
 }
