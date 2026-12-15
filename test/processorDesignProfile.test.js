@@ -157,7 +157,13 @@ function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = fals
       return "";
     },
     async backupOriginalDescription() { counters.backups += 1; events.push("description-backup"); },
-    async updateProduct() { counters.updates += 1; events.push("product-update"); },
+    async updateProduct(_productId, updates) {
+      assert.match(updates.descriptionHtml, /<style>/);
+      assert.match(updates.descriptionHtml, /<label[^>]*>English<\/label>/);
+      assert.match(updates.descriptionHtml, /<label[^>]*>Roman Urdu<\/label>/);
+      counters.updates += 1;
+      events.push("product-update");
+    },
     async updateMediaAltText() { counters.altUpdates += 1; },
     async writeProductMetafields(_productId, values) {
       counters.productMetafieldWrites += 1;
@@ -219,6 +225,9 @@ test("Preview includes the Design Profile and performs no Shopify writes", async
   assert.match(preview, /ROMAN URDU DESCRIPTION HTML/);
   assert.match(preview, /Green organza suit par gold karhai/);
   assert.match(preview, /<details><summary>Where is the embroidery\?/);
+  assert.match(preview, /<style>/);
+  assert.match(preview, /<label[^>]*>English<\/label>/);
+  assert.match(preview, /<label[^>]*>Roman Urdu<\/label>/);
 });
 
 test("backup description read failure falls back per product and continues", async (t) => {

@@ -195,11 +195,12 @@ before the attempted update. Preview may display the proposed snapshot but
 must not write it.
 
 The English description remains the primary product description. The Roman
-Urdu version is saved to the existing Product `custom.roman_urdu_description`
-metafield, which must be a `rich_text_field`. Live processing verifies this
-definition and the saved value before updating the primary description.
-Preview displays both versions without writing either. A storefront language
-toggle is outside this repository because the Shopify theme is not included.
+Urdu version appears in a second tab in the product description and is also
+saved to the existing Product `custom.roman_urdu_description` metafield, which
+must be a `rich_text_field`. The tabs include scoped CSS and native radio
+inputs, require no JavaScript, and default to English. Live processing verifies
+the metafield definition and saved value before updating the primary
+description. Preview displays both versions without writing either.
 
 ---
 
@@ -403,7 +404,7 @@ Therefore:
 - never output orphan `<li>` elements,
 - use `<strong>` only for meaningful labels/facts.
 - render supported, product-specific FAQs at the end as `<details><summary>Question</summary><p>Answer</p></details>`; do not invent facts to fill FAQ slots.
-- render a separately translated Roman Urdu description from the same verified facts; English remains the primary product description.
+- render separate English and Roman Urdu panels with self-contained, scoped CSS tabs; English is selected by default and the Roman Urdu copy must mirror the same verified facts.
 
 Example:
 
