@@ -81,6 +81,14 @@ test("uses title year or the current Pakistan year and recognizes unstitched wor
   assert.equal(currentYear.collection_year, 2026);
 });
 
+test("ignores future product codes that look like years", () => {
+  const result = normalizeProductMetafields({}, {
+    product: { title: "Jazmin Hand-Crafted Velvet Formal Vf-2066", descriptionHtml: "" },
+    currentYear: 2026,
+  });
+  assert.equal(result.collection_year, 2026);
+});
+
 test("processing date uses Pakistan local month and year", () => {
   const date = getPakistanProcessingDate(new Date("2026-12-31T20:00:00.000Z"));
   assert.deepEqual(date, { month: "January", year: 2027 });
