@@ -148,6 +148,77 @@ test("refuses to write product metafields when a configured definition is missin
   assert.equal(mutationCalled, false);
 });
 
+test("overwrites custom.old_detail with the latest verified pre-update snapshot", async () => {
+  let storedValue = JSON.stringify({ type: "root", children: [] });
+  let writeInput;
+  const client = mockClient(async (query, variables = {}) => {
+    if (query.includes("OldDetailDefinition")) {
+      return { metafieldDefinitions: { nodes: [{
+        namespace: "custom",
+        key: "old_detail",
+        ownerType: "PRODUCT",
+        type: { name: "rich_text_field" },
+      }] } };
+    }
+    if (query.includes("ExistingOldDetail")) {
+      return { product: { metafield: {
+        type: "rich_text_field",
+        value: storedValue,
+        compareDigest: "previous-snapshot-digest",
+      } } };
+    }
+    if (query.includes("SetOldDetail")) {
+      writeInput = variables.metafields[0];
+      storedValue = writeInput.value;
+      return { metafieldsSet: { metafields: [{
+        namespace: "custom",
+        key: "old_detail",
+        type: "rich_text_field",
+        value: storedValue,
+      }], userErrors: [] } };
+    }
+    throw new Error("Unexpected GraphQL query");
+  });
+
+  const result = await client.writeOldDetail(productId, {
+    title: "Current Product Title",
+    descriptionHtml: "<p>Current description</p>",
+    seo: { description: "Current SEO description" },
+    handle: "current-product-handle",
+    tags: ["existing-tag"],
+  });
+
+  assert.deepEqual(result, { verified: true, replaced: true });
+  assert.equal(writeInput.ownerId, productId);
+  assert.equal(writeInput.type, "rich_text_field");
+  assert.equal(writeInput.compareDigest, "previous-snapshot-digest");
+  const snapshot = JSON.parse(storedValue);
+  assert.ok(snapshot.children.some((paragraph) =>
+    paragraph.children.some((node) => node.value === "Current SEO description")));
+});
+
+test("refuses to write custom.old_detail when its Shopify definition is not rich text", async () => {
+  let mutationCalled = false;
+  const client = mockClient(async (query) => {
+    if (query.includes("OldDetailDefinition")) {
+      return { metafieldDefinitions: { nodes: [{
+        namespace: "custom",
+        key: "old_detail",
+        ownerType: "PRODUCT",
+        type: { name: "single_line_text_field" },
+      }] } };
+    }
+    mutationCalled = true;
+    throw new Error("unexpected mutation");
+  });
+
+  await assert.rejects(
+    client.writeOldDetail(productId, { title: "Current title" }),
+    /custom\.old_detail is missing or incompatible/,
+  );
+  assert.equal(mutationCalled, false);
+});
+
 test("profile backfill fetch selects only ai-done products missing custom.custom_ai_design", async () => {
   const client = mockClient(async (query, variables = {}) => {
     assert.match(query, /metafield\(namespace: "custom", key: "custom_ai_design"\)/);

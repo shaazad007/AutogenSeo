@@ -25,7 +25,7 @@ const promptConfig = {
 
 function loadBasePrompt() {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), "pr2-base-main-prompt-"));
-  const dependencies = ["promptShared.js", "designProfile.js", "util.js", "metaTemplates.js", "styleTemplates.js"];
+  const dependencies = ["promptShared.js", "productMetafields.js", "designProfile.js", "util.js", "metaTemplates.js", "styleTemplates.js"];
   for (const name of dependencies) {
     const content = execFileSync("git", ["show", `origin/main:lib/${name}`], { cwd: root, encoding: "utf8" });
     fs.writeFileSync(path.join(temp, name), content);
