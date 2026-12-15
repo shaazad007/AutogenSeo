@@ -1,15 +1,15 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-15T20:00:47.205Z",
+  "finished_at": "2026-12-15T20:39:53.688Z",
   "processed": 1,
   "failed": 0,
   "stopReason": null,
   "lines": [
-    "[20:00:01] Analyzing + writing (Gemini) for: Bonanza Satrangi Blossom -  3 Pc (wu3ppbw26li9o26) Collection",
-    "[20:00:15] Verified pre-update product snapshot for: Bonanza Satrangi Blossom -  3 Pc (wu3ppbw26li9o26) Collection",
-    "[20:00:15] Verified 11 product metafields for: Bonanza Satrangi Blossom -  3 Pc (wu3ppbw26li9o26) Collection",
-    "[20:00:16] Verified Roman Urdu description for: Bonanza Satrangi Blossom -  3 Pc (wu3ppbw26li9o26) Collection",
-    "[20:00:17] Success! Updated Shopify product: 'Bonanza Satrangi Blossom -  3 Pc (wu3ppbw26li9o26) Collection'",
-    "[20:00:17] Waiting 30s for rate-limit guard..."
+    "[20:39:11] Analyzing + writing (Gemini) for: Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection",
+    "[20:39:20] Verified pre-update product snapshot for: Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection",
+    "[20:39:21] Verified 11 product metafields for: Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection",
+    "[20:39:22] Verified Roman Urdu description for: Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection",
+    "[20:39:23] Success! Updated Shopify product: 'Bonanza Satrangi Yuka -  3 Pc (wu3ppbw26li11d5) Collection'",
+    "[20:39:23] Waiting 30s for rate-limit guard..."
   ]
 }
