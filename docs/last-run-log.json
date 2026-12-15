@@ -1,14 +1,14 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-15T14:52:48.694Z",
+  "finished_at": "2026-12-15T17:31:25.103Z",
   "processed": 1,
   "failed": 0,
   "stopReason": null,
   "lines": [
-    "[14:52:07] Analyzing + writing (Gemini) for: Qalamkar Qlv-02 Nayyara",
-    "[14:52:16] Verified pre-update product snapshot for: Qalamkar Qlv-02 Nayyara",
-    "[14:52:17] Verified 4 product metafields for: Qalamkar Qlv-02 Nayyara",
-    "[14:52:18] Success! Updated Shopify product: 'Qalamkar Qlv-02 Nayyara'",
-    "[14:52:18] Waiting 30s for rate-limit guard..."
+    "[17:30:46] Analyzing + writing (Gemini) for: Bonanza Satrangi Og Drip (100 Ml) Collection",
+    "[17:30:53] Verified pre-update product snapshot for: Bonanza Satrangi Og Drip (100 Ml) Collection",
+    "[17:30:54] Verified 1 product metafields for: Bonanza Satrangi Og Drip (100 Ml) Collection",
+    "[17:30:55] Success! Updated Shopify product: 'Bonanza Satrangi Og Drip (100 Ml) Collection'",
+    "[17:30:55] Waiting 30s for rate-limit guard..."
   ]
 }

@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-11-24T16:53:01.329Z",
-    "total_done": 0,
-    "total_products": 10000,
-    "today_done": 0,
-    "processed_this_run": 55,
-    "failed_this_run": 65
-  },
-  {
     "at": "2026-11-24T20:01:26.671Z",
     "total_done": 0,
     "total_products": 10000,
@@ -716,6 +708,14 @@
     "total_done": 0,
     "total_products": 10000,
     "today_done": 5,
+    "processed_this_run": 1,
+    "failed_this_run": 0
+  },
+  {
+    "at": "2026-12-15T17:31:25.103Z",
+    "total_done": 0,
+    "total_products": 10000,
+    "today_done": 6,
     "processed_this_run": 1,
     "failed_this_run": 0
   }
