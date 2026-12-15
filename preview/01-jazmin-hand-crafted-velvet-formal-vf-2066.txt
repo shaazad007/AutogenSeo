@@ -1,0 +1,267 @@
+PRODUCT: Jazmin Hand-Crafted Velvet Formal Vf-2066
+URL HANDLE (unchanged): jazmin-hand-crafted-velvet-formal-vf-2066
+TITLE: unchanged — this system never edits the product title
+--------------------------------------------------
+META DESCRIPTION (125 chars):
+Jazmin Hand-Crafted Velvet Formal Vf-2066 features hand-crafted embroidered front. View product details and available options
+
+TAGS:
+jazmin, velvet suit, formal wear, embroidered velvet, georgette chiffon dupatta, winter formal, unstiched velvet, pakistani formal wear
+
+IMAGE ALT TEXT:
+Jazmin hand-crafted velvet formal ensemble with embroidered front, matching sleeves, dyed velvet bottom, and georgette
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Jazmin",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "Dark Green",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "secondary": {
+      "value": "Gold",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "Velvet",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "dupatta": {
+      "value": "Georgette Chiffon",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "trouser": {
+      "value": "Velvet",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": "Hand-crafted embroidered front",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": "Hand-crafted",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": "Front and sleeves",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "silhouette": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": "Full",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": "Embroidered border",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "embroidery": {
+      "value": "Embroidered",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": "Velvet appliqué and embroidered borders",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "fabric": {
+      "value": "Georgette Chiffon",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": "Bottom",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "colour": {
+      "value": "Dyed",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "formal",
+    "source": "old_description",
+    "confidence": 1
+  },
+  "occasion": [
+    {
+      "value": "Formal Wear",
+      "source": "old_description",
+      "confidence": 1
+    },
+    {
+      "value": "Party Wear",
+      "source": "old_description",
+      "confidence": 0.8
+    },
+    {
+      "value": "Festive Wear",
+      "source": "old_description",
+      "confidence": 0.8
+    }
+  ],
+  "matching_keywords": [
+    "jazmin velvet suit",
+    "hand-crafted formal ensemble",
+    "embroidered velvet shirt",
+    "georgette chiffon dupatta",
+    "winter formal wear"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.96,
+    "image_fingerprint": "d64cefcd87bfc61ad0828bc797d80c1f7a450bcdfb00a24ffdac2c4c7dd8ef84",
+    "source_fingerprint": "5cf4b722b4905bf040240533d6182b2be9086b41265c7bb3cbaadc2683fe8511"
+  }
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": "Velvet",
+  "occasion": [
+    "Formal Wear",
+    "Party Wear",
+    "Festive Wear"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": "Velvet",
+  "dupatta_fabric": "Georgette Chiffon",
+  "trouser_fabric": "Velvet",
+  "outfit_type": "Shirt & Trouser Set",
+  "collection_name": "Winter Velvet",
+  "collection_year": 2066
+}
+
+DESCRIPTION HTML:
+<p>The Jazmin Hand-Crafted Velvet Formal Vf-2066 ensemble features a hand-crafted embroidered front, matching velvet sleeves with an embroidered border, and a dyed velvet back and bottom.</p>
+<h2>Colour, Print &amp; Craft</h2><p>The dark velvet shirt features intricate gold-toned hand-crafted embroidery along the neckline and front panel. Matching long sleeves are detailed with embellished embroidered borders. The georgette chiffon dupatta is styled with velvet appliqué work and detailed embroidered borders, completing the ensemble alongside dyed velvet bottoms.</p>
+<h2>Product Details</h2><p>Crafted from velvet for the shirt, back, bottom, and sleeves, paired with a georgette chiffon dupatta.</p><ul><li>Hand-crafted embroidered velvet front</li><li>Matching velvet sleeves with embroidered border</li><li>Dyed velvet back and bottom</li><li>Georgette chiffon dupatta with velvet appliqué and embroidered borders</li><li>Shirt: Velvet with hand-crafted embroidery</li><li>Sleeves: Velvet with embroidered border</li><li>Back &amp; Bottom: Dyed velvet</li><li>Dupatta: Georgette chiffon with velvet appliqué and embroidered borders</li></ul>

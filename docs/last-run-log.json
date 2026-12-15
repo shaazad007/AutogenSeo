@@ -1,13 +1,12 @@
 {
-  "mode": "live",
-  "finished_at": "2026-12-15T12:45:36.868Z",
+  "mode": "preview",
+  "finished_at": "2026-12-15T13:17:46.164Z",
   "processed": 1,
   "failed": 0,
   "stopReason": null,
   "lines": [
-    "[12:44:59] Analyzing + writing (Gemini) for: Orient Otl-20986-S-Black | Shirt Collection",
-    "[12:45:05] Verified 10 product metafields for: Orient Otl-20986-S-Black | Shirt Collection",
-    "[12:45:06] Success! Updated Shopify product: 'Orient Otl-20986-S-Black | Shirt Collection'",
-    "[12:45:06] Waiting 30s for rate-limit guard..."
+    "[13:17:11] Analyzing + writing (Gemini) for: Jazmin Hand-Crafted Velvet Formal Vf-2066",
+    "[13:17:16] Preview written for: Jazmin Hand-Crafted Velvet Formal Vf-2066",
+    "[13:17:16] Waiting 30s for rate-limit guard..."
   ]
 }
