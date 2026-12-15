@@ -68,6 +68,34 @@ test("structured content renders safe FAQ accordions and Roman Urdu section head
   assert.match(romanUrdu, /Karhai kahan hai\?/);
 });
 
+test("English content renders a specification table and Roman Urdu omits that table", () => {
+  const english = renderDescriptionContent({
+    intro: "Plum florals create a balanced contrast.",
+    design_heading: "Plum Florals with a Charcoal Contrast",
+    design_summary: "The straight shirt has scattered floral sprigs.",
+    tailoring_bullets: ["Check border placement before cutting.", "Plan tapered trousers within the cut."],
+    specification_table: [
+      { detail: "Brand", specification: "Bonanza Satrangi" },
+      { detail: "Components", specification: "3-piece unstitched suit: shirt, dupatta and trouser fabric" },
+      { detail: "Shirt", specification: "Printed self jacquard, 2.5 metres" },
+    ],
+    faqs: [{ question: "Is the outfit stitched?", answer: "No. The fabric is unstitched." }],
+  }, { id: "product-table" });
+  const romanUrdu = renderDescriptionContent({
+    intro: "Plum rang ke floral design khubsurat contrast banate hain.",
+    design_summary: "Seedhi shirt par floral sprigs hain.",
+    tailoring_bullets: ["Darzi se border ki setting check karwain."],
+  }, { id: "product-table" }, { language: "roman-urdu" });
+
+  assert.match(english, /<h2>Plum Florals with a Charcoal Contrast<\/h2>/);
+  assert.match(english, /<h2>Fabric &amp; Specifications<\/h2>/);
+  assert.match(english, /<table><thead><tr><th>Detail<\/th><th>Specification<\/th>/);
+  assert.match(english, /<td>Printed self jacquard, 2\.5 metres<\/td>/);
+  assert.match(english, /<h2>Tailoring &amp; Styling Tips<\/h2>/);
+  assert.doesNotMatch(romanUrdu, /<table>|Fabric &amp; Specifications/i);
+  assert.match(romanUrdu, /Tailoring aur Styling Tips/);
+});
+
 test("language tabs embed scoped CSS with English selected by default", () => {
   const first = renderDescriptionLanguageTabs(
     "<p>English details.</p>",
@@ -121,6 +149,9 @@ test("prompt requests structured content, one stable voice, and supplier rewriti
   assert.match(prompt, /roman_urdu_description_content/);
   assert.match(prompt, /faqs/);
   assert.match(prompt, /300-400 words/);
+  assert.match(prompt, /specification_table/);
+  assert.match(prompt, /Fabric &amp; Specifications|Fabric & Specifications/);
+  assert.match(prompt, /Tailoring & Styling Tips|tailoring_bullets/);
   assert.match(prompt, /Do not guess whether model-worn accessories are included/i);
   assert.match(prompt, /never copy its wording/i);
   assert.match(prompt, /fashion-magazine copy/);
