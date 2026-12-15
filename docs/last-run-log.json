@@ -1,15 +1,15 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-15T22:06:53.200Z",
+  "finished_at": "2026-12-15T22:10:49.206Z",
   "processed": 1,
   "failed": 0,
   "stopReason": null,
   "lines": [
-    "[22:06:02] Analyzing + writing (Gemini) for: Bonanza Satrangi Topface Micellar Cleansing Water Collection",
-    "[22:06:20] Verified pre-update product snapshot for: Bonanza Satrangi Topface Micellar Cleansing Water Collection",
-    "[22:06:21] Verified 3 product metafields for: Bonanza Satrangi Topface Micellar Cleansing Water Collection",
-    "[22:06:22] Verified Roman Urdu description for: Bonanza Satrangi Topface Micellar Cleansing Water Collection",
-    "[22:06:23] Success! Updated Shopify product: 'Bonanza Satrangi Topface Micellar Cleansing Water Collection'",
-    "[22:06:23] Waiting 30s for rate-limit guard..."
+    "[22:10:07] Analyzing + writing (Gemini) for: Bonanza Satrangi Enchanted - 3 Pc (wu3pssw26r10n7) Collection",
+    "[22:10:16] Verified pre-update product snapshot for: Bonanza Satrangi Enchanted - 3 Pc (wu3pssw26r10n7) Collection",
+    "[22:10:17] Verified 9 product metafields for: Bonanza Satrangi Enchanted - 3 Pc (wu3pssw26r10n7) Collection",
+    "[22:10:18] Verified Roman Urdu description for: Bonanza Satrangi Enchanted - 3 Pc (wu3pssw26r10n7) Collection",
+    "[22:10:19] Success! Updated Shopify product: 'Bonanza Satrangi Enchanted - 3 Pc (wu3pssw26r10n7) Collection'",
+    "[22:10:19] Waiting 30s for rate-limit guard..."
   ]
 }
