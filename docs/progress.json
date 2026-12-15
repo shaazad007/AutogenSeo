@@ -1,13 +1,13 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 7,
-  "today_date": "2026-12-14",
-  "last_product_id": "gid://shopify/Product/15578905051364",
-  "last_product_title": "Charizma Embroidered Raw-Silk Cma-5-169 Collection",
-  "last_run_started_at": "2026-12-14T19:46:10.705Z",
-  "last_run_finished_at": "2026-12-14T19:46:46.690Z",
-  "status": "completed_for_today",
+  "today_done": 0,
+  "today_date": "2026-12-15",
+  "last_product_id": "gid://shopify/Product/8015184560356",
+  "last_product_title": "Nishat Linen 42301630 Barg Pre Fall Summer Collection",
+  "last_run_started_at": "2026-12-15T06:17:04.849Z",
+  "last_run_finished_at": "2026-12-15T06:26:31.269Z",
+  "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
   "collections": {
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_49376534796",
-    "workflow_run_id": 49376534796,
+    "logical_job_id": "ghjob_49477915014",
+    "workflow_run_id": 49477915014,
     "github_run_attempt": 1,
-    "product_status": "completed",
-    "processed_products": 1,
-    "total_products": 1,
-    "completed_products": 1,
+    "product_status": "partially_completed",
+    "processed_products": 5,
+    "total_products": 100000,
+    "completed_products": 5,
     "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-14T19:46:46.690Z"
+    "updated_at": "2026-12-15T06:26:31.269Z"
   },
   "design_profile_retries": []
 }
