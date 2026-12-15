@@ -1,14 +1,14 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-15T19:24:59.407Z",
+  "finished_at": "2026-12-15T19:35:56.749Z",
   "processed": 1,
   "failed": 0,
   "stopReason": null,
   "lines": [
-    "[19:24:13] Analyzing + writing (Gemini) for: Adan Libas China Embroidered Emb-804 Collection",
-    "[19:24:27] Verified pre-update product snapshot (replaced previous snapshot) for: Adan Libas China Embroidered Emb-804 Collection",
-    "[19:24:28] Verified 11 product metafields for: Adan Libas China Embroidered Emb-804 Collection",
-    "[19:24:29] Success! Updated Shopify product: 'Adan Libas China Embroidered Emb-804 Collection'",
-    "[19:24:29] Waiting 30s for rate-limit guard..."
+    "[19:35:21] Analyzing + writing (Gemini) for: Bonanza Satrangi Izna -  3 Pc (wu3ppbw26li9o29) Collection",
+    "[19:35:24] Verified pre-update product snapshot for: Bonanza Satrangi Izna -  3 Pc (wu3ppbw26li9o29) Collection",
+    "[19:35:25] Verified 11 product metafields for: Bonanza Satrangi Izna -  3 Pc (wu3ppbw26li9o29) Collection",
+    "[19:35:26] Success! Updated Shopify product: 'Bonanza Satrangi Izna -  3 Pc (wu3ppbw26li9o29) Collection'",
+    "[19:35:26] Waiting 30s for rate-limit guard..."
   ]
 }
