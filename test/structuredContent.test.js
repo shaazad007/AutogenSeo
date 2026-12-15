@@ -2,7 +2,12 @@
 
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { selectLayoutFamily, getLayoutDirective, renderDescriptionContent } = require("../lib/styleTemplates");
+const {
+  selectLayoutFamily,
+  getLayoutDirective,
+  renderDescriptionContent,
+  renderDescriptionLanguageTabs,
+} = require("../lib/styleTemplates");
 const { buildMetaDescription } = require("../lib/metaTemplates");
 const {
   buildCombinedPromptText,
@@ -61,6 +66,31 @@ test("structured content renders safe FAQ accordions and Roman Urdu section head
   assert.doesNotMatch(english, /<script|alert\(1\)|ignored/);
   assert.match(romanUrdu, /<h2>Aksar Poochay Janay Walay Sawalat<\/h2>/);
   assert.match(romanUrdu, /Karhai kahan hai\?/);
+});
+
+test("language tabs embed scoped CSS with English selected by default", () => {
+  const first = renderDescriptionLanguageTabs(
+    "<p>English details.</p>",
+    "<p>Roman Urdu tafseel.</p>",
+    { id: "gid://shopify/Product/101" },
+  );
+  const second = renderDescriptionLanguageTabs(
+    "<p>English details.</p>",
+    "<p>Roman Urdu tafseel.</p>",
+    { id: "gid://shopify/Product/202" },
+  );
+  const firstScope = first.match(/class="autogen-seo-language-tabs (autogen-seo-language-[a-f0-9]+)"/)[1];
+  const secondScope = second.match(/class="autogen-seo-language-tabs (autogen-seo-language-[a-f0-9]+)"/)[1];
+
+  assert.notEqual(firstScope, secondScope);
+  assert.match(first, /<style>[\s\S]*:checked[\s\S]*<\/style>/);
+  assert.match(first, /<input type="radio"[^>]+checked>/);
+  assert.match(first, /<label[^>]*>English<\/label>/);
+  assert.match(first, /<label[^>]*>Roman Urdu<\/label>/);
+  assert.match(first, /English details\.<\/p><\/div>/);
+  assert.match(first, /Roman Urdu tafseel\.<\/p><\/div>/);
+  assert.doesNotMatch(first, /<script|javascript:/i);
+  assert.equal(renderDescriptionLanguageTabs("<p>English only.</p>", "", { id: "only-en" }), "<p>English only.</p>");
 });
 
 test("claim validation removes an FAQ accordion containing unverified product claims", () => {
@@ -150,6 +180,9 @@ test("post-processing renders structured content and strips store name from alt 
   });
   assert.match(result.description_html, /<p>Green with gold embroidery\.<\/p>/);
   assert.match(result.description_html, /<details><summary>Where is the work\?/);
+  assert.match(result.description_html, /<style>/);
+  assert.match(result.description_html, /<label[^>]*>English<\/label>/);
+  assert.match(result.description_html, /<label[^>]*>Roman Urdu<\/label>/);
   assert.match(result.roman_urdu_description_html, /Green rang ke sath gold karhai/);
   assert.match(result.roman_urdu_description_html, /<details><summary>Kaam kahan hai\?/);
   assert.doesNotMatch(result.description_html + result.roman_urdu_description_html + result.image_alt_text + result.meta_description, /Sara Clothes/i);
