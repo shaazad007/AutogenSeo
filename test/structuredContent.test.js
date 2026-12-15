@@ -4,7 +4,12 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const { selectLayoutFamily, getLayoutDirective, renderDescriptionContent } = require("../lib/styleTemplates");
 const { buildMetaDescription } = require("../lib/metaTemplates");
-const { buildCombinedPromptText, postProcessResult, sanitizeLegacyDescription } = require("../lib/promptShared");
+const {
+  buildCombinedPromptText,
+  postProcessResult,
+  sanitizeLegacyDescription,
+  validateDescriptionClaims,
+} = require("../lib/promptShared");
 
 const config = {
   detect: "visible colours, embroidery, neckline, silhouette",
@@ -38,6 +43,36 @@ test("structured content renders semantic HTML without empty headings or unsafe 
   assert.equal((html.match(/<ul>/g) || []).length, (html.match(/<\/ul>/g) || []).length);
 });
 
+test("structured content renders safe FAQ accordions and Roman Urdu section headings", () => {
+  const english = renderDescriptionContent({
+    intro: "Green organza with gold embroidery.",
+    faqs: [
+      { question: "Where is the embroidery?", answer: "It is visible on the front panel." },
+      { question: "<script>alert(1)</script>", answer: "No unsupported claims." },
+      { question: " ", answer: "ignored" },
+    ],
+  }, { id: "product-0" });
+  const romanUrdu = renderDescriptionContent({
+    intro: "Green rang ke libaas par gold karhai hai.",
+    faqs: [{ question: "Karhai kahan hai?", answer: "Yeh samnay ke panel par nazar aati hai." }],
+  }, { id: "product-0" }, { language: "roman-urdu" });
+
+  assert.match(english, /<h2>Frequently Asked Questions<\/h2><details><summary>Where is the embroidery\?<\/summary>/);
+  assert.doesNotMatch(english, /<script|alert\(1\)|ignored/);
+  assert.match(romanUrdu, /<h2>Aksar Poochay Janay Walay Sawalat<\/h2>/);
+  assert.match(romanUrdu, /Karhai kahan hai\?/);
+});
+
+test("claim validation removes an FAQ accordion containing unverified product claims", () => {
+  const html = "<details><summary>Is this a blue silk 3-piece set?</summary>" +
+    "<p>Yes, it is blue silk.</p></details>";
+  const result = validateDescriptionClaims(html, {
+    profile: { fabric: {}, colours: {} },
+    product: { title: "Green outfit", originalDescriptionHtml: "Embroidered front." },
+  });
+  assert.equal(result, "");
+});
+
 test("legacy HTML fallback removes H1 and wraps orphan list items", () => {
   const html = sanitizeLegacyDescription("<h1>Product</h1><li>Visible detail</li>");
   assert.equal(html, "<h2>Product</h2><ul><li>Visible detail</li></ul>");
@@ -53,6 +88,10 @@ test("prompt requests structured content, one stable voice, and supplier rewriti
     includeDesignProfile: true,
   });
   assert.match(prompt, /description_content/);
+  assert.match(prompt, /roman_urdu_description_content/);
+  assert.match(prompt, /faqs/);
+  assert.match(prompt, /300-400 words/);
+  assert.match(prompt, /Do not guess whether model-worn accessories are included/i);
   assert.match(prompt, /never copy its wording/i);
   assert.match(prompt, /fashion-magazine copy/);
   assert.match(prompt, /Do not automatically add the store brand/);
@@ -92,7 +131,14 @@ test("meta description is factual and never falls back to the store brand", () =
 
 test("post-processing renders structured content and strips store name from alt text", () => {
   const result = postProcessResult({
-    description_content: { intro: "Green with gold embroidery." },
+    description_content: {
+      intro: "Green with gold embroidery.",
+      faqs: [{ question: "Where is the work?", answer: "On the front panel." }],
+    },
+    roman_urdu_description_content: {
+      intro: "Green rang ke sath gold karhai.",
+      faqs: [{ question: "Kaam kahan hai?", answer: "Samnay ke panel par." }],
+    },
     key_visual_detail: "gold embroidery",
     tags: [],
     image_alt_text: "Green suit by Sara Clothes",
@@ -102,6 +148,9 @@ test("post-processing renders structured content and strips store name from alt 
     designer: null,
     modelMatch: null,
   });
-  assert.equal(result.description_html, "<p>Green with gold embroidery.</p>");
-  assert.doesNotMatch(result.description_html + result.image_alt_text + result.meta_description, /Sara Clothes/i);
+  assert.match(result.description_html, /<p>Green with gold embroidery\.<\/p>/);
+  assert.match(result.description_html, /<details><summary>Where is the work\?/);
+  assert.match(result.roman_urdu_description_html, /Green rang ke sath gold karhai/);
+  assert.match(result.roman_urdu_description_html, /<details><summary>Kaam kahan hai\?/);
+  assert.doesNotMatch(result.description_html + result.roman_urdu_description_html + result.image_alt_text + result.meta_description, /Sara Clothes/i);
 });

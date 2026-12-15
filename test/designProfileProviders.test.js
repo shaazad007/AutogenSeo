@@ -18,7 +18,16 @@ const promptConfig = {
 };
 
 const generated = {
-  description_html: "<p>Green organza with gold embroidery.</p>",
+  description_content: {
+    intro: "Green organza with gold embroidery.",
+    design_summary: "Gold work appears across the front.",
+  },
+  roman_urdu_description_content: {
+    intro: "Green organza par gold karhai hai.",
+    design_summary: "Gold ka kaam samnay nazar aata hai.",
+  },
+  faqs: [{ question: "Where is the embroidery?", answer: "Across the front." }],
+  roman_urdu_faqs: [{ question: "Karhai kahan hai?", answer: "Samnay ki taraf." }],
   key_visual_detail: "gold embroidery",
   tags: ["green organza", "gold embroidery"],
   image_alt_text: "Green organza suit with gold embroidery",

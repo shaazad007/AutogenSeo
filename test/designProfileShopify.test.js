@@ -220,6 +220,80 @@ test("refuses to write custom.old_detail when its Shopify definition is not rich
   assert.equal(mutationCalled, false);
 });
 
+test("writes a verified Roman Urdu rich-text description using compareDigest", async () => {
+  let storedValue = JSON.stringify({
+    type: "root",
+    children: [{ type: "paragraph", children: [{ type: "text", value: "Old description." }] }],
+  });
+  let setInput;
+  const client = mockClient(async (query, variables = {}) => {
+    if (query.includes("RomanUrduDescriptionDefinition")) {
+      return { metafieldDefinitions: { nodes: [{
+        namespace: "custom",
+        key: "roman_urdu_description",
+        ownerType: "PRODUCT",
+        type: { name: "rich_text_field" },
+      }] } };
+    }
+    if (query.includes("ExistingRomanUrduDescription")) {
+      return { product: { metafield: storedValue ? {
+        type: "rich_text_field",
+        value: storedValue,
+        compareDigest: "current-digest",
+      } : null } };
+    }
+    if (query.includes("SetRomanUrduDescription")) {
+      setInput = variables.metafields[0];
+      storedValue = setInput.value;
+      return { metafieldsSet: { metafields: [{
+        namespace: "custom",
+        key: "roman_urdu_description",
+        type: "rich_text_field",
+        value: storedValue,
+      }], userErrors: [] } };
+    }
+    throw new Error("Unexpected GraphQL query");
+  });
+
+  const html = "<h2>Design ki Tafseel</h2><p>Green rang ke sath gold karhai.</p>" +
+    "<details><summary>Karhai kahan hai?</summary><p>Samnay ke panel par.</p></details>";
+  const first = await client.writeRomanUrduDescription(productId, html);
+  assert.deepEqual(first, { unchanged: false, verified: true });
+  assert.equal(setInput.ownerId, productId);
+  assert.equal(setInput.type, "rich_text_field");
+  assert.equal(setInput.compareDigest, "current-digest");
+  const richText = JSON.parse(storedValue);
+  assert.equal(richText.type, "root");
+  assert.ok(richText.children.some((node) =>
+    node.children[0].value === "Green rang ke sath gold karhai."));
+  assert.ok(richText.children.some((node) =>
+    node.children[0].value === "Karhai kahan hai?"));
+
+  const second = await client.writeRomanUrduDescription(productId, html);
+  assert.deepEqual(second, { unchanged: true, verified: true });
+});
+
+test("refuses to write custom.roman_urdu_description when definition is missing or incompatible", async () => {
+  let mutationCalled = false;
+  const client = mockClient(async (query) => {
+    if (query.includes("RomanUrduDescriptionDefinition")) {
+      return { metafieldDefinitions: { nodes: [] } };
+    }
+    mutationCalled = true;
+    throw new Error("unexpected query");
+  });
+
+  await assert.rejects(
+    client.writeRomanUrduDescription(productId, "<p>Urdu tafseel</p>"),
+    /custom\.roman_urdu_description is missing or incompatible/,
+  );
+  assert.equal(mutationCalled, false);
+  await assert.rejects(
+    client.writeRomanUrduDescription(productId, "  "),
+    /Roman Urdu product description is empty/,
+  );
+});
+
 test("profile backfill fetch selects only ai-done products missing custom.custom_ai_design", async () => {
   const client = mockClient(async (query, variables = {}) => {
     assert.match(query, /metafield\(namespace: "custom", key: "custom_ai_design"\)/);

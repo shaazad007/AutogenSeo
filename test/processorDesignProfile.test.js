@@ -9,7 +9,16 @@ const { runBatch } = require("../lib/processor");
 const { todayDateString } = require("../lib/util");
 
 const response = {
-  description_html: "<p>A green organza suit with gold embroidery.</p>",
+  description_content: {
+    intro: "A green organza suit with gold embroidery.",
+    design_summary: "Gold work is visible on the front.",
+  },
+  roman_urdu_description_content: {
+    intro: "Green organza suit par gold karhai hai.",
+    design_summary: "Gold ka kaam samnay nazar aata hai.",
+  },
+  faqs: [{ question: "Where is the embroidery?", answer: "On the front." }],
+  roman_urdu_faqs: [{ question: "Karhai kahan hai?", answer: "Samnay." }],
   key_visual_detail: "gold embroidery",
   tags: ["green organza", "gold embroidery"],
   image_alt_text: "Green organza suit with gold embroidery",
@@ -114,6 +123,7 @@ function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = fals
     profileWrites: 0,
     productMetafieldWrites: 0,
     oldDetailWrites: 0,
+    romanUrduWrites: 0,
   };
   const events = [];
   const productMetafieldValues = [];
@@ -160,6 +170,12 @@ function fakeShopify({ failProfileWrites = 0, failOriginalDescriptionRead = fals
       events.push("old-detail-snapshot");
       return { verified: true, replaced: false };
     },
+    async writeRomanUrduDescription(_productId, html) {
+      counters.romanUrduWrites += 1;
+      assert.match(html, /Green organza suit par gold karhai/);
+      events.push("roman-urdu-description");
+      return { verified: true, unchanged: false };
+    },
     async writeDesignProfile() {
       counters.profileWrites += 1;
       if (counters.profileWrites <= failProfileWrites) throw new Error("temporary profile write failure");
@@ -195,11 +211,14 @@ test("Preview includes the Design Profile and performs no Shopify writes", async
   assert.equal(generationRequests(), 1);
   assert.deepEqual(shopify.counters, {
     backups: 0, updates: 0, altUpdates: 0, profileWrites: 0,
-    productMetafieldWrites: 0, oldDetailWrites: 0,
+    productMetafieldWrites: 0, oldDetailWrites: 0, romanUrduWrites: 0,
   });
   assert.match(preview, /PRE-UPDATE PRODUCT SNAPSHOT/);
   assert.match(preview, /"value": "Description: "/);
   assert.match(preview, /"value": "Organza fabric"/);
+  assert.match(preview, /ROMAN URDU DESCRIPTION HTML/);
+  assert.match(preview, /Green organza suit par gold karhai/);
+  assert.match(preview, /<details><summary>Where is the embroidery\?/);
 });
 
 test("backup description read failure falls back per product and continues", async (t) => {
@@ -256,7 +275,9 @@ test("live profile feature flag OFF keeps SEO processing and skips profile gener
   assert.equal(shopify.counters.profileWrites, 0);
   assert.equal(shopify.counters.productMetafieldWrites, 1);
   assert.equal(shopify.counters.oldDetailWrites, 1);
+  assert.equal(shopify.counters.romanUrduWrites, 1);
   assert.ok(shopify.events.indexOf("old-detail-snapshot") < shopify.events.indexOf("product-update"));
+  assert.ok(shopify.events.indexOf("roman-urdu-description") < shopify.events.indexOf("product-update"));
   assert.deepEqual(shopify.productMetafieldValues[0].occasion, ["Party Wear"]);
   assert.equal(shopify.productMetafieldValues[0].fabric, "Organza");
 });
@@ -321,7 +342,7 @@ test("profile backfill refuses to run unless explicitly enabled", async (t) => {
   }), /requires AI_DESIGN_PROFILE_ENABLED=true/);
   assert.deepEqual(shopify.counters, {
     backups: 0, updates: 0, altUpdates: 0, profileWrites: 0,
-    productMetafieldWrites: 0, oldDetailWrites: 0,
+    productMetafieldWrites: 0, oldDetailWrites: 0, romanUrduWrites: 0,
   });
 });
 
