@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 1,
+  "today_done": 2,
   "today_date": "2026-12-15",
-  "last_product_id": "gid://shopify/Product/7987739590884",
-  "last_product_title": "Nishat Linen 42302249 Eid Rung Freedom To Buy Collection",
-  "last_run_started_at": "2026-12-15T12:42:35.516Z",
-  "last_run_finished_at": "2026-12-15T12:42:36.102Z",
+  "last_product_id": "gid://shopify/Product/15588745806052",
+  "last_product_title": "Orient Otl-20986-S-Black | Shirt Collection",
+  "last_run_started_at": "2026-12-15T12:44:58.865Z",
+  "last_run_finished_at": "2026-12-15T12:45:36.866Z",
   "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_49540682689",
-    "workflow_run_id": 49540682689,
+    "logical_job_id": "ghjob_49542956802",
+    "workflow_run_id": 49542956802,
     "github_run_attempt": 1,
     "product_status": "completed",
-    "processed_products": 0,
+    "processed_products": 1,
     "total_products": 1,
-    "completed_products": 0,
+    "completed_products": 1,
     "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-15T12:42:36.102Z"
+    "updated_at": "2026-12-15T12:45:36.866Z"
   },
   "design_profile_retries": []
 }
