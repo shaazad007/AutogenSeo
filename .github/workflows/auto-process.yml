@@ -53,8 +53,8 @@ on:
           - live
           - preview
 
-  # Automatic AI Vision Design Profile backfill, four times per day.
-  # These UTC cron times run roughly every six hours.
+  # Automatic live product-content processing, four times per day.
+  # Newest unpublished-to-AI products are prioritized by Shopify publish date.
   schedule:
     - cron: "0 3 * * *"   # ~8am PKT/IST
     - cron: "0 9 * * *"   # ~2pm PKT/IST
@@ -119,9 +119,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: node index.js --mode="$INPUT_MODE" --limit="$INPUT_LIMIT" --collection-handle="$INPUT_COLLECTION_HANDLE"
 
-      # Backfill only targets eligible ai-done products missing a Design Profile.
-      # The processor enforces its internal time budget and resumes next schedule.
-      - name: Run processor (scheduled — AI Vision profile backfill)
+      # Live mode writes descriptions, SEO, tags, alt text and configured metafields.
+      # It skips ai-done products and prioritizes newest published products first.
+      # The processor enforces its daily cap and resumes on the next schedule.
+      - name: Run processor (scheduled — live product content)
         if: github.event_name == 'schedule'
         timeout-minutes: 335
         env:
@@ -132,9 +133,9 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          AI_DESIGN_PROFILE_ENABLED: 'true'
+          AI_DESIGN_PROFILE_LIVE_ENABLED: ${{ vars.AI_DESIGN_PROFILE_LIVE_ENABLED || 'false' }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: node index.js --mode=profile-backfill --limit=100000
+        run: node index.js --mode=live --limit=100000
 
       # if: always() is essential — without it, this step is SKIPPED whenever
       # the run above fails, times out, or gets cancelled, and every product
