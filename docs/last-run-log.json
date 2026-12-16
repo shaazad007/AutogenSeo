@@ -1,15 +1,12 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-16T03:39:47.462Z",
-  "processed": 1,
-  "failed": 0,
+  "finished_at": "2026-12-16T03:50:57.271Z",
+  "processed": 0,
+  "failed": 1,
   "stopReason": null,
   "lines": [
-    "[03:39:08] Analyzing + writing (Gemini) for: Zarar Bleu Body Spray",
-    "[03:39:14] Verified pre-update product snapshot for: Zarar Bleu Body Spray",
-    "[03:39:15] Verified 4 product metafields for: Zarar Bleu Body Spray",
-    "[03:39:15] Verified Roman Urdu description for: Zarar Bleu Body Spray",
-    "[03:39:17] Success! Updated Shopify product: 'Zarar Bleu Body Spray'",
-    "[03:39:17] Waiting 30s for rate-limit guard..."
+    "[03:50:21] Analyzing + writing (Gemini) for: 3-Pc Embroidered Silk Cma-6-283",
+    "[03:50:27] FAILED: '3-Pc Embroidered Silk Cma-6-283' — Could not parse Gemini JSON output: Expected double-quoted property name in JSON at position 4524",
+    "[03:50:27] Waiting 30s for rate-limit guard..."
   ]
 }
