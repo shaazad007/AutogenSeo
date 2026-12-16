@@ -1,12 +1,15 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-16T03:50:57.271Z",
-  "processed": 0,
-  "failed": 1,
+  "finished_at": "2026-12-16T04:04:17.687Z",
+  "processed": 1,
+  "failed": 0,
   "stopReason": null,
   "lines": [
-    "[03:50:21] Analyzing + writing (Gemini) for: 3-Pc Embroidered Silk Cma-6-283",
-    "[03:50:27] FAILED: '3-Pc Embroidered Silk Cma-6-283' — Could not parse Gemini JSON output: Expected double-quoted property name in JSON at position 4524",
-    "[03:50:27] Waiting 30s for rate-limit guard..."
+    "[04:03:36] Analyzing + writing (Gemini) for: 3-Pc Embroidered Silk Cma-6-283",
+    "[04:03:45] Verified pre-update product snapshot for: 3-Pc Embroidered Silk Cma-6-283",
+    "[04:03:46] Verified 10 product metafields for: 3-Pc Embroidered Silk Cma-6-283",
+    "[04:03:46] Verified Roman Urdu description for: 3-Pc Embroidered Silk Cma-6-283",
+    "[04:03:47] Success! Updated Shopify product: '3-Pc Embroidered Silk Cma-6-283'",
+    "[04:03:47] Waiting 30s for rate-limit guard..."
   ]
 }
