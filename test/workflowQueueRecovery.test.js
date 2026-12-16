@@ -21,3 +21,13 @@ test("workflow dispatch carries publication window inputs into the enqueue step"
   assert.match(workflow, /INPUT_PUBLISHED_FROM: \$\{\{ inputs\.published_from \}\}/);
   assert.match(workflow, /INPUT_PUBLISHED_BEFORE: \$\{\{ inputs\.published_before \}\}/);
 });
+
+test("six-hour schedule runs live content processing rather than profile-only backfill", () => {
+  assert.match(workflow, /cron: "0 3 \* \* \*"/);
+  assert.match(workflow, /cron: "0 9 \* \* \*"/);
+  assert.match(workflow, /cron: "0 15 \* \* \*"/);
+  assert.match(workflow, /cron: "10 21 \* \* \*"/);
+  assert.match(workflow, /name: Run processor \(scheduled — live product content\)/);
+  assert.match(workflow, /run: node index\.js --mode=live --limit=100000/);
+  assert.doesNotMatch(workflow, /name: Run processor \(scheduled — AI Vision profile backfill\)/);
+});

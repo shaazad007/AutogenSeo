@@ -9,7 +9,7 @@ ke liye — koi embedded app, koi public OAuth login screen nahi.
 
 ## Pehle yeh samajh lein
 
-- Yeh GitHub Actions par roz raat ko khud chalta hai — aap ka laptop band ho tab bhi.
+- GitHub Actions har din chaar martaba (taqreeban har 6 ghantay) nayi aur baqi unprocessed products ko live update karta hai — aap ka laptop band ho tab bhi.
 - Fabric ka naam image se nahi gharha jata — sirf agar purani title/description mein pehle se ho, tabhi.
 - Designer aur model/celebrity ke naam sirf `designers.json` / `models.json` se aate hain — AI kabhi andaza nahi lagata.
 - Product ka URL/handle kabhi nahi badalta (SEO ke liye zaroori hai).
@@ -18,7 +18,9 @@ ke liye — koi embedded app, koi public OAuth login screen nahi.
 
 ### Optional live Design Profile writes
 
-Normal live, queue-worker, and scheduled runs write `custom.custom_ai_design` only when the repository Actions variable `AI_DESIGN_PROFILE_LIVE_ENABLED` is exactly `true`. It defaults to off when unset; SEO description processing continues while it is off. To enable after preview review, open **Settings → Secrets and variables → Actions → Variables**, add `AI_DESIGN_PROFILE_LIVE_ENABLED=true`, and save. To roll back, set it to `false` or remove the variable. The separate `profile-backfill` mode remains available for existing products.
+The four daily scheduled runs use `live` mode and create the product description, SEO content, tags, alt text and configured metafields. They skip products tagged `ai-done` and prioritize the newest Shopify publish dates first; the configured `daily_cap` still limits the number updated each Pakistan day. Profile-only backfill remains available as a manual mode.
+
+Normal live and queue-worker runs also write `custom.custom_ai_design` only when the repository Actions variable `AI_DESIGN_PROFILE_LIVE_ENABLED` is exactly `true`. It defaults to off when unset; description processing continues while it is off. To enable profile writing, open **Settings → Secrets and variables → Actions → Variables**, add `AI_DESIGN_PROFILE_LIVE_ENABLED=true`, and save. To roll back, set it to `false` or remove the variable.
 
 Collection brand names are accepted only from `brand_collection_handles` in `config.json`; this is an explicit allow-list of Shopify collection handles. Unlisted sale/category collections are ignored and Shopify vendor is used as fallback. Leave the list empty to use vendor for brand facts.
 
