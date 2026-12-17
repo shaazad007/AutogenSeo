@@ -4,9 +4,10 @@ const assert = require("node:assert/strict");
 const test = require("node:test");
 const { ShopifyClient } = require("../lib/shopify");
 
-function product(id, publishedAt, createdAt, tags = []) {
+function product(id, publishedAt, createdAt, tags = [], status = "ACTIVE") {
   return {
     id,
+    status,
     publishedAt,
     createdAt,
     tags,
@@ -26,6 +27,8 @@ test("catalog fetch prioritizes publication date, then creation date and ID", as
           product("gid://shopify/Product/fallback-new", null, "2026-01-01T00:00:00Z"),
           product("gid://shopify/Product/newest", "2026-02-01T00:00:00Z", "2025-01-01T00:00:00Z"),
           product("gid://shopify/Product/tie-b", "2026-02-01T00:00:00Z", "2025-01-01T00:00:00Z"),
+          product("gid://shopify/Product/draft", "2026-01-15T00:00:00Z", "2026-01-15T00:00:00Z", [], "DRAFT"),
+          product("gid://shopify/Product/archived", "2027-01-01T00:00:00Z", "2027-01-01T00:00:00Z", [], "ARCHIVED"),
         ],
         pageInfo: { hasNextPage: true, endCursor: "cursor-1" },
       },
@@ -37,13 +40,18 @@ test("catalog fetch prioritizes publication date, then creation date and ID", as
   assert.deepEqual(page.products.map((item) => item.id), [
     "gid://shopify/Product/newest",
     "gid://shopify/Product/tie-b",
+    "gid://shopify/Product/draft",
     "gid://shopify/Product/fallback-new",
     "gid://shopify/Product/older",
   ]);
   assert.match(request.query, /sortKey:\s*PUBLISHED_AT,\s*reverse:\s*true/);
   assert.match(request.query, /publishedAt\s+createdAt/);
-  assert.equal(request.variables.query, "-tag:ai-done");
-  assert.deepEqual(request.variables, { first: 2, after: "cursor-0", query: "-tag:ai-done" });
+  assert.equal(request.variables.query, "-status:archived -tag:ai-done");
+  assert.deepEqual(request.variables, {
+    first: 2,
+    after: "cursor-0",
+    query: "-status:archived -tag:ai-done",
+  });
   assert.equal(page.hasNextPage, true);
   assert.equal(page.endCursor, "cursor-1");
 });
