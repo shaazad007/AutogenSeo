@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 206,
+  "today_done": 208,
   "today_date": "2026-12-17",
-  "last_product_id": "gid://shopify/Product/15599878111460",
-  "last_product_title": "Asim Jofa Green Embroidered Organza Stitched Suit",
-  "last_run_started_at": "2026-12-17T17:23:29.670Z",
-  "last_run_finished_at": "2026-12-17T17:25:26.359Z",
+  "last_product_id": "gid://shopify/Product/15599877521636",
+  "last_product_title": "Asim Jofa Peach Chiffon Stitched Suit",
+  "last_run_started_at": "2026-12-17T17:59:53.854Z",
+  "last_run_finished_at": "2026-12-17T18:01:16.447Z",
   "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,8 +3499,8 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_50113046234",
-    "workflow_run_id": 50113046234,
+    "logical_job_id": "ghjob_50120474071",
+    "workflow_run_id": 50120474071,
     "github_run_attempt": 1,
     "product_status": "completed",
     "processed_products": 2,
@@ -3508,7 +3508,7 @@
     "completed_products": 2,
     "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-17T17:25:26.359Z"
+    "updated_at": "2026-12-17T18:01:16.447Z"
   },
   "design_profile_retries": []
 }
