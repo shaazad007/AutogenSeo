@@ -18,7 +18,7 @@ ke liye — koi embedded app, koi public OAuth login screen nahi.
 
 ### Optional live Design Profile writes
 
-The four daily scheduled runs use `live` mode and create the product description, SEO content, tags, alt text and configured metafields. They skip products tagged `ai-done` and prioritize the newest Shopify publish dates first; the configured `daily_cap` still limits the number updated each Pakistan day. Profile-only backfill remains available as a manual mode.
+The four daily scheduled runs use `live` mode and create the product description, SEO content, tags, alt text and configured metafields. They process active and draft products that are not tagged `ai-done`, prioritizing the newest Shopify publish dates first; the configured `daily_cap` still limits the number updated each Pakistan day. For draft products, the AI also creates a Shopify product title using the Blogger guide title rules: vendor, verified colour/fabric/type, with no product code in the title. The verified product code/SKU is appended to the Shopify URL handle instead. Active product titles and handles remain unchanged. If a draft lacks a verified vendor or product code, its title stays unchanged. Profile-only backfill remains available as a manual mode.
 
 Normal live and queue-worker runs also write `custom.custom_ai_design` only when the repository Actions variable `AI_DESIGN_PROFILE_LIVE_ENABLED` is exactly `true`. It defaults to off when unset; description processing continues while it is off. To enable profile writing, open **Settings → Secrets and variables → Actions → Variables**, add `AI_DESIGN_PROFILE_LIVE_ENABLED=true`, and save. To roll back, set it to `false` or remove the variable.
 
