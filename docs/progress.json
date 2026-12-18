@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 187,
+  "today_done": 193,
   "today_date": "2026-12-18",
-  "last_product_id": "gid://shopify/Product/15540955807972",
-  "last_product_title": "Kayseria Gsws630426 Girls Sweatshirt",
-  "last_run_started_at": "2026-12-18T08:57:41.597Z",
-  "last_run_finished_at": "2026-12-18T12:44:44.467Z",
+  "last_product_id": "gid://shopify/Product/15605000601828",
+  "last_product_title": "Imrozia Crimson Organza Embroidered Formal Suit",
+  "last_run_started_at": "2026-12-18T15:38:52.465Z",
+  "last_run_finished_at": "2026-12-18T15:47:24.496Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_50261491549",
-    "workflow_run_id": 50261491549,
+    "logical_job_id": "ghjob_50328777789",
+    "workflow_run_id": 50328777789,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 232,
-    "total_products": 1387,
-    "completed_products": 174,
-    "failed_products": 58,
+    "processed_products": 10,
+    "total_products": 1213,
+    "completed_products": 6,
+    "failed_products": 4,
     "skipped_products": 0,
-    "updated_at": "2026-12-18T12:44:44.467Z"
+    "updated_at": "2026-12-18T15:47:24.496Z"
   },
   "design_profile_retries": []
 }
