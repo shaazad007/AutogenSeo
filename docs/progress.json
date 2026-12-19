@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 226,
+  "today_done": 231,
   "today_date": "2026-12-19",
-  "last_product_id": "gid://shopify/Product/15608176804068",
-  "last_product_title": "Asim Jofa Lavender Purple Embroidered Velvet Kaftan",
-  "last_run_started_at": "2026-12-19T18:59:12.480Z",
-  "last_run_finished_at": "2026-12-19T19:00:59.854Z",
+  "last_product_id": "gid://shopify/Product/15607757439204",
+  "last_product_title": "Dhanak Emerald Green Velvet Embroidered 1-Piece Kaftan",
+  "last_run_started_at": "2026-12-19T23:49:33.246Z",
+  "last_run_finished_at": "2026-12-19T23:57:09.238Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_50526827803",
-    "workflow_run_id": 50526827803,
+    "logical_job_id": "ghjob_50555793294",
+    "workflow_run_id": 50555793294,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 1,
+    "processed_products": 8,
     "total_products": 1174,
-    "completed_products": 0,
-    "failed_products": 1,
+    "completed_products": 5,
+    "failed_products": 3,
     "skipped_products": 0,
-    "updated_at": "2026-12-19T19:00:59.854Z"
+    "updated_at": "2026-12-19T23:57:09.238Z"
   },
   "design_profile_retries": []
 }
