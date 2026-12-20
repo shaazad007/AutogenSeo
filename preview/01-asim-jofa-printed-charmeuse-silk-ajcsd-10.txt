@@ -1,0 +1,413 @@
+PRODUCT: Asim Jofa Printed Charmeuse Silk Ajcsd-10
+  URL HANDLE: asim-jofa-peach-printed-charmeuse-silk-unstitched-suit-ajcsd-10
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Asim Jofa Peach Printed Charmeuse Silk Unstitched Suit
+--------------------------------------------------
+META DESCRIPTION (138 chars):
+Asim Jofa Peach Printed Charmeuse Silk Unstitched Suit features floral print with green border. View product details and available options
+
+TAGS:
+asim jofa, charmeuse silk, printed suit, peach suit, floral print, winter collection, unstitched, kameez, dupatta, trousers
+
+IMAGE ALT TEXT:
+Asim Jofa peach printed charmeuse silk kameez with floral motifs and green border, styled with peach trousers.
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Asim Jofa",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "peach",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "secondary": {
+      "value": "pink",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "contrast": {
+      "value": "green",
+      "source": "image",
+      "confidence": 0.9
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "Charmeuse Silk",
+      "source": "title",
+      "confidence": 1
+    },
+    "dupatta": {
+      "value": "Charmeuse Silk",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "silhouette": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": null,
+    "source": "unknown",
+    "confidence": 0
+  },
+  "occasion": [],
+  "matching_keywords": [],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.95,
+    "image_fingerprint": "9f5121116ccb43d4b4db6d69fe093525ead1ff9a811b0178fd1d8bcdef3c6efc",
+    "source_fingerprint": "d7add8bcb5ff0a08b351a6b858a8f8df1d5489f64041f32bdeaf9c415583ec52"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Asim Jofa Printed Charmeuse Silk Ajcsd-10"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Delicate peach creates the perfect canvas for a print inspired by the romance of a rose garden in bloom. Soft floral forms lend the charmeuse silk an inherently feminine charm, while the pastel palette keeps the ensemble graceful and contemporary. A coordinating printed dupatta completes this dreamy expression of under"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "asim-jofa-printed-charmeuse-silk-ajcsd-10"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": "Charmeuse Silk",
+  "occasion": [
+    "Festive Wear",
+    "Party Wear",
+    "Wedding Guest"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": "Charmeuse Silk",
+  "dupatta_fabric": "Charmeuse Silk",
+  "trouser_fabric": null,
+  "outfit_type": "Shalwar Kameez",
+  "collection_name": "Asim Jofa Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-558024b1062d { margin: 0; }
+.autogen-seo-language-558024b1062d > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-558024b1062d .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-558024b1062d .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-558024b1062d .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-558024b1062d table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-558024b1062d th,
+.autogen-seo-language-558024b1062d td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-558024b1062d th { font-weight: 600; }
+.autogen-seo-language-558024b1062d #autogen-seo-language-558024b1062d-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-558024b1062d-english"],
+.autogen-seo-language-558024b1062d #autogen-seo-language-558024b1062d-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-558024b1062d-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-558024b1062d #autogen-seo-language-558024b1062d-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-558024b1062d-english-panel,
+.autogen-seo-language-558024b1062d #autogen-seo-language-558024b1062d-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-558024b1062d-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-558024b1062d #autogen-seo-language-558024b1062d-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-558024b1062d-english"],
+.autogen-seo-language-558024b1062d #autogen-seo-language-558024b1062d-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-558024b1062d-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-558024b1062d" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-558024b1062d-english" name="autogen-seo-language-558024b1062d" aria-controls="autogen-seo-language-558024b1062d-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-558024b1062d-roman-urdu" name="autogen-seo-language-558024b1062d" aria-controls="autogen-seo-language-558024b1062d-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-558024b1062d-english">English</label>
+    <label for="autogen-seo-language-558024b1062d-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-558024b1062d-english-panel" role="region" aria-label="English product description"><p>A soft peach canvas serves as the base for a delicate floral print, evoking the quiet romance of a rose garden in full bloom. The pastel palette is balanced by a pale green border that frames the kameez, creating a gentle contrast against the scattered rose and blossom motifs. The overall effect is graceful and contemporary, with a lightness that suits the season.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Asim Jofa</td></tr><tr><td>Design Code</td><td>AJCSD-10</td></tr><tr><td>Components</td><td>Kameez, Dupatta, Trousers</td></tr><tr><td>Shirt</td><td>Charmeuse Silk</td></tr><tr><td>Dupatta</td><td>Charmeuse Silk</td></tr><tr><td>Cutting/Fit</td><td>Unstitched</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>The straight cut of the kameez can be tailored to a preferred length.</li><li>The wide border on the hem allows for a clean, structured finish during tailoring.</li><li>The solid peach trousers provide a versatile base for the printed kameez.</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What fabric is this outfit made of?</summary><p>The outfit is made of charmeuse silk.</p></details><details><summary>What pieces are included in this set?</summary><p>The set includes a printed kameez, a coordinating printed dupatta, and peach trousers.</p></details><details><summary>What is the design code for this product?</summary><p>The design code is AJCSD-10.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-558024b1062d-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Naram peach canvas par narm phoolon ka print hai, jo khushbu bhare gulshan ki yaad dilata hai. Pastel palette pale green border se balance hota hai jo kameez ko frame karta hai. Yeh design graceful aur contemporary hai, jo season ke liye perfect hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Kameez lambi aur seedhi hai, jismein center mein floral panel hai jo neckline se hem tak chalta hai. Print mein chhote phool aur blossoms pink, red aur green rangon mein hain. Hem aur sleeves par wide decorative border hai jo design ko structured finish deta hai. Dupatta bhi matching floral print aur border ke sath aata hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Kameez ka straight cut apni marzi ki length ke liye tailor kiya ja sakta hai.</li><li>Hem par wide border tailoring ke waqt clean finish deta hai.</li><li>Solid peach trousers printed kameez ke liye versatile base hain.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Yeh outfit kis fabric se bana hai?</summary><p>Yeh outfit charmeuse silk se bana hai.</p></details><details><summary>Is set mein kaunsi cheezein shamil hain?</summary><p>Set mein printed kameez, coordinating printed dupatta, aur peach trousers shamil hain.</p></details><details><summary>Is product ka design code kya hai?</summary><p>Design code AJCSD-10 hai.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Naram peach canvas par narm phoolon ka print hai, jo khushbu bhare gulshan ki yaad dilata hai. Pastel palette pale green border se balance hota hai jo kameez ko frame karta hai. Yeh design graceful aur contemporary hai, jo season ke liye perfect hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Kameez lambi aur seedhi hai, jismein center mein floral panel hai jo neckline se hem tak chalta hai. Print mein chhote phool aur blossoms pink, red aur green rangon mein hain. Hem aur sleeves par wide decorative border hai jo design ko structured finish deta hai. Dupatta bhi matching floral print aur border ke sath aata hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Kameez ka straight cut apni marzi ki length ke liye tailor kiya ja sakta hai.</li><li>Hem par wide border tailoring ke waqt clean finish deta hai.</li><li>Solid peach trousers printed kameez ke liye versatile base hain.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Yeh outfit kis fabric se bana hai?</summary><p>Yeh outfit charmeuse silk se bana hai.</p></details><details><summary>Is set mein kaunsi cheezein shamil hain?</summary><p>Set mein printed kameez, coordinating printed dupatta, aur peach trousers shamil hain.</p></details><details><summary>Is product ka design code kya hai?</summary><p>Design code AJCSD-10 hai.</p></details>
