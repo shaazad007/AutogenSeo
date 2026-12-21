@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 24,
+  "today_done": 31,
   "today_date": "2026-12-21",
-  "last_product_id": "gid://shopify/Product/15595858067684",
-  "last_product_title": "Asim Jofa Black Chiffon Stitched Shirt",
-  "last_run_started_at": "2026-12-21T18:42:27.577Z",
-  "last_run_finished_at": "2026-12-21T19:05:01.893Z",
+  "last_product_id": "gid://shopify/Product/15595858428132",
+  "last_product_title": "Asim Jofa Lavender Net Stitched Peshwas",
+  "last_run_started_at": "2026-12-21T22:21:17.086Z",
+  "last_run_finished_at": "2026-12-21T22:43:08.153Z",
   "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_50872088004",
-    "workflow_run_id": 50872088004,
+    "logical_job_id": "ghjob_50913242823",
+    "workflow_run_id": 50913242823,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 31,
-    "total_products": 1385,
-    "completed_products": 9,
-    "failed_products": 22,
+    "processed_products": 32,
+    "total_products": 1376,
+    "completed_products": 7,
+    "failed_products": 25,
     "skipped_products": 0,
-    "updated_at": "2026-12-21T19:05:01.893Z"
+    "updated_at": "2026-12-21T22:43:08.153Z"
   },
   "design_profile_retries": []
 }
