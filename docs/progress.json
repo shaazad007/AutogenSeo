@@ -1,13 +1,13 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 3,
+  "today_done": 15,
   "today_date": "2026-12-21",
-  "last_product_id": "gid://shopify/Product/15604261224676",
-  "last_product_title": "Ethnic Black Jacket-Style Top",
-  "last_run_started_at": "2026-12-21T00:21:20.712Z",
-  "last_run_finished_at": "2026-12-21T00:26:06.921Z",
-  "status": "paused_provider_limits",
+  "last_product_id": "gid://shopify/Product/15595945066724",
+  "last_product_title": "Charizma Sage Green Raw Silk Embroidered Lehenga Dupatta Set",
+  "last_run_started_at": "2026-12-21T09:52:00.336Z",
+  "last_run_finished_at": "2026-12-21T10:28:12.427Z",
+  "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
   "collections": {
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_50700231267",
-    "workflow_run_id": 50700231267,
+    "logical_job_id": "ghjob_50774173797",
+    "workflow_run_id": 50774173797,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 4,
-    "total_products": 1400,
-    "completed_products": 3,
-    "failed_products": 1,
+    "processed_products": 38,
+    "total_products": 1397,
+    "completed_products": 12,
+    "failed_products": 26,
     "skipped_products": 0,
-    "updated_at": "2026-12-21T00:26:06.921Z"
+    "updated_at": "2026-12-21T10:28:12.427Z"
   },
   "design_profile_retries": []
 }
