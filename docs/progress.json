@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 30,
+  "today_done": 33,
   "today_date": "2026-12-22",
-  "last_product_id": "gid://shopify/Product/15613467066596",
-  "last_product_title": "Ethnic Black Velvet Two-Piece Suit",
-  "last_run_started_at": "2026-12-22T16:31:21.390Z",
-  "last_run_finished_at": "2026-12-22T16:46:12.200Z",
+  "last_product_id": "gid://shopify/Product/15598909653220",
+  "last_product_title": "Asim Jofa Rust Velvet Stitched Outfit",
+  "last_run_started_at": "2026-12-22T20:39:40.570Z",
+  "last_run_finished_at": "2026-12-22T20:50:19.734Z",
   "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_51110369797",
-    "workflow_run_id": 51110369797,
+    "logical_job_id": "ghjob_51164257461",
+    "workflow_run_id": 51164257461,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 17,
-    "total_products": 1371,
-    "completed_products": 1,
-    "failed_products": 16,
+    "processed_products": 16,
+    "total_products": 1370,
+    "completed_products": 3,
+    "failed_products": 13,
     "skipped_products": 0,
-    "updated_at": "2026-12-22T16:46:12.200Z"
+    "updated_at": "2026-12-22T20:50:19.734Z"
   },
   "design_profile_retries": []
 }
