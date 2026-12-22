@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 25,
+  "today_done": 29,
   "today_date": "2026-12-22",
-  "last_product_id": "gid://shopify/Product/15613351330020",
-  "last_product_title": "Ethnic Vanilla Ice Shirt",
-  "last_run_started_at": "2026-12-22T02:38:24.801Z",
-  "last_run_finished_at": "2026-12-22T03:11:33.605Z",
+  "last_product_id": "gid://shopify/Product/15595945001188",
+  "last_product_title": "Charizma Black Raw Silk Shirt Lehenga Dupatta",
+  "last_run_started_at": "2026-12-22T09:39:40.178Z",
+  "last_run_finished_at": "2026-12-22T09:54:15.554Z",
   "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_50955769072",
-    "workflow_run_id": 50955769072,
+    "logical_job_id": "ghjob_51024517690",
+    "workflow_run_id": 51024517690,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 46,
-    "total_products": 1400,
-    "completed_products": 25,
-    "failed_products": 21,
+    "processed_products": 21,
+    "total_products": 1375,
+    "completed_products": 4,
+    "failed_products": 17,
     "skipped_products": 0,
-    "updated_at": "2026-12-22T03:11:33.605Z"
+    "updated_at": "2026-12-22T09:54:15.554Z"
   },
   "design_profile_retries": []
 }

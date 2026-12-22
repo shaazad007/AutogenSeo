@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-12-06T17:59:04.857Z",
-    "total_done": 0,
-    "total_products": 10000,
-    "today_done": 0,
-    "processed_this_run": 19,
-    "failed_this_run": 0
-  },
-  {
     "at": "2026-12-06T22:24:23.893Z",
     "total_done": 0,
     "total_products": 10000,
@@ -718,5 +710,13 @@
     "today_done": 25,
     "processed_this_run": 25,
     "failed_this_run": 21
+  },
+  {
+    "at": "2026-12-22T09:54:15.555Z",
+    "total_done": 0,
+    "total_products": 10000,
+    "today_done": 29,
+    "processed_this_run": 4,
+    "failed_this_run": 17
   }
 ]
