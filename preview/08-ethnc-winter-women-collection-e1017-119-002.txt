@@ -1,0 +1,431 @@
+PRODUCT: Ethnc Winter Women Collection E1017-119-002
+  URL HANDLE: ethnic-e1017-119-002-off-white-satin-top
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Ethnic E1017-119-002 Off White Satin Top
+--------------------------------------------------
+META DESCRIPTION (137 chars):
+Ethnic E1017-119-002 Off White Satin Top features silver-toned geometric border. Worldwide shipping in PKR, USD & GBP. Order on WhatsApp.
+
+TAGS:
+ethnic, satin top, off white top, womens winter collection, sleeveless top, embroidered top, formal top
+
+IMAGE ALT TEXT:
+Ethnic off white satin top with draped mock neckline and silver-toned geometric border
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Ethnic",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "off white",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "secondary": {
+      "value": "silver",
+      "source": "shopify_description",
+      "confidence": 0.9
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "satin",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": "boat",
+      "source": "image",
+      "confidence": 0.7
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": "draped mock neckline",
+      "source": "shopify_description",
+      "confidence": 1
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": "metallic embellishments",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "motifs": {
+      "value": "floral branching motifs",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "density": {
+      "value": "scattered",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "placement": {
+      "value": "scattered on front panel",
+      "source": "image",
+      "confidence": 0.9
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": "asymmetrical side-overlapping front panel",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "silhouette": {
+      "value": "relaxed",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "length": {
+      "value": "hip length",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "panels": {
+      "value": "asymmetrical overlapping front panel",
+      "source": "shopify_description",
+      "confidence": 1
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": "sleeveless",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "shape": {
+      "value": "cap shoulders",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": "curved",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "modern",
+    "source": "shopify_description",
+    "confidence": 1
+  },
+  "occasion": [
+    {
+      "value": "Party Wear",
+      "source": "image",
+      "confidence": 0.8
+    },
+    {
+      "value": "Formal Wear",
+      "source": "image",
+      "confidence": 0.8
+    }
+  ],
+  "matching_keywords": [
+    "satin top",
+    "off white top",
+    "sleeveless top",
+    "embroidered top",
+    "ethnic top"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.92,
+    "image_fingerprint": "fab8c09ea6d286faff95234d8f9b8b589d0bdbb0f88854fe7726c36064a1ff0f",
+    "source_fingerprint": "d760962216d785efb6fe91d43ef66e0e1e10ff2f6780b8b2b95d4541e1df5091"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Ethnc Winter Women Collection E1017-119-002"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Luminous and sophisticated, this off white satin top exudes modern elegance with its fluid drape and subtle metallic embellishments. Designed with a draped mock neckline and relaxed sleeveless cap shoulders, it features an asymmetrical side-overlapping front panel trimmed with an ornate silver-toned geometric border, c"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "ethnc-winter-women-collection-e1017-119-002"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": "satin",
+  "occasion": [
+    "Party Wear",
+    "Formal Wear",
+    "Festive Wear"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": "satin",
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Shirt",
+  "collection_name": "Ethnic Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-2c7e1ba3c38e { margin: 0; }
+.autogen-seo-language-2c7e1ba3c38e > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-2c7e1ba3c38e .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-2c7e1ba3c38e .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-2c7e1ba3c38e .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-2c7e1ba3c38e table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-2c7e1ba3c38e th,
+.autogen-seo-language-2c7e1ba3c38e td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-2c7e1ba3c38e th { font-weight: 600; }
+.autogen-seo-language-2c7e1ba3c38e #autogen-seo-language-2c7e1ba3c38e-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-2c7e1ba3c38e-english"],
+.autogen-seo-language-2c7e1ba3c38e #autogen-seo-language-2c7e1ba3c38e-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-2c7e1ba3c38e-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-2c7e1ba3c38e #autogen-seo-language-2c7e1ba3c38e-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-2c7e1ba3c38e-english-panel,
+.autogen-seo-language-2c7e1ba3c38e #autogen-seo-language-2c7e1ba3c38e-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-2c7e1ba3c38e-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-2c7e1ba3c38e #autogen-seo-language-2c7e1ba3c38e-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-2c7e1ba3c38e-english"],
+.autogen-seo-language-2c7e1ba3c38e #autogen-seo-language-2c7e1ba3c38e-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-2c7e1ba3c38e-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-2c7e1ba3c38e" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-2c7e1ba3c38e-english" name="autogen-seo-language-2c7e1ba3c38e" aria-controls="autogen-seo-language-2c7e1ba3c38e-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-2c7e1ba3c38e-roman-urdu" name="autogen-seo-language-2c7e1ba3c38e" aria-controls="autogen-seo-language-2c7e1ba3c38e-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-2c7e1ba3c38e-english">English</label>
+    <label for="autogen-seo-language-2c7e1ba3c38e-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-2c7e1ba3c38e-english-panel" role="region" aria-label="English product description"><p>Luminous and sophisticated, this off white satin top exudes modern elegance with its fluid drape and subtle metallic embellishments.</p>
+<h2>Off White Satin Top with Silver-Toned Border</h2><p>Designed with a draped mock neckline and relaxed sleeveless cap shoulders, it features an asymmetrical side-overlapping front panel trimmed with an ornate silver-toned geometric border.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Ethnic</td></tr><tr><td>Design Code</td><td>E1017-119-002</td></tr><tr><td>Components</td><td>1 Piece - Top</td></tr><tr><td>Shirt</td><td>Satin Top</td></tr><tr><td>Cutting/Fit</td><td>Relaxed sleeveless fit</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>Style with complementary trousers to complete the ensemble.</li><li>Asymmetrical front panel design creates a distinct silhouette.</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What is included in this product?</summary><p>This product includes a 1-piece satin top.</p></details><details><summary>What fabric is used for this top?</summary><p>This top is crafted from satin.</p></details><details><summary>What are the key design features of this top?</summary><p>It features a draped mock neckline, sleeveless cap shoulders, and an asymmetrical side-overlapping front panel with an ornate silver-toned geometric border and metallic embellishments.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-2c7e1ba3c38e-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Yeh off white satin top modern elegance aur fluid drape ke sath design kiya gaya hai, jis par subtle metallic embellishments maujood hain.</p>
+<h2>Design aur Visual Tafseel</h2><p>Draped mock neckline aur relaxed sleeveless cap shoulders ke sath, is top mein ek asymmetrical side-overlapping front panel hai jo silver-toned geometric border se embellished hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Apne pasandida trousers ke sath style karein.</li><li>Asymmetrical front panel design ek mukhtalif silhouette faraham karta hai.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kya shamil hai?</summary><p>Is product mein 1-piece satin top shamil hai.</p></details><details><summary>Is top ke liye kaun sa fabric istemal hua hai?</summary><p>Yeh top satin fabric se tayyar kiya gaya hai.</p></details><details><summary>Is top ki khas khususiyaat kya hain?</summary><p>Is mein draped mock neckline, sleeveless cap shoulders, aur silver-toned geometric border ke sath asymmetrical side-overlapping front panel shamil hai.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Yeh off white satin top modern elegance aur fluid drape ke sath design kiya gaya hai, jis par subtle metallic embellishments maujood hain.</p>
+<h2>Design aur Visual Tafseel</h2><p>Draped mock neckline aur relaxed sleeveless cap shoulders ke sath, is top mein ek asymmetrical side-overlapping front panel hai jo silver-toned geometric border se embellished hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Apne pasandida trousers ke sath style karein.</li><li>Asymmetrical front panel design ek mukhtalif silhouette faraham karta hai.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kya shamil hai?</summary><p>Is product mein 1-piece satin top shamil hai.</p></details><details><summary>Is top ke liye kaun sa fabric istemal hua hai?</summary><p>Yeh top satin fabric se tayyar kiya gaya hai.</p></details><details><summary>Is top ki khas khususiyaat kya hain?</summary><p>Is mein draped mock neckline, sleeveless cap shoulders, aur silver-toned geometric border ke sath asymmetrical side-overlapping front panel shamil hai.</p></details>

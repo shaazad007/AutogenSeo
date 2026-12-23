@@ -1,0 +1,423 @@
+PRODUCT: Ethnc Winter Women Collection E3891-108-623
+  URL HANDLE: ethnic-e3891-108-623-cobalt-blue-satin-co-ord-set
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Ethnic E3891-108-623 Cobalt Blue Satin Co-Ord Set
+--------------------------------------------------
+META DESCRIPTION (143 chars):
+Ethnic E3891-108-623 Cobalt Blue Satin Co-Ord Set features metallic beads on neckline. Worldwide shipping in PKR, USD & GBP. Order on WhatsApp.
+
+TAGS:
+ethnic, co-ord set, satin, cobalt blue, evening wear, two piece, womens wear
+
+IMAGE ALT TEXT:
+Ethnic E3891-108-623 cobalt blue satin two-piece co-ord set with metallic bead neckline
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Ethnic",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "cobalt blue",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "secondary": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "satin",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": "satin",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": "round",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": "metallic-toned beads",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": "blouson",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "silhouette": {
+      "value": "relaxed",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": "sleeveless",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": "trouser",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "colour": {
+      "value": "cobalt blue",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "modern",
+    "source": "image",
+    "confidence": 0.8
+  },
+  "occasion": [
+    {
+      "value": "Evening Wear",
+      "source": "old_description",
+      "confidence": 1
+    }
+  ],
+  "matching_keywords": [
+    "satin co-ord set",
+    "cobalt blue outfit",
+    "sleeveless satin top",
+    "beaded neckline set"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.969,
+    "image_fingerprint": "12da6eeddb05d81c8d9d7fe081d4632d2242e5a014aa15568fc76ed9277d5c8e",
+    "source_fingerprint": "7a723756fc4db2b357b3c95648712e44e12dfa39f6a2600f0b22a7620315b1bd"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Ethnc Winter Women Collection E3891-108-623"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Elevate your evening attire with lustrous sophistication in this two-piece co-ord set in a deep cobalt blue hue. Crafted from smooth, fluid satin with a soft sheen, the sleeveless top features a gathered crew neckline accented with decorative metallic-toned beads, cascading into a relaxed blouson silhouette with an ela"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "ethnc-winter-women-collection-e3891-108-623"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": "satin",
+  "occasion": [
+    "Party Wear"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": 2,
+  "shirt_fabric": "satin",
+  "dupatta_fabric": null,
+  "trouser_fabric": "satin",
+  "outfit_type": "Shirt & Trouser Set",
+  "collection_name": "Ethnic Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-21b14ce632c3 { margin: 0; }
+.autogen-seo-language-21b14ce632c3 > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-21b14ce632c3 .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-21b14ce632c3 .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-21b14ce632c3 .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-21b14ce632c3 table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-21b14ce632c3 th,
+.autogen-seo-language-21b14ce632c3 td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-21b14ce632c3 th { font-weight: 600; }
+.autogen-seo-language-21b14ce632c3 #autogen-seo-language-21b14ce632c3-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-21b14ce632c3-english"],
+.autogen-seo-language-21b14ce632c3 #autogen-seo-language-21b14ce632c3-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-21b14ce632c3-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-21b14ce632c3 #autogen-seo-language-21b14ce632c3-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-21b14ce632c3-english-panel,
+.autogen-seo-language-21b14ce632c3 #autogen-seo-language-21b14ce632c3-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-21b14ce632c3-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-21b14ce632c3 #autogen-seo-language-21b14ce632c3-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-21b14ce632c3-english"],
+.autogen-seo-language-21b14ce632c3 #autogen-seo-language-21b14ce632c3-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-21b14ce632c3-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-21b14ce632c3" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-21b14ce632c3-english" name="autogen-seo-language-21b14ce632c3" aria-controls="autogen-seo-language-21b14ce632c3-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-21b14ce632c3-roman-urdu" name="autogen-seo-language-21b14ce632c3" aria-controls="autogen-seo-language-21b14ce632c3-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-21b14ce632c3-english">English</label>
+    <label for="autogen-seo-language-21b14ce632c3-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-21b14ce632c3-english-panel" role="region" aria-label="English product description"><p>Rendered in a deep cobalt blue hue, this two-piece co-ord set presents a cohesive evening silhouette crafted from smooth satin with a soft sheen.</p>
+<h2>Lustrous Cobalt Satin Co-Ord Set</h2><p>Designed for evening wear, this two-piece ensemble pairs a sleeveless top with coordinating bottoms in a fluid satin fabrication. The gathered crew neckline features decorative metallic-toned beads, falling into a relaxed blouson silhouette.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Ethnic</td></tr><tr><td>Design Code</td><td>E3891-108-623</td></tr><tr><td>Components</td><td>2-Piece Set</td></tr><tr><td>Shirt</td><td>Sleeveless Satin Top</td></tr><tr><td>Trouser</td><td>Satin Trouser</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>Gathered crew neckline construction</li><li>Relaxed blouson bodice cut</li><li>Satin fabric with a soft sheen</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What items are included in this set?</summary><p>This is a two-piece co-ord set consisting of a sleeveless top and a matching trouser.</p></details><details><summary>What fabric is used for this outfit?</summary><p>The outfit is crafted from smooth satin with a soft sheen.</p></details><details><summary>What design details are on the neckline?</summary><p>The gathered crew neckline is accented with decorative metallic-toned beads.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-21b14ce632c3-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Gharrey neelay rang (cobalt blue) mein yeh do-piece co-ord set satin fabric se tayyar kiya gaya hai jis mein halki si chamak hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Yeh do-piece ensemble evening wear ke liye design kiya gaya hai, jis mein sleeveless top aur matching bottoms shamil hain.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Gathered crew neckline design</li><li>Relaxed blouson cut</li><li>Soft sheen satin fabric</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is set mein konsi cheezein shamil hain?</summary><p>Yeh aik two-piece co-ord set hai jis mein sleeveless top aur matching trouser shamil hain.</p></details><details><summary>Yeh libaas kis fabric se bana hai?</summary><p>Yeh outfit smooth satin fabric se tayyar kiya gaya hai.</p></details><details><summary>Neckline par kya design details hain?</summary><p>Gathered crew neckline par decorative metallic-toned beads lage hue hain.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Gharrey neelay rang (cobalt blue) mein yeh do-piece co-ord set satin fabric se tayyar kiya gaya hai jis mein halki si chamak hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Yeh do-piece ensemble evening wear ke liye design kiya gaya hai, jis mein sleeveless top aur matching bottoms shamil hain.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Gathered crew neckline design</li><li>Relaxed blouson cut</li><li>Soft sheen satin fabric</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is set mein konsi cheezein shamil hain?</summary><p>Yeh aik two-piece co-ord set hai jis mein sleeveless top aur matching trouser shamil hain.</p></details><details><summary>Yeh libaas kis fabric se bana hai?</summary><p>Yeh outfit smooth satin fabric se tayyar kiya gaya hai.</p></details><details><summary>Neckline par kya design details hain?</summary><p>Gathered crew neckline par decorative metallic-toned beads lage hue hain.</p></details>

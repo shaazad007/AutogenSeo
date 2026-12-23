@@ -1,0 +1,428 @@
+PRODUCT: Ethnc Winter Women Collection E1111-119-304
+  URL HANDLE: ethnic-e1111-119-304-grape-wine-printed-kaftan-maxi-dress
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Ethnic E1111-119-304 Grape Wine Printed Kaftan Maxi Dress
+--------------------------------------------------
+META DESCRIPTION (144 chars):
+Ethnic E1111-119-304 Grape Wine Printed Kaftan Maxi Dress features neckline embroidery. Worldwide shipping in PKR, USD & GBP. Order on WhatsApp.
+
+TAGS:
+ethnic, kaftan, maxi dress, embroidered dress, printed dress, winter collection, womenswear
+
+IMAGE ALT TEXT:
+Ethnic grape wine printed kaftan maxi dress with neckline embroidery and diagonal heritage stripes
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Ethnic",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "grape wine",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "secondary": {
+      "value": "rust",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "contrast": {
+      "value": "muted sage",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": "v_neck",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "embroidery": {
+      "value": "artisanal neckline embroidery",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": "artisanal",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "motifs": {
+      "value": "ethnic motifs",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": "neckline",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": "kaftan",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "silhouette": {
+      "value": "maxi dress",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "length": {
+      "value": "maxi",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": "long",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": "straight",
+      "source": "image",
+      "confidence": 0.5
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "traditional",
+    "source": "image",
+    "confidence": 0.7
+  },
+  "occasion": [
+    {
+      "value": "Casual Wear",
+      "source": "image",
+      "confidence": 0.6
+    },
+    {
+      "value": "Daily Wear",
+      "source": "image",
+      "confidence": 0.6
+    }
+  ],
+  "matching_keywords": [
+    "kaftan maxi dress",
+    "printed maxi dress",
+    "embroidered neckline dress"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.882,
+    "image_fingerprint": "52a919458233732ce1c9fa40e65ca0a6432b7f4411871bbada1c4f4ab65b8b2e",
+    "source_fingerprint": "e912cb01b0fe41dd47d3b60868db9055ae2577466910b27a2683831b4b1a35ff"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Ethnc Winter Women Collection E1111-119-304"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Make an unforgettable statement in this grape wine women's printed kaftan maxi dress, a masterclass in fluid drape and artisanal neckline embroidery. Crafted from a lightweight, flowing fabric adorned with all-over diagonal heritage stripes and intricate ethnic motifs in rich grape wine, rust, and muted sage tones, thi"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "ethnc-winter-women-collection-e1111-119-304"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": null,
+  "occasion": [
+    "Casual Wear",
+    "Daily Wear"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": null,
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Kaftan Maxi Dress",
+  "collection_name": "Ethnic Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-7c7a7ec9b85b { margin: 0; }
+.autogen-seo-language-7c7a7ec9b85b > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-7c7a7ec9b85b .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-7c7a7ec9b85b .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-7c7a7ec9b85b .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-7c7a7ec9b85b table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-7c7a7ec9b85b th,
+.autogen-seo-language-7c7a7ec9b85b td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-7c7a7ec9b85b th { font-weight: 600; }
+.autogen-seo-language-7c7a7ec9b85b #autogen-seo-language-7c7a7ec9b85b-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-7c7a7ec9b85b-english"],
+.autogen-seo-language-7c7a7ec9b85b #autogen-seo-language-7c7a7ec9b85b-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-7c7a7ec9b85b-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-7c7a7ec9b85b #autogen-seo-language-7c7a7ec9b85b-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-7c7a7ec9b85b-english-panel,
+.autogen-seo-language-7c7a7ec9b85b #autogen-seo-language-7c7a7ec9b85b-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-7c7a7ec9b85b-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-7c7a7ec9b85b #autogen-seo-language-7c7a7ec9b85b-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-7c7a7ec9b85b-english"],
+.autogen-seo-language-7c7a7ec9b85b #autogen-seo-language-7c7a7ec9b85b-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-7c7a7ec9b85b-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-7c7a7ec9b85b" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-7c7a7ec9b85b-english" name="autogen-seo-language-7c7a7ec9b85b" aria-controls="autogen-seo-language-7c7a7ec9b85b-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-7c7a7ec9b85b-roman-urdu" name="autogen-seo-language-7c7a7ec9b85b" aria-controls="autogen-seo-language-7c7a7ec9b85b-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-7c7a7ec9b85b-english">English</label>
+    <label for="autogen-seo-language-7c7a7ec9b85b-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-7c7a7ec9b85b-english-panel" role="region" aria-label="English product description"><p>Rich grape wine, rust, and muted sage tones define this printed kaftan maxi dress, anchored by artisanal neckline embroidery and diagonal heritage stripes.</p>
+<h2>Artisanal Neckline Embroidery and Heritage Stripes</h2><p>Crafted as a complete kaftan maxi dress, this piece showcases all-over diagonal heritage stripes paired with intricate ethnic motifs. The striking palette incorporates rich grape wine, rust, and muted sage tones, while the upper placket features detailed artisanal embroidery.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Ethnic</td></tr><tr><td>Design Code</td><td>E1111-119-304</td></tr><tr><td>Components</td><td>1 Piece</td></tr><tr><td>Outfit Type</td><td>Kaftan Maxi Dress</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>Style with minimal accessories to highlight the detailed neckline embroidery.</li><li>Pair with standard footwear suitable for a full-length maxi silhouette.</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What components are included in this product?</summary><p>This product is a single-piece kaftan maxi dress.</p></details><details><summary>What colors are featured in the design?</summary><p>The design features rich grape wine, rust, and muted sage tones.</p></details><details><summary>What style of embroidery is present?</summary><p>The dress features artisanal neckline embroidery paired with all-over diagonal heritage stripes and ethnic motifs.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-7c7a7ec9b85b-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Grape wine, rust, aur muted sage rangon par mushtamil yeh printed kaftan maxi dress diagonal heritage stripes aur neckline ki handcrafted embroidery ke sath pesh ki gayi hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Yeh kaftan maxi dress all-over diagonal heritage stripes aur ethnic motifs se adorn ki gayi hai. Iska palette grape wine, rust, aur sage tones par mabni hai jabkay neckline par artisanal embroidery shamil hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Neckline ki embroidery ko numayan karne ke liye minimalist accessories ke sath pehnein.</li><li>Full-length silhouette ke mutabiq footwear muntakhib karein.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kaun kaun se components shamil hain?</summary><p>Yeh product ek single-piece kaftan maxi dress par mushtamil hai.</p></details><details><summary>Is design mein kaun se rang istamal hue hain?</summary><p>Is design mein grape wine, rust, aur muted sage rang shamil hain.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Grape wine, rust, aur muted sage rangon par mushtamil yeh printed kaftan maxi dress diagonal heritage stripes aur neckline ki handcrafted embroidery ke sath pesh ki gayi hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Yeh kaftan maxi dress all-over diagonal heritage stripes aur ethnic motifs se adorn ki gayi hai. Iska palette grape wine, rust, aur sage tones par mabni hai jabkay neckline par artisanal embroidery shamil hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Neckline ki embroidery ko numayan karne ke liye minimalist accessories ke sath pehnein.</li><li>Full-length silhouette ke mutabiq footwear muntakhib karein.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kaun kaun se components shamil hain?</summary><p>Yeh product ek single-piece kaftan maxi dress par mushtamil hai.</p></details><details><summary>Is design mein kaun se rang istamal hue hain?</summary><p>Is design mein grape wine, rust, aur muted sage rang shamil hain.</p></details>

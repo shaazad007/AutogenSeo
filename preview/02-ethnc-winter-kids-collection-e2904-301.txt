@@ -1,0 +1,429 @@
+PRODUCT: Ethnc Winter Kids Collection E2904-301
+  URL HANDLE: ethnic-e2904-301-pastel-pink-starfish-applique-kids-sweatshirt
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Ethnic E2904-301 Pastel Pink Starfish Appliqué Kids Sweatshirt
+--------------------------------------------------
+META DESCRIPTION (147 chars):
+Ethnic E2904-301 Pastel Pink Starfish Appliqué Kids Sweatshirt features starfish applique. Worldwide shipping in PKR, USD & GBP. Order on WhatsApp.
+
+TAGS:
+ethnic kids collection, kids sweatshirt, pink sweatshirt, starfish print, winter kids wear, casual wear
+
+IMAGE ALT TEXT:
+Ethnic winter kids pastel pink sweatshirt featuring a textured starfish appliqué and printed bubble motifs.
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Ethnic",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "pink",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "secondary": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": "round",
+      "source": "shopify_description",
+      "confidence": 0.9
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "silhouette": {
+      "value": "sweatshirt",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": "straight",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "casual",
+    "source": "shopify_description",
+    "confidence": 0.9
+  },
+  "occasion": [
+    {
+      "value": "Casual Wear",
+      "source": "shopify_description",
+      "confidence": 0.9
+    },
+    {
+      "value": "Daily Wear",
+      "source": "shopify_description",
+      "confidence": 0.9
+    }
+  ],
+  "matching_keywords": [
+    "kids sweatshirt",
+    "pink sweatshirt",
+    "starfish appliqué",
+    "winter kids wear"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.925,
+    "image_fingerprint": "7e59598659bda813f9b222e4181f765905db716989c9708922ae3401c4b2a791",
+    "source_fingerprint": "4b2c58950ad4cfaa0967383a6edf68b527557da2a7637a6ef6f915676154a3f1"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Ethnc Winter Kids Collection E2904-301"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Bring playful charm to her everyday wardrobe with this cozy pastel pink sweatshirt. Designed for comfort and cuteness, the front features an adorable textured starfish appliqué accented with pink polka dots and delicate details, flanked by smaller printed starfish and bubble motifs. Crafted with a classic ribbed crew n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "ethnc-winter-kids-collection-e2904-301"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": null,
+  "occasion": [
+    "Casual Wear",
+    "Daily Wear"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": null,
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Sweatshirt",
+  "collection_name": "Ethnic Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-b31f5ae1cad9 { margin: 0; }
+.autogen-seo-language-b31f5ae1cad9 > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-b31f5ae1cad9 .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-b31f5ae1cad9 .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-b31f5ae1cad9 .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-b31f5ae1cad9 table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-b31f5ae1cad9 th,
+.autogen-seo-language-b31f5ae1cad9 td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-b31f5ae1cad9 th { font-weight: 600; }
+.autogen-seo-language-b31f5ae1cad9 #autogen-seo-language-b31f5ae1cad9-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-b31f5ae1cad9-english"],
+.autogen-seo-language-b31f5ae1cad9 #autogen-seo-language-b31f5ae1cad9-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-b31f5ae1cad9-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-b31f5ae1cad9 #autogen-seo-language-b31f5ae1cad9-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-b31f5ae1cad9-english-panel,
+.autogen-seo-language-b31f5ae1cad9 #autogen-seo-language-b31f5ae1cad9-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-b31f5ae1cad9-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-b31f5ae1cad9 #autogen-seo-language-b31f5ae1cad9-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-b31f5ae1cad9-english"],
+.autogen-seo-language-b31f5ae1cad9 #autogen-seo-language-b31f5ae1cad9-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-b31f5ae1cad9-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-b31f5ae1cad9" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-b31f5ae1cad9-english" name="autogen-seo-language-b31f5ae1cad9" aria-controls="autogen-seo-language-b31f5ae1cad9-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-b31f5ae1cad9-roman-urdu" name="autogen-seo-language-b31f5ae1cad9" aria-controls="autogen-seo-language-b31f5ae1cad9-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-b31f5ae1cad9-english">English</label>
+    <label for="autogen-seo-language-b31f5ae1cad9-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-b31f5ae1cad9-english-panel" role="region" aria-label="English product description"><p>The Ethnic Winter Kids Collection introduces a charming addition to youth wardrobes with this pastel pink sweatshirt, designed with playful marine-inspired graphics and a classic ribbed crew neckline.</p>
+<h2>Pastel Pink Sweatshirt with Starfish Appliqué</h2><p>Rendered in a gentle pastel pink hue, this piece features a textured starfish appliqué accented with polka dots on the front. Smaller printed starfish and bubble motifs complement the central focal point, creating an engaging visual layout across the chest.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Ethnic</td></tr><tr><td>Design Code</td><td>E2904-301</td></tr><tr><td>Components</td><td>Sweatshirt</td></tr><tr><td>Cutting/Fit</td><td>Kids Casual Fit</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>Classic ribbed crew neckline finish</li><li>Ribbed cuffs and hem for structural definition</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What items are included in this product?</summary><p>This product includes a single pastel pink sweatshirt.</p></details><details><summary>What design features are present on the front of the sweatshirt?</summary><p>The front features a textured starfish appliqué with polka dots, complemented by smaller printed starfish and bubble motifs.</p></details><details><summary>What type of neckline does the sweatshirt have?</summary><p>The sweatshirt features a classic ribbed crew neckline.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-b31f5ae1cad9-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Ethnic Winter Kids Collection ki yeh pastel pink sweatshirt bachon ki rozmarra ki wardrobe ke liye ek khoobsurat aur pyara intekhab hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Is pastel pink sweatshirt ke agle hissay par polka dots aur naazuk tafseelat ke sath ek textured starfish appliqué banaya gaya hai, jiske sath chote printed starfish aur bubble motifs bhi mojood hain.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Ribbed crew neckline ki finishing</li><li>Cuffs aur hem par ribbed border</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kya kya shamil hai?</summary><p>Is product mein ek pastel pink sweatshirt shamil hai.</p></details><details><summary>Sweatshirt ke agle hissay par kya design hai?</summary><p>Samne ki taraf polka dots wala ek textured starfish appliqué hai, sath hi chote printed starfish aur bubble motifs bhi bane hue hain.</p></details><details><summary>Iska gala kis tarah ka hai?</summary><p>Is sweatshirt ka gala classic ribbed crew style mein hai.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Ethnic Winter Kids Collection ki yeh pastel pink sweatshirt bachon ki rozmarra ki wardrobe ke liye ek khoobsurat aur pyara intekhab hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Is pastel pink sweatshirt ke agle hissay par polka dots aur naazuk tafseelat ke sath ek textured starfish appliqué banaya gaya hai, jiske sath chote printed starfish aur bubble motifs bhi mojood hain.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Ribbed crew neckline ki finishing</li><li>Cuffs aur hem par ribbed border</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kya kya shamil hai?</summary><p>Is product mein ek pastel pink sweatshirt shamil hai.</p></details><details><summary>Sweatshirt ke agle hissay par kya design hai?</summary><p>Samne ki taraf polka dots wala ek textured starfish appliqué hai, sath hi chote printed starfish aur bubble motifs bhi bane hue hain.</p></details><details><summary>Iska gala kis tarah ka hai?</summary><p>Is sweatshirt ka gala classic ribbed crew style mein hai.</p></details>

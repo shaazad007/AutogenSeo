@@ -1,0 +1,436 @@
+PRODUCT: Charizma Stitched Embroidered Vvt-6-202 Collection
+  URL HANDLE: charizma-vvt-6-202-deep-teal-embroidered-velvet-stitched-shirt
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Charizma VVT-6-202 Deep Teal Embroidered Velvet Stitched Shirt
+--------------------------------------------------
+META DESCRIPTION (157 chars):
+Charizma VVT-6-202 Deep Teal Embroidered Velvet Stitched Shirt features silver embroidery on velvet. Worldwide shipping in PKR, USD & GBP. Order on WhatsApp.
+
+TAGS:
+charizma, velvet, stitched, teal dress, embroidered shirt, winter wear, ready to wear
+
+IMAGE ALT TEXT:
+Charizma stitched deep teal velvet shirt with silver embroidery on neckline and daman
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Charizma",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "teal",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "secondary": {
+      "value": "silver",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "Velvet",
+      "source": "title",
+      "confidence": 1
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": "v_neck",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "embroidery": {
+      "value": "silver thread embroidery",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": "thread work",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "motifs": {
+      "value": "floral and branching motifs",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "density": {
+      "value": "moderate",
+      "source": "image",
+      "confidence": 0.7
+    },
+    "placement": {
+      "value": "neckline, sleeves, and daman",
+      "source": "image",
+      "confidence": 0.9
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": "straight",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "silhouette": {
+      "value": "kaftan style",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "length": {
+      "value": "long",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": "long",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "shape": {
+      "value": "wide",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "borders": {
+      "value": "embroidered",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "embroidery": {
+      "value": "silver embroidery on cuffs",
+      "source": "image",
+      "confidence": 0.8
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": "straight",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": "embroidered horizontal border",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "embroidery": {
+      "value": "silver floral motifs",
+      "source": "image",
+      "confidence": 0.8
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "formal",
+    "source": "image",
+    "confidence": 0.8
+  },
+  "occasion": [
+    {
+      "value": "Formal Wear",
+      "source": "image",
+      "confidence": 0.8
+    },
+    {
+      "value": "Festive Wear",
+      "source": "image",
+      "confidence": 0.8
+    },
+    {
+      "value": "Party Wear",
+      "source": "image",
+      "confidence": 0.8
+    }
+  ],
+  "matching_keywords": [
+    "velvet shirt",
+    "teal velvet",
+    "silver embroidery",
+    "stitched winter wear",
+    "charizma velvet"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.842,
+    "image_fingerprint": "e8f1e8dd71f5d6f5b57a55700cf89bd787adec78c811e84c5685342600ff872d",
+    "source_fingerprint": "7f639e2d9c83cec5454766fe0a22450ce11e4713b380bd1506bbf6fea6adac15"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Charizma Stitched Embroidered Vvt-6-202 Collection"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "charizma-stitched-embroidered-vvt-6-202-collection"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": null,
+  "occasion": [
+    "Formal Wear",
+    "Festive Wear",
+    "Party Wear"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": "Stitched",
+  "piece_count": null,
+  "shirt_fabric": null,
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Kurti",
+  "collection_name": "Charizma Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-f96b1d350d07 { margin: 0; }
+.autogen-seo-language-f96b1d350d07 > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-f96b1d350d07 .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-f96b1d350d07 .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-f96b1d350d07 .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-f96b1d350d07 table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-f96b1d350d07 th,
+.autogen-seo-language-f96b1d350d07 td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-f96b1d350d07 th { font-weight: 600; }
+.autogen-seo-language-f96b1d350d07 #autogen-seo-language-f96b1d350d07-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-f96b1d350d07-english"],
+.autogen-seo-language-f96b1d350d07 #autogen-seo-language-f96b1d350d07-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-f96b1d350d07-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-f96b1d350d07 #autogen-seo-language-f96b1d350d07-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-f96b1d350d07-english-panel,
+.autogen-seo-language-f96b1d350d07 #autogen-seo-language-f96b1d350d07-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-f96b1d350d07-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-f96b1d350d07 #autogen-seo-language-f96b1d350d07-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-f96b1d350d07-english"],
+.autogen-seo-language-f96b1d350d07 #autogen-seo-language-f96b1d350d07-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-f96b1d350d07-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-f96b1d350d07" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-f96b1d350d07-english" name="autogen-seo-language-f96b1d350d07" aria-controls="autogen-seo-language-f96b1d350d07-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-f96b1d350d07-roman-urdu" name="autogen-seo-language-f96b1d350d07" aria-controls="autogen-seo-language-f96b1d350d07-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-f96b1d350d07-english">English</label>
+    <label for="autogen-seo-language-f96b1d350d07-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-f96b1d350d07-english-panel" role="region" aria-label="English product description"><p>Charizma Vvt-6-202 presents an opulent deep teal composition executed in stitched velvet, accented with intricate silver-toned embroidery along the neckline and hemline.</p>
+<h2>Deep Teal Velvet with Silver Embroidery</h2><p>Crafted from rich velvet, this stitched ensemble showcases meticulous attention to detail with fine silver threadwork tracing the neckline and sweeping gracefully across the bodice. The silhouette flows in a relaxed kaftan style with wide sleeves, culminating in an elaborately embroidered border and side slits at the daman.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Charizma</td></tr><tr><td>Design Code</td><td>Vvt-6-202</td></tr><tr><td>Components</td><td>Stitched Shirt</td></tr><tr><td>Shirt</td><td>Velvet</td></tr><tr><td>Cutting/Fit</td><td>Stitched / Ready to Wear</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>Expertly stitched ready-to-wear silhouette</li><li>Finished hem and side slits for structural movement</li><li>Neatly bound neckline and cuffs</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What fabric is used for the Charizma Vvt-6-202 outfit?</summary><p>The outfit is crafted from velvet fabric as specified in the collection details.</p></details><details><summary>Is this outfit stitched or unstitched?</summary><p>This product is fully stitched and ready to wear.</p></details><details><summary>What color is the garment?</summary><p>The garment is presented in a deep teal shade with silver-toned embroidery.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-f96b1d350d07-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Charizma Vvt-6-202 gehre teal rang ke velvet fabric mein tayyar kiya gaya ek stitched outfit hai, jis par neckline aur daman par khoobsurat silver kadhai ki gayi hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Velvet fabric se tayyar yeh stitched libas gehre teal rang mein paish kiya gaya hai. Iske gale aur bodice par silver dhage ki nafees kadhai ki gayi hai, jabke daman aur sleeves par bhi tafseeli border design mojood hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Behtareen silai aur finishing</li><li>Daman par side slits ke sath tayyar border</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Charizma Vvt-6-202 kis fabric mein hai?</summary><p>Yeh outfit velvet fabric mein tayyar kiya gaya hai.</p></details><details><summary>Kya yeh outfit stitched hai?</summary><p>Haan, yeh mukammal taur par stitched aur ready-to-wear hai.</p></details><details><summary>Is outfit ka rang kya hai?</summary><p>Yeh outfit gehre teal rang mein hai jis par silver kadhai hai.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Charizma Vvt-6-202 gehre teal rang ke velvet fabric mein tayyar kiya gaya ek stitched outfit hai, jis par neckline aur daman par khoobsurat silver kadhai ki gayi hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Velvet fabric se tayyar yeh stitched libas gehre teal rang mein paish kiya gaya hai. Iske gale aur bodice par silver dhage ki nafees kadhai ki gayi hai, jabke daman aur sleeves par bhi tafseeli border design mojood hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Behtareen silai aur finishing</li><li>Daman par side slits ke sath tayyar border</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Charizma Vvt-6-202 kis fabric mein hai?</summary><p>Yeh outfit velvet fabric mein tayyar kiya gaya hai.</p></details><details><summary>Kya yeh outfit stitched hai?</summary><p>Haan, yeh mukammal taur par stitched aur ready-to-wear hai.</p></details><details><summary>Is outfit ka rang kya hai?</summary><p>Yeh outfit gehre teal rang mein hai jis par silver kadhai hai.</p></details>

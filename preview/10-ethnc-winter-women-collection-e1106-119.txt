@@ -1,0 +1,429 @@
+PRODUCT: Ethnc Winter Women Collection E1106-119
+  URL HANDLE: ethnic-e1106-119-black-paisley-floral-woven-sleeveless-shirt
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Ethnic E1106-119 Black Paisley Floral Woven Sleeveless Shirt
+--------------------------------------------------
+META DESCRIPTION (154 chars):
+Ethnic E1106-119 Black Paisley Floral Woven Sleeveless Shirt features paisley and floral pattern. Worldwide shipping in PKR, USD & GBP. Order on WhatsApp.
+
+TAGS:
+ethnic, winter collection, sleeveless shirt, paisley pattern, floral print, metallic gold, band collar, womenswear
+
+IMAGE ALT TEXT:
+Ethnic Winter Women Collection sleeveless black shirt with multicolor paisley pattern and metallic gold accents
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Ethnic",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "black",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "secondary": {
+      "value": "multicolor",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "contrast": {
+      "value": "gold",
+      "source": "image",
+      "confidence": 0.9
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": "collared",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": "single-button closure and keyhole",
+      "source": "image",
+      "confidence": 0.9
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": "straight",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "silhouette": {
+      "value": "sleeveless",
+      "source": "image",
+      "confidence": 1
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": "sleeveless",
+      "source": "image",
+      "confidence": 1
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": "straight",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": "bead-trimmed",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "traditional",
+    "source": "image",
+    "confidence": 0.8
+  },
+  "occasion": [
+    {
+      "value": "Casual Wear",
+      "source": "collection",
+      "confidence": 0.7
+    },
+    {
+      "value": "Party Wear",
+      "source": "collection",
+      "confidence": 0.7
+    }
+  ],
+  "matching_keywords": [
+    "ethnic winter collection",
+    "sleeveless shirt",
+    "paisley print shirt",
+    "gold accent kurti"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.864,
+    "image_fingerprint": "cd77d64ae2f7630a04b4e3e1829ce63d16c80b76dea594cf16cf3c8a9d8554bf",
+    "source_fingerprint": "d51dec6d85a986a1697ee7fb172a90def70025204dcf31f135f2a9fe12c5e5f5"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Ethnc Winter Women Collection E1106-119"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Vibrant and ornate, this black sleeveless shirt is richly detailed with an all-over multicolor paisley and floral tapestry-style pattern woven with shimmering metallic gold accents. Designed with a neat band collar, a single-button closure above a delicate keyhole neckline, and subtle side slits, it is finished with pl"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "ethnc-winter-women-collection-e1106-119"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": null,
+  "occasion": [
+    "Casual Wear",
+    "Party Wear"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": null,
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Kurti",
+  "collection_name": "Ethnic Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-a79f62621749 { margin: 0; }
+.autogen-seo-language-a79f62621749 > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-a79f62621749 .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-a79f62621749 .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-a79f62621749 .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-a79f62621749 table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-a79f62621749 th,
+.autogen-seo-language-a79f62621749 td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-a79f62621749 th { font-weight: 600; }
+.autogen-seo-language-a79f62621749 #autogen-seo-language-a79f62621749-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-a79f62621749-english"],
+.autogen-seo-language-a79f62621749 #autogen-seo-language-a79f62621749-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-a79f62621749-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-a79f62621749 #autogen-seo-language-a79f62621749-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-a79f62621749-english-panel,
+.autogen-seo-language-a79f62621749 #autogen-seo-language-a79f62621749-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-a79f62621749-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-a79f62621749 #autogen-seo-language-a79f62621749-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-a79f62621749-english"],
+.autogen-seo-language-a79f62621749 #autogen-seo-language-a79f62621749-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-a79f62621749-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-a79f62621749" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-a79f62621749-english" name="autogen-seo-language-a79f62621749" aria-controls="autogen-seo-language-a79f62621749-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-a79f62621749-roman-urdu" name="autogen-seo-language-a79f62621749" aria-controls="autogen-seo-language-a79f62621749-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-a79f62621749-english">English</label>
+    <label for="autogen-seo-language-a79f62621749-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-a79f62621749-english-panel" role="region" aria-label="English product description"><p>Richly detailed with a deep black base, this sleeveless shirt showcases an ornate tapestry-style pattern woven with vibrant multicolor paisley and floral motifs alongside shimmering metallic gold accents.</p>
+<h2>Paisley Tapestry with Metallic Gold Accents</h2><p>Crafted as a sleeveless silhouette, the garment features a neat band collar leading into a single-button closure above a delicate keyhole neckline. Subtle side slits enhance the cut, while the hem is finished with dangling bead details.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Ethnic</td></tr><tr><td>Design Code</td><td>E1106-119</td></tr><tr><td>Components</td><td>1 Piece (Shirt)</td></tr><tr><td>Shirt</td><td>Sleeveless shirt with band collar and keyhole neckline</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>Style with tailored trousers to highlight the side slits and hem detail.</li><li>Suitable for layering or wearing independently depending on preference.</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What components are included in this product?</summary><p>This product includes a single sleeveless shirt.</p></details><details><summary>What design features are present on the shirt?</summary><p>The shirt features an all-over multicolor paisley and floral tapestry-style pattern with metallic gold accents, a band collar, a keyhole neckline with a single-button closure, subtle side slits, and bead detailing along the hem.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-a79f62621749-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Gharrey black base par bani yeh sleeveless shirt mukhtalif rangon ke paisley aur floral tapestry-style pattern ke sath shimmer karti hui metallic gold accents se sajai gayi hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Is sleeveless shirt mein ek neat band collar, keyhole neckline ke oopar single-button closure, aur halkay se side slits diye gaye hain, jabke daman par beads ki detailing shamil hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Side slits aur daman ki detailing ko نمایاں karne ke liye tailored trousers ke sath pehnen.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kya kya shamil hai?</summary><p>Is product mein sirf ek sleeveless shirt shamil hai.</p></details><details><summary>Shirt par kis tarah ki detailing hai?</summary><p>Shirt par multicolor paisley aur floral tapestry pattern, metallic gold accents, band collar, keyhole neckline, single-button closure, aur bead-trimmed hemline mojud hai.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Gharrey black base par bani yeh sleeveless shirt mukhtalif rangon ke paisley aur floral tapestry-style pattern ke sath shimmer karti hui metallic gold accents se sajai gayi hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Is sleeveless shirt mein ek neat band collar, keyhole neckline ke oopar single-button closure, aur halkay se side slits diye gaye hain, jabke daman par beads ki detailing shamil hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Side slits aur daman ki detailing ko نمایاں karne ke liye tailored trousers ke sath pehnen.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kya kya shamil hai?</summary><p>Is product mein sirf ek sleeveless shirt shamil hai.</p></details><details><summary>Shirt par kis tarah ki detailing hai?</summary><p>Shirt par multicolor paisley aur floral tapestry pattern, metallic gold accents, band collar, keyhole neckline, single-button closure, aur bead-trimmed hemline mojud hai.</p></details>

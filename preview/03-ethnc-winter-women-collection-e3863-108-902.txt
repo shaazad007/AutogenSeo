@@ -1,0 +1,428 @@
+PRODUCT: Ethnc Winter Women Collection E3863-108-902
+  URL HANDLE: ethnic-e3863-108-902-black-satin-fringe-midi-dress
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Ethnic E3863-108-902 Black Satin Fringe Midi Dress
+--------------------------------------------------
+META DESCRIPTION (142 chars):
+Ethnic E3863-108-902 Black Satin Fringe Midi Dress features tiered fringe midi dress. Worldwide shipping in PKR, USD & GBP. Order on WhatsApp.
+
+TAGS:
+ethnic, midi dress, black dress, satin dress, fringe dress, evening dress, sleeveless dress
+
+IMAGE ALT TEXT:
+Ethnic jet black satin sleeveless midi dress with tiered fringe details.
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Ethnic",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "Black",
+      "source": "shopify_title",
+      "confidence": 1
+    },
+    "secondary": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": "Satin",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": "round",
+      "source": "image",
+      "confidence": 0.8
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "silhouette": {
+      "value": "Midi Dress",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "length": {
+      "value": "Midi",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": "Sleeveless",
+      "source": "shopify_description",
+      "confidence": 1
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishment": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "design_style": {
+    "value": "modern",
+    "source": "image",
+    "confidence": 0.8
+  },
+  "occasion": [
+    {
+      "value": "Party Wear",
+      "source": "shopify_description",
+      "confidence": 0.9
+    },
+    {
+      "value": "Formal Wear",
+      "source": "shopify_description",
+      "confidence": 0.9
+    }
+  ],
+  "matching_keywords": [
+    "black satin dress",
+    "tiered fringe midi dress",
+    "sleeveless evening dress"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.94,
+    "image_fingerprint": "337474a9b097f1388a154ada5c4b8e78f39f7838142ae5b795b70a60439e3a24",
+    "source_fingerprint": "15e2d407d85cb5e4f2042c73e84a23f3c32d86f67937a5883c6186cbec4c2515"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Ethnc Winter Women Collection E3863-108-902"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Steal the spotlight with vintage-inspired evening allure in this tiered fringe midi dress in a jet black hue. Crafted from lustrous satin fabric with structured princess seams through the bodice, this sleeveless silhouette features a clean crew neckline and a drop-waist skirt cascaded with four rows of tonal swaying fr"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "ethnc-winter-women-collection-e3863-108-902"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": "Satin",
+  "occasion": [
+    "Party Wear",
+    "Formal Wear"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": "Satin",
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Midi Dress",
+  "collection_name": "Ethnic Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-4ea9f15fd65b { margin: 0; }
+.autogen-seo-language-4ea9f15fd65b > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-4ea9f15fd65b .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-4ea9f15fd65b .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-4ea9f15fd65b .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-4ea9f15fd65b table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-4ea9f15fd65b th,
+.autogen-seo-language-4ea9f15fd65b td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-4ea9f15fd65b th { font-weight: 600; }
+.autogen-seo-language-4ea9f15fd65b #autogen-seo-language-4ea9f15fd65b-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-4ea9f15fd65b-english"],
+.autogen-seo-language-4ea9f15fd65b #autogen-seo-language-4ea9f15fd65b-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-4ea9f15fd65b-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-4ea9f15fd65b #autogen-seo-language-4ea9f15fd65b-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-4ea9f15fd65b-english-panel,
+.autogen-seo-language-4ea9f15fd65b #autogen-seo-language-4ea9f15fd65b-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-4ea9f15fd65b-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-4ea9f15fd65b #autogen-seo-language-4ea9f15fd65b-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-4ea9f15fd65b-english"],
+.autogen-seo-language-4ea9f15fd65b #autogen-seo-language-4ea9f15fd65b-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-4ea9f15fd65b-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-4ea9f15fd65b" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-4ea9f15fd65b-english" name="autogen-seo-language-4ea9f15fd65b" aria-controls="autogen-seo-language-4ea9f15fd65b-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-4ea9f15fd65b-roman-urdu" name="autogen-seo-language-4ea9f15fd65b" aria-controls="autogen-seo-language-4ea9f15fd65b-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-4ea9f15fd65b-english">English</label>
+    <label for="autogen-seo-language-4ea9f15fd65b-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-4ea9f15fd65b-english-panel" role="region" aria-label="English product description"><p>Rendered in a deep jet black hue, this midi-length silhouette channels vintage-inspired evening aesthetics through a refined combination of lustrous satin and dynamic fringe tiers.</p>
+<h2>Lustrous Satin and Tiered Fringe</h2><p>Crafted from a lustrous satin fabric, this sleeveless midi dress features structured princess seams through the bodice for a tailored shape. The clean crew neckline balances the dramatic design, leading down to a drop-waist skirt cascaded with four rows of tonal swaying fringe.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Ethnic</td></tr><tr><td>Design Code</td><td>E3863-108-902</td></tr><tr><td>Components</td><td>1 Piece</td></tr><tr><td>Shirt</td><td>Satin Midi Dress</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>Structured princess seams provide a defined shape through the bodice</li><li>Drop-waist construction transitions into multi-tiered fringe rows</li><li>Clean crew neckline finish</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What fabric is used in this dress?</summary><p>This dress is crafted from lustrous satin fabric.</p></details><details><summary>What design features are present on the skirt?</summary><p>The drop-waist skirt is cascaded with four rows of tonal swaying fringe.</p></details><details><summary>What is the neckline and sleeve style?</summary><p>The dress features a clean crew neckline and a sleeveless silhouette.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-4ea9f15fd65b-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Gehray jet black rang mein tayyar ki gayi yeh midi dress vintage-inspired evening look pesh karti hai, jis mein lustrous satin aur fringe tiers ka istemal kiya gaya hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Lustrous satin fabric se bani yeh sleeveless midi dress bodice par structured princess seams ke sath tayyar ki gayi hai. Clean crew neckline ke sath is mein drop-waist skirt di gayi hai jis par chaar rows tonal swaying fringe ki hain.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Bodice par structured princess seams</li><li>Drop-waist construction aur fringe rows</li><li>Clean crew neckline finish</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is dress mein kaun sa fabric istemal hua hai?</summary><p>Yeh dress lustrous satin fabric se tayyar ki gayi hai.</p></details><details><summary>Skirt par kya design details hain?</summary><p>Drop-waist skirt par chaar rows tonal swaying fringe ki mojood hain.</p></details><details><summary>Neckline aur sleeves ka style kaisa hai?</summary><p>Dress mein clean crew neckline aur sleeveless silhouette hai.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Gehray jet black rang mein tayyar ki gayi yeh midi dress vintage-inspired evening look pesh karti hai, jis mein lustrous satin aur fringe tiers ka istemal kiya gaya hai.</p>
+<h2>Design aur Visual Tafseel</h2><p>Lustrous satin fabric se bani yeh sleeveless midi dress bodice par structured princess seams ke sath tayyar ki gayi hai. Clean crew neckline ke sath is mein drop-waist skirt di gayi hai jis par chaar rows tonal swaying fringe ki hain.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Bodice par structured princess seams</li><li>Drop-waist construction aur fringe rows</li><li>Clean crew neckline finish</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is dress mein kaun sa fabric istemal hua hai?</summary><p>Yeh dress lustrous satin fabric se tayyar ki gayi hai.</p></details><details><summary>Skirt par kya design details hain?</summary><p>Drop-waist skirt par chaar rows tonal swaying fringe ki mojood hain.</p></details><details><summary>Neckline aur sleeves ka style kaisa hai?</summary><p>Dress mein clean crew neckline aur sleeveless silhouette hai.</p></details>

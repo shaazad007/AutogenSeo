@@ -1,0 +1,423 @@
+PRODUCT: Ethnc Summer Women Collection E0845-119-618
+  URL HANDLE: ethnic-e0845-119-618-indigo-denim-look-barrel-pants
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Ethnic E0845-119-618 Indigo Denim-Look Barrel Pants
+--------------------------------------------------
+META DESCRIPTION (149 chars):
+Ethnic E0845-119-618 Indigo Denim-Look Barrel Pants features mirror and bead embellishments. Worldwide shipping in PKR, USD & GBP. Order on WhatsApp.
+
+TAGS:
+
+
+IMAGE ALT TEXT:
+Ethnic dark indigo denim-look barrel pants with mirror and bead embellishments and deep front pleats
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Ethnic",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "indigo",
+      "source": "image",
+      "confidence": 0.9
+    },
+    "secondary": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "silhouette": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": "barrel pants",
+      "source": "shopify_description",
+      "confidence": 0.95
+    },
+    "colour": {
+      "value": "dark indigo",
+      "source": "shopify_description",
+      "confidence": 0.95
+    },
+    "embellishment": {
+      "value": "mirror and bead embellishments",
+      "source": "shopify_description",
+      "confidence": 0.95
+    }
+  },
+  "design_style": {
+    "value": "modern",
+    "source": "image",
+    "confidence": 0.8
+  },
+  "occasion": [
+    {
+      "value": "Casual Wear",
+      "source": "shopify_description",
+      "confidence": 0.9
+    }
+  ],
+  "matching_keywords": [
+    "barrel pants",
+    "indigo trousers",
+    "denim look pants",
+    "embroidered pants"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.921,
+    "image_fingerprint": "b6969d93ba00f325e71873aaf3e073b44b5bbab44e4f14d7d55f8d280521c21e",
+    "source_fingerprint": "bda527f48b9a16e6cb10f73c62217aebbfe394e1764572acb2017ec56246d5fb"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Ethnc Summer Women Collection E0845-119-618"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Contemporary and relaxed, these dark indigo denim-look barrel pants blend casual texture with subtle festive detailing. Designed with deep front pleats that create generous volume through the leg before tapering toward the ankles, they are accented with delicate clusters of tiny mirror and bead embellishments near the"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "ethnc-summer-women-collection-e0845-119-618"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": null,
+  "occasion": [
+    "Casual Wear"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": null,
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Shirt & Trouser Set",
+  "collection_name": "Ethnic Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-53a29774a2f5 { margin: 0; }
+.autogen-seo-language-53a29774a2f5 > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-53a29774a2f5 .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-53a29774a2f5 .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-53a29774a2f5 .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-53a29774a2f5 table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-53a29774a2f5 th,
+.autogen-seo-language-53a29774a2f5 td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-53a29774a2f5 th { font-weight: 600; }
+.autogen-seo-language-53a29774a2f5 #autogen-seo-language-53a29774a2f5-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-53a29774a2f5-english"],
+.autogen-seo-language-53a29774a2f5 #autogen-seo-language-53a29774a2f5-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-53a29774a2f5-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-53a29774a2f5 #autogen-seo-language-53a29774a2f5-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-53a29774a2f5-english-panel,
+.autogen-seo-language-53a29774a2f5 #autogen-seo-language-53a29774a2f5-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-53a29774a2f5-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-53a29774a2f5 #autogen-seo-language-53a29774a2f5-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-53a29774a2f5-english"],
+.autogen-seo-language-53a29774a2f5 #autogen-seo-language-53a29774a2f5-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-53a29774a2f5-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-53a29774a2f5" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-53a29774a2f5-english" name="autogen-seo-language-53a29774a2f5" aria-controls="autogen-seo-language-53a29774a2f5-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-53a29774a2f5-roman-urdu" name="autogen-seo-language-53a29774a2f5" aria-controls="autogen-seo-language-53a29774a2f5-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-53a29774a2f5-english">English</label>
+    <label for="autogen-seo-language-53a29774a2f5-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-53a29774a2f5-english-panel" role="region" aria-label="English product description"><p>Presented in a deep indigo shade with a denim-look finish, these contemporary barrel pants merge relaxed volume with subtle festive ornamentation.</p>
+<h2>Indigo Barrel Pants with Mirror and Bead Accents</h2><p>Designed for a contemporary and relaxed silhouette, these trousers showcase deep front pleats that establish distinct volume through the leg before tapering toward the ankles. Delicate clusters of tiny mirror and bead embellishments are positioned near the front pleats and lower sections, adding a nuanced decorative dimension to the solid-toned backdrop.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Ethnic</td></tr><tr><td>Design Code</td><td>E0845-119-618</td></tr><tr><td>Components</td><td>Trouser</td></tr><tr><td>Trouser</td><td>Denim-look barrel pants with mirror and bead embellishments</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>Ensure proper handling of mirrored and beaded clusters during professional cleaning.</li><li>Style with streamlined tops to balance the volume through the legs.</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What components are included in this product?</summary><p>This product includes a single-piece trouser design.</p></details><details><summary>What type of embellishments are featured on the trousers?</summary><p>The trousers feature delicate clusters of tiny mirror and bead embellishments near the front pleats and lower sections.</p></details><details><summary>What is the cut and silhouette of these trousers?</summary><p>They feature deep front pleats that create generous volume through the leg before tapering toward the ankles in a barrel pant silhouette.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-53a29774a2f5-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Gharrey rang ke dark indigo shade aur denim-look finish mein tayar ki gayi yeh contemporary barrel pants relaxed volume aur subtle festive detailing ka امتزاج pesh karti hain.</p>
+<h2>Design aur Visual Tafseel</h2><p>Yeh trousers contemporary aur relaxed silhouette ke sath design ki gayi hain, jin mein deep front pleats di gayi hain jo taangon mein ample volume banati hain aur ankles ki taraf taper hoti hain. Pleats ke qareeb aur lower sections par chote mirror aur bead embellishments ke delicate clusters bane hue hain.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Mirrored aur beaded clusters ki safai ke liye professional care ka khayal rakhein.</li><li>Volume ko balance karne ke liye streamlined tops ke sath pehnein.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kaunse components shamil hain?</summary><p>Is product mein aik single-piece trouser shamil hai.</p></details><details><summary>Trousers par kis qisam ki embellishments di gayi hain?</summary><p>Trousers par front pleats ke qareeb aur lower sections par chote mirror aur bead embellishments ke clusters maujood hain.</p></details><details><summary>In trousers ka cut aur silhouette kaisa hai?</summary><p>In mein deep front pleats hain jo taangon par volume banati hain aur ankles ki taraf taper ho kar barrel pant silhouette deti hain.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Gharrey rang ke dark indigo shade aur denim-look finish mein tayar ki gayi yeh contemporary barrel pants relaxed volume aur subtle festive detailing ka امتزاج pesh karti hain.</p>
+<h2>Design aur Visual Tafseel</h2><p>Yeh trousers contemporary aur relaxed silhouette ke sath design ki gayi hain, jin mein deep front pleats di gayi hain jo taangon mein ample volume banati hain aur ankles ki taraf taper hoti hain. Pleats ke qareeb aur lower sections par chote mirror aur bead embellishments ke delicate clusters bane hue hain.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Mirrored aur beaded clusters ki safai ke liye professional care ka khayal rakhein.</li><li>Volume ko balance karne ke liye streamlined tops ke sath pehnein.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kaunse components shamil hain?</summary><p>Is product mein aik single-piece trouser shamil hai.</p></details><details><summary>Trousers par kis qisam ki embellishments di gayi hain?</summary><p>Trousers par front pleats ke qareeb aur lower sections par chote mirror aur bead embellishments ke clusters maujood hain.</p></details><details><summary>In trousers ka cut aur silhouette kaisa hai?</summary><p>In mein deep front pleats hain jo taangon par volume banati hain aur ankles ki taraf taper ho kar barrel pant silhouette deti hain.</p></details>

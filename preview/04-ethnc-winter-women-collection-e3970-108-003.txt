@@ -1,0 +1,441 @@
+PRODUCT: Ethnc Winter Women Collection E3970-108-003
+  URL HANDLE: ethnic-e3970-108-003-coconut-milk-tights
+  SHOPIFY PUBLISH DATE: (not available)
+  TITLE: generated draft title: Ethnic E3970-108-003 Coconut Milk Tights
+--------------------------------------------------
+META DESCRIPTION (132 chars):
+Ethnic E3970-108-003 Coconut Milk Tights features knot detailing on ankles. Worldwide shipping in PKR, USD & GBP. Order on WhatsApp.
+
+TAGS:
+ethnic, tights, coconut milk, winter wear, office wear, skinny fit, womenswear
+
+IMAGE ALT TEXT:
+Ethnic Coconut Milk Tights E3970-108-003 Featuring Skinny-Fit Silhouette and Knot Ankle Detailing
+
+AI DESIGN PROFILE:
+{
+  "brand": {
+    "value": "Ethnic",
+    "source": "shopify_vendor",
+    "confidence": 1
+  },
+  "colours": {
+    "primary": {
+      "value": "coconut milk",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "secondary": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "contrast": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "fabric": {
+    "shirt": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "dupatta": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "trouser": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "neckline": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embellishments": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "embroidery": {
+    "style": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "motifs": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "density": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "placement": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "shirt": {
+    "cut": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "silhouette": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "panels": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "sleeves": {
+    "length": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "borders": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "daman": {
+    "shape": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "lace": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "border": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "dupatta": {
+    "colour": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "print": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "pattern": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "embroidery": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    },
+    "fabric": {
+      "value": null,
+      "source": "unknown",
+      "confidence": 0
+    }
+  },
+  "trouser": {
+    "style": {
+      "value": "skinny-fit tights with curved round ankle hems and knot detailing",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "colour": {
+      "value": "coconut milk",
+      "source": "old_description",
+      "confidence": 1
+    },
+    "embellishment": {
+      "value": "knot detailing",
+      "source": "old_description",
+      "confidence": 1
+    }
+  },
+  "design_style": {
+    "value": "modern",
+    "source": "image",
+    "confidence": 0.8
+  },
+  "occasion": [
+    {
+      "value": "Casual Wear",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    {
+      "value": "Daily Wear",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    {
+      "value": "Office Wear",
+      "source": "old_description",
+      "confidence": 0.9
+    },
+    {
+      "value": "Get-together",
+      "source": "old_description",
+      "confidence": 0.8
+    }
+  ],
+  "matching_keywords": [
+    "coconut milk tights",
+    "skinny-fit tights",
+    "knot detail trousers",
+    "ethnic winter wear"
+  ],
+  "schema_version": 1,
+  "metadata": {
+    "schema_version": 1,
+    "evidence_source": "ai_vision+shopify_product_context",
+    "confidence": 0.93,
+    "image_fingerprint": "5ae7bcb7b495eca6b9e1bba1449806175b256e926567f7ef7821a5307e17b1e4",
+    "source_fingerprint": "e23892cbf5402187563d519fdf39a19947b77b9e8179850bbc3580a05590e9da"
+  }
+}
+
+PRE-UPDATE PRODUCT SNAPSHOT (custom.old_detail rich text):
+{
+  "type": "root",
+  "children": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Ethnc Winter Women Collection E3970-108-003"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "Ground your everyday tailoring in effortless sophistication with these sleek tights. A clean, skinny-fit silhouette is finished with curved, round ankle hems and delicate knot detailing for a distinctive touch. Versatile and polished, they move easily from office hours to evening engagements.-Coconut Milk Color-Stitche"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta title: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Meta description: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Handle: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "ethnc-winter-women-collection-e3970-108-003"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "type": "text",
+          "value": "Tags: ",
+          "bold": true
+        },
+        {
+          "type": "text",
+          "value": "(empty)"
+        }
+      ]
+    }
+  ]
+}
+
+SHOPIFY PRODUCT METAFIELDS:
+{
+  "fabric": null,
+  "occasion": [
+    "Casual Wear",
+    "Daily Wear",
+    "Office Wear",
+    "Get-together"
+  ],
+  "season": [
+    "Winter"
+  ],
+  "stitching_type": null,
+  "piece_count": null,
+  "shirt_fabric": null,
+  "dupatta_fabric": null,
+  "trouser_fabric": null,
+  "outfit_type": "Trouser",
+  "collection_name": "Ethnic Collection",
+  "collection_year": "2026"
+}
+
+DESCRIPTION HTML:
+
+<style>
+.autogen-seo-language-5230f86b4618 { margin: 0; }
+.autogen-seo-language-5230f86b4618 > input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.autogen-seo-language-5230f86b4618 .autogen-seo-language-tabs__controls {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  border-bottom: 1px solid currentColor;
+}
+.autogen-seo-language-5230f86b4618 .autogen-seo-language-tabs__controls label {
+  padding: 0.6rem 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font: inherit;
+}
+.autogen-seo-language-5230f86b4618 .autogen-seo-language-tabs__panel { display: none; }
+.autogen-seo-language-5230f86b4618 table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+}
+.autogen-seo-language-5230f86b4618 th,
+.autogen-seo-language-5230f86b4618 td {
+  border: 1px solid currentColor;
+  padding: 0.65rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+}
+.autogen-seo-language-5230f86b4618 th { font-weight: 600; }
+.autogen-seo-language-5230f86b4618 #autogen-seo-language-5230f86b4618-english:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-5230f86b4618-english"],
+.autogen-seo-language-5230f86b4618 #autogen-seo-language-5230f86b4618-roman-urdu:checked ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-5230f86b4618-roman-urdu"] {
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.autogen-seo-language-5230f86b4618 #autogen-seo-language-5230f86b4618-english:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-5230f86b4618-english-panel,
+.autogen-seo-language-5230f86b4618 #autogen-seo-language-5230f86b4618-roman-urdu:checked ~ .autogen-seo-language-tabs__panels #autogen-seo-language-5230f86b4618-roman-urdu-panel {
+  display: block;
+}
+.autogen-seo-language-5230f86b4618 #autogen-seo-language-5230f86b4618-english:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-5230f86b4618-english"],
+.autogen-seo-language-5230f86b4618 #autogen-seo-language-5230f86b4618-roman-urdu:focus-visible ~ .autogen-seo-language-tabs__controls label[for="autogen-seo-language-5230f86b4618-roman-urdu"] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+</style>
+<div class="autogen-seo-language-tabs autogen-seo-language-5230f86b4618" role="radiogroup" aria-label="Product description language">
+  <input type="radio" id="autogen-seo-language-5230f86b4618-english" name="autogen-seo-language-5230f86b4618" aria-controls="autogen-seo-language-5230f86b4618-english-panel" checked>
+  <input type="radio" id="autogen-seo-language-5230f86b4618-roman-urdu" name="autogen-seo-language-5230f86b4618" aria-controls="autogen-seo-language-5230f86b4618-roman-urdu-panel">
+  <div class="autogen-seo-language-tabs__controls">
+    <label for="autogen-seo-language-5230f86b4618-english">English</label>
+    <label for="autogen-seo-language-5230f86b4618-roman-urdu">Roman Urdu</label>
+  </div>
+  <div class="autogen-seo-language-tabs__panels">
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-5230f86b4618-english-panel" role="region" aria-label="English product description"><p>Grounded in effortless sophistication, these sleek coconut milk tights are finished with a clean, skinny-fit silhouette.</p>
+<h2>Curved Ankle Hems with Delicate Knots</h2><p>Designed for everyday tailoring, these tights feature curved, round ankle hems and delicate knot detailing for a distinctive touch.</p>
+<h2>Fabric &amp; Specifications</h2><table><thead><tr><th>Detail</th><th>Specification</th></tr></thead><tbody><tr><td>Brand</td><td>Ethnic</td></tr><tr><td>Design Code</td><td>E3970-108-003</td></tr><tr><td>Components</td><td>Tights</td></tr><tr><td>Trouser</td><td>Coconut milk skinny-fit tights with round ankle hems and knot details</td></tr></tbody></table>
+<h2>Tailoring &amp; Styling Tips</h2><ul><li>Pair with structured tunics or tops for a balanced professional silhouette.</li><li>Style with heels or mules to highlight the curved ankle hem and knot detail.</li></ul>
+<h2>Frequently Asked Questions</h2><details><summary>What components are included in this product?</summary><p>This product includes the tights only.</p></details><details><summary>What color are the tights?</summary><p>The tights are in a coconut milk color.</p></details><details><summary>What distinctive design details do the tights feature?</summary><p>They feature a clean skinny-fit silhouette with curved, round ankle hems and delicate knot detailing.</p></details></div>
+    <div class="autogen-seo-language-tabs__panel" id="autogen-seo-language-5230f86b4618-roman-urdu-panel" role="region" aria-label="Roman Urdu product description"><p>Rozmarra ki tailoring ke liye yeh sleek tights asaan sophistication faraham karti hain.</p>
+<h2>Design aur Visual Tafseel</h2><p>Coconut milk rang mein yeh clean, skinny-fit silhouette wali tights hain, jinke ankle hems curved aur round hain sath hi delicate knot detailing di gayi hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Behtareen look ke liye ise structured tops ke sath pehnein.</li><li>Ankle details ko نمایاں karne ke liye heels ya mules ke sath style karein.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kya cheezein shamil hain?</summary><p>Is product mein sirf tights shamil hain.</p></details><details><summary>Tights ka rang kya hai?</summary><p>Tights coconut milk rang mein hain.</p></details><details><summary>Tights par kya khas design details hain?</summary><p>Inhein clean skinny-fit silhouette ke sath curved round ankle hems aur delicate knot detailing ke sath banaya gaya hai.</p></details></div>
+  </div>
+</div>
+
+ROMAN URDU DESCRIPTION HTML (custom.roman_urdu_description):
+<p>Rozmarra ki tailoring ke liye yeh sleek tights asaan sophistication faraham karti hain.</p>
+<h2>Design aur Visual Tafseel</h2><p>Coconut milk rang mein yeh clean, skinny-fit silhouette wali tights hain, jinke ankle hems curved aur round hain sath hi delicate knot detailing di gayi hai.</p>
+<h2>Tailoring aur Styling Tips</h2><ul><li>Behtareen look ke liye ise structured tops ke sath pehnein.</li><li>Ankle details ko نمایاں karne ke liye heels ya mules ke sath style karein.</li></ul>
+<h2>Aksar Poochay Janay Walay Sawalat</h2><details><summary>Is product mein kya cheezein shamil hain?</summary><p>Is product mein sirf tights shamil hain.</p></details><details><summary>Tights ka rang kya hai?</summary><p>Tights coconut milk rang mein hain.</p></details><details><summary>Tights par kya khas design details hain?</summary><p>Inhein clean skinny-fit silhouette ke sath curved round ankle hems aur delicate knot detailing ke sath banaya gaya hai.</p></details>
