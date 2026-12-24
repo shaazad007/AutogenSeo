@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 220,
+  "today_done": 232,
   "today_date": "2026-12-24",
-  "last_product_id": "gid://shopify/Product/15478407495908",
-  "last_product_title": "Asim Jofa Signature Embroidered Unstitched AJFS-05B",
-  "last_run_started_at": "2026-12-24T09:35:44.942Z",
-  "last_run_finished_at": "2026-12-24T12:49:40.734Z",
+  "last_product_id": "gid://shopify/Product/15502133395684",
+  "last_product_title": "Ethnc Summer Women Collection E0609-106-902",
+  "last_run_started_at": "2026-12-24T16:12:17.329Z",
+  "last_run_finished_at": "2026-12-24T16:21:51.621Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_51556893683",
-    "workflow_run_id": 51556893683,
+    "logical_job_id": "ghjob_51622145141",
+    "workflow_run_id": 51622145141,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 256,
-    "total_products": 1395,
-    "completed_products": 215,
-    "failed_products": 41,
+    "processed_products": 12,
+    "total_products": 1180,
+    "completed_products": 12,
+    "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-24T12:49:40.734Z"
+    "updated_at": "2026-12-24T16:21:51.621Z"
   },
   "design_profile_retries": []
 }
