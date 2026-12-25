@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 259,
+  "today_done": 268,
   "today_date": "2026-12-25",
-  "last_product_id": "gid://shopify/Product/15464969765092",
-  "last_product_title": "Asim Jofa JACQUARD 2 PCS AJPBD-50",
-  "last_run_started_at": "2026-12-25T09:39:12.481Z",
-  "last_run_finished_at": "2026-12-25T13:25:53.687Z",
+  "last_product_id": "gid://shopify/Product/15630914158820",
+  "last_product_title": "Midnight- Maroon",
+  "last_run_started_at": "2026-12-25T16:19:34.694Z",
+  "last_run_finished_at": "2026-12-25T16:27:24.774Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_51764393629",
-    "workflow_run_id": 51764393629,
+    "logical_job_id": "ghjob_51813441471",
+    "workflow_run_id": 51813441471,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 325,
-    "total_products": 1397,
-    "completed_products": 256,
-    "failed_products": 69,
+    "processed_products": 10,
+    "total_products": 1141,
+    "completed_products": 9,
+    "failed_products": 1,
     "skipped_products": 0,
-    "updated_at": "2026-12-25T13:25:53.687Z"
+    "updated_at": "2026-12-25T16:27:24.774Z"
   },
   "design_profile_retries": []
 }
