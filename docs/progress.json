@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 3,
+  "today_done": 259,
   "today_date": "2026-12-25",
-  "last_product_id": "gid://shopify/Product/15631064039652",
-  "last_product_title": "Zarposh Mtb07006 Dilara",
-  "last_run_started_at": "2026-12-25T01:13:52.961Z",
-  "last_run_finished_at": "2026-12-25T01:17:01.956Z",
+  "last_product_id": "gid://shopify/Product/15464969765092",
+  "last_product_title": "Asim Jofa JACQUARD 2 PCS AJPBD-50",
+  "last_run_started_at": "2026-12-25T09:39:12.481Z",
+  "last_run_finished_at": "2026-12-25T13:25:53.687Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_51699954752",
-    "workflow_run_id": 51699954752,
+    "logical_job_id": "ghjob_51764393629",
+    "workflow_run_id": 51764393629,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 3,
-    "total_products": 1400,
-    "completed_products": 3,
-    "failed_products": 0,
+    "processed_products": 325,
+    "total_products": 1397,
+    "completed_products": 256,
+    "failed_products": 69,
     "skipped_products": 0,
-    "updated_at": "2026-12-25T01:17:01.956Z"
+    "updated_at": "2026-12-25T13:25:53.687Z"
   },
   "design_profile_retries": []
 }
