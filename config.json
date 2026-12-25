@@ -1,7 +1,7 @@
 {
   "processing_tag": "ai-done",
   "process_draft": true,
-  "process_active": true,
+  "process_active": false,
   "priority_order": "draft_first",
   "sort_order": "desc",
   "daily_cap": 1400,
