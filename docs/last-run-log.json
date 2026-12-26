@@ -1,10 +1,10 @@
 {
   "mode": "live",
-  "finished_at": "2026-12-26T01:03:33.653Z",
+  "finished_at": "2026-12-26T09:12:47.226Z",
   "processed": 0,
   "failed": 0,
   "stopReason": null,
   "lines": [
-    "[01:03:33] Starting draft product pass (tag=ai-done)."
+    "[09:12:47] Starting draft product pass (tag=ai-done)."
   ]
 }

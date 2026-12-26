@@ -5,8 +5,8 @@
   "today_date": "2026-12-26",
   "last_product_id": "gid://shopify/Product/15634957992164",
   "last_product_title": "Saadia Asad Noor D5 - Steel Grey",
-  "last_run_started_at": "2026-12-26T01:03:32.982Z",
-  "last_run_finished_at": "2026-12-26T01:03:33.652Z",
+  "last_run_started_at": "2026-12-26T09:12:46.594Z",
+  "last_run_finished_at": "2026-12-26T09:12:47.225Z",
   "status": "completed_for_today",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,8 +3499,8 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_51874794976",
-    "workflow_run_id": 51874794976,
+    "logical_job_id": "ghjob_51926515535",
+    "workflow_run_id": 51926515535,
     "github_run_attempt": 1,
     "product_status": "completed",
     "processed_products": 0,
@@ -3508,7 +3508,7 @@
     "completed_products": 0,
     "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-26T01:03:33.652Z"
+    "updated_at": "2026-12-26T09:12:47.225Z"
   },
   "design_profile_retries": []
 }
