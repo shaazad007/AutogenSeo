@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 261,
-  "today_date": "2026-12-28",
-  "last_product_id": "gid://shopify/Product/15648575488228",
-  "last_product_title": "Vs Textile Peridot 3 Pcs Un-Stitch Emb D-646",
-  "last_run_started_at": "2026-12-28T19:51:41.688Z",
-  "last_run_finished_at": "2026-12-28T19:55:24.366Z",
+  "today_done": 3,
+  "today_date": "2026-12-29",
+  "last_product_id": "gid://shopify/Product/15648457949412",
+  "last_product_title": "Salitex 3pc Unstitched Printed Lawn Suit ( Suns8ha1018)",
+  "last_run_started_at": "2026-12-29T00:03:05.741Z",
+  "last_run_finished_at": "2026-12-29T00:05:05.713Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_52372739473",
-    "workflow_run_id": 52372739473,
+    "logical_job_id": "ghjob_52413475672",
+    "workflow_run_id": 52413475672,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
     "processed_products": 3,
-    "total_products": 1142,
+    "total_products": 1400,
     "completed_products": 3,
     "failed_products": 0,
     "skipped_products": 0,
-    "updated_at": "2026-12-28T19:55:24.366Z"
+    "updated_at": "2026-12-29T00:05:05.713Z"
   },
   "design_profile_retries": []
 }
