@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 220,
+  "today_done": 222,
   "today_date": "2026-12-30",
-  "last_product_id": "gid://shopify/Product/15394411282660",
-  "last_product_title": "Saira Shakira Daphne Organza Wedding Edition 2026",
-  "last_run_started_at": "2026-12-30T16:52:23.782Z",
-  "last_run_finished_at": "2026-12-30T16:59:52.529Z",
+  "last_product_id": "gid://shopify/Product/15481856786660",
+  "last_product_title": "ETHNC SUMMER WOMEN COLLECTION E0776-106-902",
+  "last_run_started_at": "2026-12-30T21:01:37.594Z",
+  "last_run_finished_at": "2026-12-30T21:03:37.304Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_52796027136",
-    "workflow_run_id": 52796027136,
+    "logical_job_id": "ghjob_52839123091",
+    "workflow_run_id": 52839123091,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 9,
-    "total_products": 1186,
-    "completed_products": 6,
-    "failed_products": 3,
+    "processed_products": 3,
+    "total_products": 1180,
+    "completed_products": 2,
+    "failed_products": 1,
     "skipped_products": 0,
-    "updated_at": "2026-12-30T16:59:52.529Z"
+    "updated_at": "2026-12-30T21:03:37.304Z"
   },
   "design_profile_retries": []
 }
