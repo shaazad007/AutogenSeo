@@ -1,12 +1,12 @@
 {
   "total_products": 10000,
   "total_done": 0,
-  "today_done": 214,
+  "today_done": 220,
   "today_date": "2026-12-30",
-  "last_product_id": "gid://shopify/Product/15364335108324",
-  "last_product_title": "Jazmin CVF26-D07 Velvet Velvet Formals 2026",
-  "last_run_started_at": "2026-12-30T10:02:53.786Z",
-  "last_run_finished_at": "2026-12-30T14:00:46.889Z",
+  "last_product_id": "gid://shopify/Product/15394411282660",
+  "last_product_title": "Saira Shakira Daphne Organza Wedding Edition 2026",
+  "last_run_started_at": "2026-12-30T16:52:23.782Z",
+  "last_run_finished_at": "2026-12-30T16:59:52.529Z",
   "status": "paused_provider_limits",
   "estimated_days_left": 8,
   "new_products_detected_last_run": 0,
@@ -3499,16 +3499,16 @@
   "collections_last_refreshed_at": "2026-11-06T16:43:42.955Z",
   "collections_refresh_status": "complete",
   "current_run": {
-    "logical_job_id": "ghjob_52726767812",
-    "workflow_run_id": 52726767812,
+    "logical_job_id": "ghjob_52796027136",
+    "workflow_run_id": 52796027136,
     "github_run_attempt": 1,
     "product_status": "partially_completed",
-    "processed_products": 275,
-    "total_products": 1396,
-    "completed_products": 210,
-    "failed_products": 65,
+    "processed_products": 9,
+    "total_products": 1186,
+    "completed_products": 6,
+    "failed_products": 3,
     "skipped_products": 0,
-    "updated_at": "2026-12-30T14:00:46.889Z"
+    "updated_at": "2026-12-30T16:59:52.529Z"
   },
   "design_profile_retries": []
 }
